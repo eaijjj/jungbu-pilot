@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 03:41",
+  "updatedAt": "2026-11-29 04:47",
   "schedules": [
     {
       "port": "평택",
@@ -579,6 +579,14 @@
     },
     {
       "port": "평택",
+      "vessel": "ATLANTIC PIONEER",
+      "callSign": "9V7919",
+      "station": "IPA → E16",
+      "tonnage": "7,532",
+      "time": "11-30 16:00"
+    },
+    {
+      "port": "평택",
       "vessel": "OCEAN BLUE WHALE",
       "callSign": "D5MO4",
       "station": "E15 → IPA",
@@ -767,7 +775,7 @@
       "callSign": "-",
       "station": "BUKJ1 - E3",
       "time": "11-29 10:00",
-      "pilot": "-",
+      "pilot": "GD(3)",
       "agent": "WORLD A",
       "tonnage": "666"
     },
@@ -777,7 +785,7 @@
       "callSign": "-",
       "station": "PAL - N15",
       "time": "11-29 11:00",
-      "pilot": "-",
+      "pilot": "GH(2)",
       "agent": "HAN IL",
       "tonnage": "7,498"
     },
@@ -787,7 +795,7 @@
       "callSign": "-",
       "station": "E3 - BUKJ1",
       "time": "11-29 11:00",
-      "pilot": "-",
+      "pilot": "GD(3)",
       "agent": "WORLD A",
       "tonnage": "666"
     },
@@ -797,7 +805,7 @@
       "callSign": "-",
       "station": "SNCT2 - NPPS",
       "time": "11-29 12:00",
-      "pilot": "-",
+      "pilot": "KU(2)",
       "agent": "ALLWAYS",
       "tonnage": "28,736"
     },
@@ -807,7 +815,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "11-29 12:00",
-      "pilot": "-",
+      "pilot": "CY(3)",
       "agent": "Doowoo",
       "tonnage": "3,988"
     },
@@ -817,7 +825,7 @@
       "callSign": "-",
       "station": "BUKJ1 - E3",
       "time": "11-29 12:00",
-      "pilot": "-",
+      "pilot": "GD(3)",
       "agent": "WORLD A",
       "tonnage": "666"
     },
@@ -827,7 +835,7 @@
       "callSign": "-",
       "station": "YHD3 - DONG",
       "time": "11-29 13:00",
-      "pilot": "-",
+      "pilot": "YM(3) GO(3)",
       "agent": "H-SHIPP",
       "tonnage": "93,186"
     },
@@ -837,7 +845,7 @@
       "callSign": "-",
       "station": "YHD2 - YHD3",
       "time": "11-29 13:30",
-      "pilot": "-",
+      "pilot": "KX(4) SK(4)",
       "agent": "H-SHIPP",
       "tonnage": "89,990"
     },
@@ -976,8 +984,8 @@
       "vessel": "SUNNY LILAC",
       "callSign": "3E5038",
       "station": "PS3 → MB4-01",
-      "time": "11-29 07:00",
-      "pilot": "-",
+      "time": "11-29 08:00",
+      "pilot": "JK",
       "agent": "대동",
       "tonnage": "9,940",
       "transit": false,
@@ -1010,81 +1018,11 @@
     },
     {
       "port": "대산",
-      "vessel": "LIMBO",
-      "callSign": "V7B2918",
-      "station": "WAA-09 → MDS-37",
-      "time": "11-29 07:00",
-      "pilot": "-",
-      "agent": "스타",
-      "tonnage": "63,306",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "10.00 m"
-        ],
-        [
-          "전장",
-          "249 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "DS VEGA",
-      "callSign": "D7BX",
-      "station": "WAA-04 → MDS-34",
-      "time": "11-29 07:00",
-      "pilot": "-",
-      "agent": "대산",
-      "tonnage": "8,242",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "120 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "JIN HAI TAO",
       "callSign": "BPSA",
       "station": "PS3 → MDK-18",
       "time": "11-29 10:20",
-      "pilot": "-",
+      "pilot": "LH",
       "agent": "동양",
       "tonnage": "5,738",
       "transit": false,
@@ -1117,7 +1055,7 @@
       "callSign": "H3XM",
       "station": "PS2-2 → MDH-23",
       "time": "11-29 10:30",
-      "pilot": "-",
+      "pilot": "OC",
       "agent": "수정",
       "tonnage": "11,773",
       "transit": false,
@@ -1154,7 +1092,7 @@
       "callSign": "V7A3387",
       "station": "PS2 → WAA-12 MDK",
       "time": "11-29 10:30",
-      "pilot": "-",
+      "pilot": "KS",
       "agent": "대동",
       "tonnage": "163,875",
       "transit": false,
@@ -1187,7 +1125,7 @@
       "callSign": "D8SV",
       "station": "PS2 → MDS-31",
       "time": "11-29 10:30",
-      "pilot": "-",
+      "pilot": "GM",
       "agent": "해양",
       "tonnage": "8,504",
       "transit": false,
@@ -1224,7 +1162,7 @@
       "callSign": "CQKV",
       "station": "WAA-12 MDK → SPM-01",
       "time": "11-29 10:30",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "대동",
       "tonnage": "81,468",
       "transit": false,
@@ -1257,7 +1195,7 @@
       "callSign": "OZGQ2",
       "station": "PS2-2 → MDK-15",
       "time": "11-29 10:30",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "대동",
       "tonnage": "30,302",
       "transit": false,
@@ -1290,48 +1228,11 @@
     },
     {
       "port": "대산",
-      "vessel": "TORM GWYNETH",
-      "callSign": "9V9473",
-      "station": "PS2 → MDS-36",
-      "time": "11-29 10:30",
-      "pilot": "-",
-      "agent": "스타",
-      "tonnage": "66,211",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "12.00 m"
-        ],
-        [
-          "전장",
-          "249 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "CASTOR",
       "callSign": "V7A2468",
       "station": "PS2-2 → MDN-11",
       "time": "11-29 10:45",
-      "pilot": "-",
+      "pilot": "YM",
       "agent": "대동",
       "tonnage": "29,917",
       "transit": false,
@@ -1368,7 +1269,7 @@
       "callSign": "D8DX",
       "station": "PS3 → WAA-02",
       "time": "11-29 11:00",
-      "pilot": "-",
+      "pilot": "TW",
       "agent": "동양",
       "tonnage": "3,428",
       "transit": false,
@@ -1401,7 +1302,7 @@
       "callSign": "3E7920",
       "station": "MDK-15 → PS2",
       "time": "11-29 11:00",
-      "pilot": "-",
+      "pilot": "LE",
       "agent": "대동",
       "tonnage": "29,408",
       "transit": false,
@@ -1430,11 +1331,48 @@
     },
     {
       "port": "대산",
+      "vessel": "LIMBO",
+      "callSign": "V7B2918",
+      "station": "WAA-09 → MDS-37",
+      "time": "11-29 11:00",
+      "pilot": "MC",
+      "agent": "스타",
+      "tonnage": "63,306",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "10.00 m"
+        ],
+        [
+          "전장",
+          "249 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "SM HARMONY 2",
       "callSign": "D7QY",
       "station": "PS2 → MDT-51",
       "time": "11-29 11:15",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "해양",
       "tonnage": "43,989",
       "transit": false,
@@ -1471,7 +1409,7 @@
       "callSign": "BPFC2",
       "station": "WAA-03 → MDH-25",
       "time": "11-29 11:30",
-      "pilot": "-",
+      "pilot": "LH",
       "agent": "수정",
       "tonnage": "4,498",
       "transit": false,
@@ -1508,7 +1446,7 @@
       "callSign": "V7LA7",
       "station": "T.WAA-01 → MDT-53",
       "time": "11-29 11:30",
-      "pilot": "-",
+      "pilot": "GB",
       "agent": "해양",
       "tonnage": "39,783",
       "transit": false,
@@ -1545,7 +1483,7 @@
       "callSign": "VTWE",
       "station": "MDK-19 → WAA-9 MDK",
       "time": "11-29 12:00",
-      "pilot": "-",
+      "pilot": "TW",
       "agent": "대동",
       "tonnage": "28,777",
       "transit": false,
@@ -1574,11 +1512,81 @@
     },
     {
       "port": "대산",
+      "vessel": "DS VEGA",
+      "callSign": "D7BX",
+      "station": "WAA-04 → MDS-34",
+      "time": "11-29 12:15",
+      "pilot": "KS",
+      "agent": "대산",
+      "tonnage": "8,242",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "120 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "TORM GWYNETH",
+      "callSign": "9V9473",
+      "station": "PS2 → MDS-36",
+      "time": "11-29 12:15",
+      "pilot": "JY",
+      "agent": "스타",
+      "tonnage": "66,211",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "12.00 m"
+        ],
+        [
+          "전장",
+          "249 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "TAI ZE XING 319",
       "callSign": "3E7116",
       "station": "PS3 → MB2-01",
-      "time": "11-29 12:30",
-      "pilot": "-",
+      "time": "11-29 12:45",
+      "pilot": "GM",
       "agent": "스타",
       "tonnage": "9,583",
       "transit": false,
@@ -1611,11 +1619,44 @@
     },
     {
       "port": "대산",
+      "vessel": "AZALEA",
+      "callSign": "D7QF",
+      "station": "PS2-2 → WAA-04",
+      "time": "11-29 13:00",
+      "pilot": "LE",
+      "agent": "우진",
+      "tonnage": "8,239",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "8.00 m"
+        ],
+        [
+          "전장",
+          "126 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "이세민"
+        ],
+        [
+          "연락처",
+          "041-681-9596"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "CRANE SPICA",
       "callSign": "3FEG8",
       "station": "PS3 → MDK-16",
       "time": "11-29 13:00",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "대동",
       "tonnage": "4,416",
       "transit": false,
@@ -1648,81 +1689,11 @@
     },
     {
       "port": "대산",
-      "vessel": "MOON STAR",
-      "callSign": "5LOE7",
-      "station": "PS2 → WAA-08",
-      "time": "11-29 13:00",
-      "pilot": "-",
-      "agent": "에이스",
-      "tonnage": "29,940",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "9.40 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김민수"
-        ],
-        [
-          "연락처",
-          "041-668-1995"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "AZALEA",
-      "callSign": "D7QF",
-      "station": "PS2-2 → WAA-04",
-      "time": "11-29 13:15",
-      "pilot": "-",
-      "agent": "우진",
-      "tonnage": "8,239",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.00 m"
-        ],
-        [
-          "전장",
-          "126 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "이세민"
-        ],
-        [
-          "연락처",
-          "041-681-9596"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "CRANE SOL",
       "callSign": "H9HZ",
       "station": "PS3 → MDS-32",
       "time": "11-29 13:30",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "에이스",
       "tonnage": "4,417",
       "transit": false,
@@ -1755,11 +1726,48 @@
     },
     {
       "port": "대산",
+      "vessel": "MOON STAR",
+      "callSign": "5LOE7",
+      "station": "PS2 → WAA-08",
+      "time": "11-29 13:30",
+      "pilot": "GB",
+      "agent": "에이스",
+      "tonnage": "29,940",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "9.40 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "김민수"
+        ],
+        [
+          "연락처",
+          "041-668-1995"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "PACIFIC PRIDE",
       "callSign": "V7A3346",
       "station": "PS2-2 → MDK-19",
       "time": "11-29 15:30",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "대동",
       "tonnage": "30,101",
       "transit": false,
@@ -1796,7 +1804,7 @@
       "callSign": "BRZH",
       "station": "PS3 → MDK-11",
       "time": "11-29 17:30",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "동양",
       "tonnage": "3,313",
       "transit": false,
@@ -1833,7 +1841,7 @@
       "callSign": "BPWO6",
       "station": "PS2 → MDK-14",
       "time": "11-29 18:00",
-      "pilot": "-",
+      "pilot": "GB",
       "agent": "대동",
       "tonnage": "8,808",
       "transit": false,
@@ -1866,44 +1874,11 @@
     },
     {
       "port": "대산",
-      "vessel": "NEW SILVER",
-      "callSign": "D8SV",
-      "station": "MDS-31 → PS2",
-      "time": "11-29 19:00",
-      "pilot": "-",
-      "agent": "해양",
-      "tonnage": "8,504",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.00 m"
-        ],
-        [
-          "전장",
-          "127 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "박준일"
-        ],
-        [
-          "연락처",
-          "041-674-0474"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "CORAL ACROPORA",
       "callSign": "PCIG",
       "station": "WAA-04 → MDS-33",
       "time": "11-29 19:00",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "수정",
       "tonnage": "6,288",
       "transit": false,
@@ -1936,22 +1911,22 @@
     },
     {
       "port": "대산",
-      "vessel": "CRANE SPICA",
-      "callSign": "3FEG8",
-      "station": "MDK-16 → PS3",
-      "time": "11-29 19:00",
-      "pilot": "-",
-      "agent": "대동",
-      "tonnage": "4,416",
+      "vessel": "NEW SILVER",
+      "callSign": "D8SV",
+      "station": "MDS-31 → PS2",
+      "time": "11-29 19:30",
+      "pilot": "GM",
+      "agent": "해양",
+      "tonnage": "8,504",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "6.10 m"
+          "8.00 m"
         ],
         [
           "전장",
-          "107 m"
+          "127 m"
         ],
         [
           "화물",
@@ -1959,11 +1934,44 @@
         ],
         [
           "담당자",
-          "김만수"
+          "박준일"
         ],
         [
           "연락처",
-          "041-664-8644"
+          "041-674-0474"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "JIN HAI TAO",
+      "callSign": "BPSA",
+      "station": "MDK-18 → PS3",
+      "time": "11-29 19:30",
+      "pilot": "LT",
+      "agent": "동양",
+      "tonnage": "5,738",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "7.00 m"
+        ],
+        [
+          "전장",
+          "121 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김영수"
+        ],
+        [
+          "연락처",
+          "041-667-2033"
         ]
       ]
     },
@@ -1973,7 +1981,7 @@
       "callSign": "H3XM",
       "station": "MDH-23 → WAA-05",
       "time": "11-29 19:30",
-      "pilot": "-",
+      "pilot": "LE",
       "agent": "수정",
       "tonnage": "11,773",
       "transit": false,
@@ -2006,22 +2014,22 @@
     },
     {
       "port": "대산",
-      "vessel": "JIN HAI TAO",
-      "callSign": "BPSA",
-      "station": "MDK-18 → PS3",
-      "time": "11-29 19:30",
-      "pilot": "-",
-      "agent": "동양",
-      "tonnage": "5,738",
+      "vessel": "CRANE SPICA",
+      "callSign": "3FEG8",
+      "station": "MDK-16 → PS3",
+      "time": "11-29 20:00",
+      "pilot": "ST",
+      "agent": "대동",
+      "tonnage": "4,416",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "7.00 m"
+          "6.10 m"
         ],
         [
           "전장",
-          "121 m"
+          "107 m"
         ],
         [
           "화물",
@@ -2029,48 +2037,11 @@
         ],
         [
           "담당자",
-          "김영수"
+          "김만수"
         ],
         [
           "연락처",
-          "041-667-2033"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "D8BU",
-      "station": "WAA-4 MDK → MDK-16",
-      "time": "11-29 19:30",
-      "pilot": "-",
-      "agent": "대산",
-      "tonnage": "7,699",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "116 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
+          "041-664-8644"
         ]
       ]
     },
@@ -2080,7 +2051,7 @@
       "callSign": "A8MU9",
       "station": "WAA-10 → PS2",
       "time": "11-29 20:00",
-      "pilot": "-",
+      "pilot": "KS / PG",
       "agent": "해양",
       "tonnage": "64,350",
       "transit": false,
@@ -2113,7 +2084,7 @@
       "callSign": "BPFC2",
       "station": "MDH-25 → PS3",
       "time": "11-29 20:30",
-      "pilot": "-",
+      "pilot": "LE",
       "agent": "수정",
       "tonnage": "4,498",
       "transit": false,
@@ -2150,7 +2121,7 @@
       "callSign": "3E5038",
       "station": "MB4-01 → PS3",
       "time": "11-30 00:30",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "대동",
       "tonnage": "9,940",
       "transit": false,
