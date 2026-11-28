@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 06:40",
+  "updatedAt": "2026-11-29 07:38",
   "schedules": [
     {
       "port": "평택",
@@ -23,14 +23,6 @@
       "callSign": "9HA5940",
       "station": "E4 → E1",
       "tonnage": "71,631",
-      "time": "11-29 07:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "UNI HORIZON",
-      "callSign": "V7A3542",
-      "station": "GD6 → IPA",
-      "tonnage": "22,734",
       "time": "11-29 07:00"
     },
     {
@@ -107,22 +99,6 @@
     },
     {
       "port": "평택",
-      "vessel": "YUN QIAN",
-      "callSign": "3E2552",
-      "station": "GD8 → IPA",
-      "tonnage": "2,995",
-      "time": "11-29 08:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "RICH SPRING",
-      "callSign": "3E2133",
-      "station": "GD9 → IPA",
-      "tonnage": "2,998",
-      "time": "11-29 08:00"
-    },
-    {
-      "port": "평택",
       "vessel": "TIAN HAI PING ZE",
       "callSign": "BOPY4",
       "station": "E15 → IPA",
@@ -143,14 +119,6 @@
       "callSign": "D6A4405",
       "station": "W6 → IPA",
       "tonnage": "5,543",
-      "time": "11-29 08:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "GLOBAL ENTERPRISE",
-      "callSign": "D7MQ",
-      "station": "HD5 → JANG",
-      "tonnage": "89,891",
       "time": "11-29 08:00"
     },
     {
@@ -215,6 +183,38 @@
       "callSign": "HSB4555",
       "station": "IPA → W5",
       "tonnage": "7,436",
+      "time": "11-29 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "UNI HORIZON",
+      "callSign": "V7A3542",
+      "station": "GD6 → IPA",
+      "tonnage": "22,734",
+      "time": "11-29 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "YUN QIAN",
+      "callSign": "3E2552",
+      "station": "GD8 → IPA",
+      "tonnage": "2,995",
+      "time": "11-29 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "RICH SPRING",
+      "callSign": "3E2133",
+      "station": "GD9 → IPA",
+      "tonnage": "2,998",
+      "time": "11-29 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "GLOBAL ENTERPRISE",
+      "callSign": "D7MQ",
+      "station": "HD5 → JANG",
+      "tonnage": "89,891",
       "time": "11-29 09:00"
     },
     {
@@ -714,7 +714,7 @@
       "vessel": "KOREA VENUS",
       "callSign": "-",
       "station": "PAL - GS-HD",
-      "time": "11-29 07:30",
+      "time": "11-29 07:15",
       "pilot": "CR(2)",
       "agent": "ILJIN S",
       "tonnage": "29,543"
@@ -781,16 +781,6 @@
     },
     {
       "port": "인천",
-      "vessel": "AN TAI YUAN",
-      "callSign": "-",
-      "station": "PAL - N15",
-      "time": "11-29 11:00",
-      "pilot": "GH(2)",
-      "agent": "HAN IL",
-      "tonnage": "7,498"
-    },
-    {
-      "port": "인천",
       "vessel": "KHOS STELLAR",
       "callSign": "-",
       "station": "E3 - BUKJ1",
@@ -801,13 +791,13 @@
     },
     {
       "port": "인천",
-      "vessel": "KMTC PENANG",
+      "vessel": "AN TAI YUAN",
       "callSign": "-",
-      "station": "SNCT2 - NPPS",
-      "time": "11-29 12:00",
-      "pilot": "KU(2)",
-      "agent": "ALLWAYS",
-      "tonnage": "28,736"
+      "station": "PAL - N15",
+      "time": "11-29 11:30",
+      "pilot": "GH(2)",
+      "agent": "HAN IL",
+      "tonnage": "7,498"
     },
     {
       "port": "인천",
@@ -815,7 +805,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "11-29 12:00",
-      "pilot": "CY(3)",
+      "pilot": "KU(2)",
       "agent": "Doowoo",
       "tonnage": "3,988"
     },
@@ -845,7 +835,7 @@
       "callSign": "-",
       "station": "YHD2 - YHD3",
       "time": "11-29 13:30",
-      "pilot": "KX(4) SK(4)",
+      "pilot": "KX(4) CY(4)",
       "agent": "H-SHIPP",
       "tonnage": "89,990"
     },
@@ -918,6 +908,16 @@
       "pilot": "-",
       "agent": "HAN IL",
       "tonnage": "18,502"
+    },
+    {
+      "port": "인천",
+      "vessel": "KMTC PENANG",
+      "callSign": "-",
+      "station": "SNCT2 - NPPS",
+      "time": "11-29 17:00",
+      "pilot": "-",
+      "agent": "ALLWAYS",
+      "tonnage": "28,736"
     },
     {
       "port": "인천",
@@ -1092,7 +1092,7 @@
       "callSign": "V7A3387",
       "station": "PS2 → WAA-12 MDK",
       "time": "11-29 10:30",
-      "pilot": "KS",
+      "pilot": "KS / LT",
       "agent": "대동",
       "tonnage": "163,875",
       "transit": false,
@@ -1549,7 +1549,7 @@
       "callSign": "9V9473",
       "station": "PS2 → MDS-36",
       "time": "11-29 12:30",
-      "pilot": "JY",
+      "pilot": "JK / JY",
       "agent": "스타",
       "tonnage": "66,211",
       "transit": false,
@@ -2156,9 +2156,9 @@
       "port": "대산",
       "vessel": "WOOYANG VENUS",
       "callSign": "V7A2864",
-      "station": "MDB-41 → B.WAA-03",
+      "station": "MDB-41 → PS1",
       "time": "11-29 08:00",
-      "pilot": "KW / GH",
+      "pilot": "GH / KW",
       "agent": "해양",
       "tonnage": "46,982",
       "transit": false,
@@ -2191,7 +2191,7 @@
       "callSign": "D7KU",
       "station": "MDB-42 → MDB-41",
       "time": "11-29 11:30",
-      "pilot": "KW / GH",
+      "pilot": "GH / KW",
       "agent": "해양",
       "tonnage": "44,003",
       "transit": false,
@@ -2228,7 +2228,7 @@
       "callSign": "3EWB4",
       "station": "MDB-43 → PS1",
       "time": "11-29 13:00",
-      "pilot": "JK / LT",
+      "pilot": "GH / KW",
       "agent": "해양",
       "tonnage": "92,370",
       "transit": false,
@@ -2240,39 +2240,6 @@
         [
           "전장",
           "292 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "박준일"
-        ],
-        [
-          "연락처",
-          "041-674-0474"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "WOOYANG VENUS",
-      "callSign": "V7A2864",
-      "station": "B.WAA-03 → PS1",
-      "time": "11-29 13:30",
-      "pilot": "KW / GH",
-      "agent": "해양",
-      "tonnage": "46,982",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.00 m"
-        ],
-        [
-          "전장",
-          "229 m"
         ],
         [
           "화물",
