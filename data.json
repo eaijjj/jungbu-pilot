@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 07:38",
+  "updatedAt": "2026-11-29 08:37",
   "schedules": [
     {
       "port": "평택",
@@ -165,7 +165,7 @@
       "port": "평택",
       "vessel": "MING YUAN",
       "callSign": "V3LH2",
-      "station": "IPA → E12",
+      "station": "IPA → E11",
       "tonnage": "1,496",
       "time": "11-29 09:00"
     },
@@ -259,14 +259,6 @@
     },
     {
       "port": "평택",
-      "vessel": "XIN RONG SHENG 19",
-      "callSign": "3E6117",
-      "station": "IPA → GD9",
-      "tonnage": "7,066",
-      "time": "11-29 11:00"
-    },
-    {
-      "port": "평택",
       "vessel": "PACIFIC SHENZHEN",
       "callSign": "9V8012",
       "station": "IPA → E7",
@@ -303,14 +295,6 @@
       "callSign": "3E3710",
       "station": "IPA → W7",
       "tonnage": "2,995",
-      "time": "11-29 12:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "IONIC KLEOS",
-      "callSign": "V7DX4",
-      "station": "HD6 → JANG",
-      "tonnage": "43,013",
       "time": "11-29 12:00"
     },
     {
@@ -427,10 +411,26 @@
     },
     {
       "port": "평택",
+      "vessel": "IONIC KLEOS",
+      "callSign": "V7DX4",
+      "station": "HD6 → JANG",
+      "tonnage": "43,013",
+      "time": "11-29 20:30"
+    },
+    {
+      "port": "평택",
       "vessel": "MORNING CHERRY",
       "callSign": "3FOD5",
       "station": "E3 → E4",
       "tonnage": "59,525",
+      "time": "11-29 21:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "XIN RONG SHENG 19",
+      "callSign": "3E6117",
+      "station": "IPA → GD9",
+      "tonnage": "7,066",
       "time": "11-29 21:00"
     },
     {
@@ -453,7 +453,7 @@
       "port": "평택",
       "vessel": "MING YUAN",
       "callSign": "V3LH2",
-      "station": "E12 → IPA",
+      "station": "E11 → IPA",
       "tonnage": "1,496",
       "time": "11-29 21:00"
     },
@@ -805,7 +805,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "11-29 12:00",
-      "pilot": "KU(2)",
+      "pilot": "GO(2)",
       "agent": "Doowoo",
       "tonnage": "3,988"
     },
@@ -821,23 +821,23 @@
     },
     {
       "port": "인천",
-      "vessel": "KNIGHTSHIP",
+      "vessel": "KHOS STELLAR",
       "callSign": "-",
-      "station": "YHD3 - DONG",
+      "station": "E3 - BUKJ1",
       "time": "11-29 13:00",
-      "pilot": "YM(3) GO(3)",
-      "agent": "H-SHIPP",
-      "tonnage": "93,186"
+      "pilot": "GD(3)",
+      "agent": "WORLD A",
+      "tonnage": "666"
     },
     {
       "port": "인천",
-      "vessel": "SKYTHIA",
+      "vessel": "KHOS STELLAR",
       "callSign": "-",
-      "station": "YHD2 - YHD3",
-      "time": "11-29 13:30",
-      "pilot": "KX(4) CY(4)",
-      "agent": "H-SHIPP",
-      "tonnage": "89,990"
+      "station": "BUKJ1 - E3",
+      "time": "11-29 14:00",
+      "pilot": "GD(3)",
+      "agent": "WORLD A",
+      "tonnage": "666"
     },
     {
       "port": "인천",
@@ -845,19 +845,9 @@
       "callSign": "-",
       "station": "PAL - N53",
       "time": "11-29 14:00",
-      "pilot": "-",
+      "pilot": "YM(2)",
       "agent": "SEA KOR",
       "tonnage": "4,860"
-    },
-    {
-      "port": "인천",
-      "vessel": "KHOS STELLAR",
-      "callSign": "-",
-      "station": "E3 - BUKJ1",
-      "time": "11-29 14:00",
-      "pilot": "-",
-      "agent": "WORLD A",
-      "tonnage": "666"
     },
     {
       "port": "인천",
@@ -865,19 +855,9 @@
       "callSign": "-",
       "station": "PAL - SKI 2",
       "time": "11-29 14:30",
-      "pilot": "-",
+      "pilot": "KU(2)",
       "agent": "GAON SH",
       "tonnage": "1,635"
-    },
-    {
-      "port": "인천",
-      "vessel": "KHOS STELLAR",
-      "callSign": "-",
-      "station": "BUKJ1 - E3",
-      "time": "11-29 15:00",
-      "pilot": "-",
-      "agent": "WORLD A",
-      "tonnage": "666"
     },
     {
       "port": "인천",
@@ -894,8 +874,8 @@
       "vessel": "KHOS STELLAR",
       "callSign": "-",
       "station": "E3 - BUKJ1",
-      "time": "11-29 16:00",
-      "pilot": "-",
+      "time": "11-29 15:00",
+      "pilot": "GD(3)",
       "agent": "WORLD A",
       "tonnage": "666"
     },
@@ -941,13 +921,33 @@
     },
     {
       "port": "인천",
-      "vessel": "HAOYUE",
+      "vessel": "AAL SHANGHAI",
       "callSign": "-",
-      "station": "JANG - YHD2",
+      "station": "N12 - PAL",
+      "time": "11-29 18:00",
+      "pilot": "-",
+      "agent": "PHOENIX",
+      "tonnage": "23,930"
+    },
+    {
+      "port": "인천",
+      "vessel": "KNIGHTSHIP",
+      "callSign": "-",
+      "station": "YHD3 - DONG",
       "time": "11-29 19:00",
       "pilot": "-",
       "agent": "H-SHIPP",
-      "tonnage": "44,127"
+      "tonnage": "93,186"
+    },
+    {
+      "port": "인천",
+      "vessel": "SKYTHIA",
+      "callSign": "-",
+      "station": "YHD2 - YHD3",
+      "time": "11-29 19:30",
+      "pilot": "-",
+      "agent": "H-SHIPP",
+      "tonnage": "89,990"
     },
     {
       "port": "인천",
