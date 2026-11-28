@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 05:42",
+  "updatedAt": "2026-11-29 06:40",
   "schedules": [
     {
       "port": "평택",
@@ -1444,7 +1444,7 @@
       "port": "대산",
       "vessel": "LOTUS RISING",
       "callSign": "V7LA7",
-      "station": "T.WAA-01 → MDT-53",
+      "station": "WAQ-01 → MDT-53",
       "time": "11-29 11:30",
       "pilot": "GB",
       "agent": "해양",
