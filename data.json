@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 02:40",
+  "updatedAt": "2026-11-30 03:43",
   "schedules": [
     {
       "port": "평택",
@@ -667,7 +667,7 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "11-30 09:00",
-      "pilot": "-",
+      "pilot": "BC(3)",
       "agent": "HUADONG",
       "tonnage": "35,092"
     },
@@ -677,7 +677,7 @@
       "callSign": "-",
       "station": "PAL - 51",
       "time": "11-30 09:00",
-      "pilot": "-",
+      "pilot": "KN(2)",
       "agent": "A-PLUS",
       "tonnage": "4,226"
     },
