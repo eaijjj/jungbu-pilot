@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 07:42",
+  "updatedAt": "2026-11-30 08:40",
   "schedules": [
     {
       "port": "평택",
@@ -195,14 +195,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ZHEN XIN",
-      "callSign": "V3HZ3",
-      "station": "HD12 → IPA",
-      "tonnage": "1,487",
-      "time": "11-30 12:00"
-    },
-    {
-      "port": "평택",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
       "station": "A → IPA",
@@ -215,6 +207,14 @@
       "callSign": "HOA2334",
       "station": "IPA → A",
       "tonnage": "958",
+      "time": "11-30 14:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ZHE WU 188",
+      "callSign": "BPON2",
+      "station": "HD7 → IPA",
+      "tonnage": "29,236",
       "time": "11-30 14:00"
     },
     {
@@ -247,14 +247,6 @@
       "callSign": "3EKZ6",
       "station": "IPA → E3",
       "tonnage": "61,775",
-      "time": "11-30 15:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ZHE WU 188",
-      "callSign": "BPON2",
-      "station": "HD7 → IPA",
-      "tonnage": "29,236",
       "time": "11-30 15:00"
     },
     {
@@ -355,9 +347,9 @@
     },
     {
       "port": "평택",
-      "vessel": "RIZHAO ORIENT",
+      "vessel": "풍LS특",
       "callSign": "HOAG",
-      "station": "E14 → IPA",
+      "station": "RIZHAO ORIENT → E14",
       "tonnage": "25,318",
       "time": "11-30 18:30"
     },
@@ -459,6 +451,14 @@
     },
     {
       "port": "평택",
+      "vessel": "INTRANS TINA",
+      "callSign": "-",
+      "station": "IPA → HD8",
+      "tonnage": "36,559",
+      "time": "12-01 07:00"
+    },
+    {
+      "port": "평택",
       "vessel": "PACIFIC SHENZHEN",
       "callSign": "9V8012",
       "station": "E7 → IPA",
@@ -488,6 +488,14 @@
       "station": "E1 → IPA",
       "tonnage": "43,810",
       "time": "12-01 11:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "ZHEN XIN",
+      "callSign": "V3HZ3",
+      "station": "HD12 → IPA",
+      "tonnage": "1,487",
+      "time": "12-01 12:00"
     },
     {
       "port": "평택",
@@ -727,7 +735,7 @@
       "callSign": "-",
       "station": "11 - PAL",
       "time": "11-30 11:30",
-      "pilot": "-",
+      "pilot": "CY(2)",
       "agent": "HAN IL",
       "tonnage": "6,280"
     },
@@ -853,16 +861,6 @@
     },
     {
       "port": "인천",
-      "vessel": "RUI YANG 8",
-      "callSign": "-",
-      "station": "N45 - PAL",
-      "time": "11-30 18:00",
-      "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "2,998"
-    },
-    {
-      "port": "인천",
       "vessel": "LIBERTY PEACE",
       "callSign": "-",
       "station": "52 - PAL",
@@ -940,6 +938,16 @@
       "pilot": "-",
       "agent": "MAERSK",
       "tonnage": "26,255"
+    },
+    {
+      "port": "인천",
+      "vessel": "RUI YANG 8",
+      "callSign": "-",
+      "station": "N45 - PAL",
+      "time": "11-30 23:00",
+      "pilot": "-",
+      "agent": "ONE INT",
+      "tonnage": "2,998"
     },
     {
       "port": "대산",
@@ -1391,8 +1399,8 @@
       "vessel": "LOTUS RISING",
       "callSign": "V7LA7",
       "station": "MDT-53 → PS2",
-      "time": "11-30 11:00",
-      "pilot": "-",
+      "time": "11-30 10:30",
+      "pilot": "LE / LT",
       "agent": "해양",
       "tonnage": "39,783",
       "transit": false,
@@ -1420,6 +1428,43 @@
         [
           "연락처",
           "041-681-7500"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "HL TAEAN",
+      "callSign": "HOAH",
+      "station": "PS2 → MDT-53",
+      "time": "11-30 12:00",
+      "pilot": "LE / LT",
+      "agent": "대동",
+      "tonnage": "79,560",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "16.03 m"
+        ],
+        [
+          "전장",
+          "273 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김황경"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
         ]
       ]
     },
@@ -1457,43 +1502,6 @@
         [
           "연락처",
           "010-3999-3187"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "HL TAEAN",
-      "callSign": "HOAH",
-      "station": "PS2 → MDT-53",
-      "time": "11-30 12:20",
-      "pilot": "-",
-      "agent": "대동",
-      "tonnage": "79,560",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "16.03 m"
-        ],
-        [
-          "전장",
-          "273 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "김황경"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
         ]
       ]
     },
