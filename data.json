@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 12:22",
+  "updatedAt": "2026-11-29 13:33",
   "schedules": [
     {
       "port": "평택",
@@ -349,7 +349,7 @@
       "port": "평택",
       "vessel": "REN HE",
       "callSign": "V3UW2",
-      "station": "IPA → E12",
+      "station": "IPA → E11",
       "tonnage": "1,499",
       "time": "11-29 17:00"
     },
@@ -373,7 +373,7 @@
       "port": "평택",
       "vessel": "MORNING CHERRY",
       "callSign": "3FOD5",
-      "station": "IPA → E3",
+      "station": "IPA → E4",
       "tonnage": "59,525",
       "time": "11-29 18:30"
     },
@@ -384,6 +384,14 @@
       "station": "E6 → IPA",
       "tonnage": "9,734",
       "time": "11-29 19:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ZENITH WIN",
+      "callSign": "D7ZW",
+      "station": "IPA → E12",
+      "tonnage": "2,223",
+      "time": "11-29 20:00"
     },
     {
       "port": "평택",
@@ -427,14 +435,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ZENITH WIN",
-      "callSign": "D7ZW",
-      "station": "IPA → E12",
-      "tonnage": "2,223",
-      "time": "11-29 21:00"
-    },
-    {
-      "port": "평택",
       "vessel": "DON QUIJOTE",
       "callSign": "LATE8",
       "station": "E3 → IPA",
@@ -467,19 +467,27 @@
     },
     {
       "port": "평택",
-      "vessel": "MARSA PRIDE",
-      "callSign": "3E4740",
-      "station": "E8 → IPA",
-      "tonnage": "26,836",
-      "time": "11-29 23:30"
-    },
-    {
-      "port": "평택",
       "vessel": "HAI DA 77",
       "callSign": "3E2209",
       "station": "GD9 → IPA",
       "tonnage": "2,988",
       "time": "11-30 01:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "MARSA PRIDE",
+      "callSign": "3E4740",
+      "station": "E8 → IPA",
+      "tonnage": "26,836",
+      "time": "11-30 01:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "GLOVIS SYMPHONY",
+      "callSign": "D7GX",
+      "station": "IPA → E1",
+      "tonnage": "64,546",
+      "time": "11-30 04:30"
     },
     {
       "port": "평택",
@@ -563,6 +571,22 @@
     },
     {
       "port": "평택",
+      "vessel": "CMA CGM DAYTONA",
+      "callSign": "9HA5940",
+      "station": "IPA → E4",
+      "tonnage": "71,631",
+      "time": "11-30 10:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "YONG DING HE",
+      "callSign": "3E7622",
+      "station": "IPA → E12",
+      "tonnage": "13,603",
+      "time": "11-30 10:00"
+    },
+    {
+      "port": "평택",
       "vessel": "RIZHAO ORIENT",
       "callSign": "HOAG",
       "station": "IPA → E14",
@@ -595,9 +619,17 @@
     },
     {
       "port": "평택",
+      "vessel": "LAKE SHIRASAGI",
+      "callSign": "5LOL5",
+      "station": "IPA → E2",
+      "tonnage": "71,631",
+      "time": "11-30 10:30"
+    },
+    {
+      "port": "평택",
       "vessel": "MORNING CHERRY",
       "callSign": "3FOD5",
-      "station": "E3 → E4",
+      "station": "E4 → E7",
       "tonnage": "59,525",
       "time": "11-30 11:00"
     },
@@ -608,6 +640,14 @@
       "station": "IPA → A",
       "tonnage": "958",
       "time": "11-30 11:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "VOLANS LEADER",
+      "callSign": "3EKZ6",
+      "station": "E2 → IPA",
+      "tonnage": "61,775",
+      "time": "11-30 11:30"
     },
     {
       "port": "평택",
@@ -651,10 +691,34 @@
     },
     {
       "port": "평택",
+      "vessel": "POSITIVE CHALLENGER",
+      "callSign": "D5AG5",
+      "station": "IPA → E6",
+      "tonnage": "43,810",
+      "time": "11-30 14:00"
+    },
+    {
+      "port": "평택",
       "vessel": "HUAN HANG 69",
       "callSign": "3E7698",
       "station": "IPA → HD7",
       "tonnage": "28,194",
+      "time": "11-30 15:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "HELIOS RAY",
+      "callSign": "C6BO7",
+      "station": "IPA → E1",
+      "tonnage": "71,177",
+      "time": "11-30 15:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "VOLANS LEADER",
+      "callSign": "3EKZ6",
+      "station": "IPA → E3",
+      "tonnage": "61,775",
       "time": "11-30 15:00"
     },
     {
@@ -680,6 +744,14 @@
       "station": "IPA → E8",
       "tonnage": "9,944",
       "time": "11-30 15:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "GLOVIS SYMPHONY",
+      "callSign": "D7GX",
+      "station": "E1 → E5",
+      "tonnage": "64,546",
+      "time": "11-30 16:00"
     },
     {
       "port": "평택",
@@ -731,10 +803,42 @@
     },
     {
       "port": "평택",
+      "vessel": "LAKE SHIRASAGI",
+      "callSign": "5LOL5",
+      "station": "E2 → E4",
+      "tonnage": "71,631",
+      "time": "11-30 21:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "POSITIVE CHALLENGER",
+      "callSign": "D5AG5",
+      "station": "E6 → E1",
+      "tonnage": "43,810",
+      "time": "11-30 21:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "MORNING CHERRY",
+      "callSign": "3FOD5",
+      "station": "E7 → E2",
+      "tonnage": "59,525",
+      "time": "11-30 21:00"
+    },
+    {
+      "port": "평택",
       "vessel": "SHAO YUN",
       "callSign": "BPOB2",
       "station": "IPA → E6",
       "tonnage": "5,272",
+      "time": "11-30 21:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "HELIOS RAY",
+      "callSign": "C6BO7",
+      "station": "E1 → IPA",
+      "tonnage": "71,177",
       "time": "11-30 21:00"
     },
     {
@@ -1152,11 +1256,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1255,11 +1359,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1325,11 +1429,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1362,11 +1466,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1465,11 +1569,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1539,11 +1643,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1646,11 +1750,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1763,10 +1867,47 @@
     },
     {
       "port": "대산",
+      "vessel": "CRANE SPICA",
+      "callSign": "3FEG8",
+      "station": "PS3 → MDK-16",
+      "time": "11-29 13:00",
+      "pilot": "ST",
+      "agent": "대동",
+      "tonnage": "4,416",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "5.00 m"
+        ],
+        [
+          "전장",
+          "107 m"
+        ],
+        [
+          "접안",
+          "좌현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김만수"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "AZALEA",
       "callSign": "D7QF",
-      "station": "PS2-2 → WAA-04",
-      "time": "11-29 13:00",
+      "station": "PS2-2 → WAA-08",
+      "time": "11-29 13:30",
       "pilot": "LE",
       "agent": "우진",
       "tonnage": "8,239",
@@ -1796,80 +1937,6 @@
     },
     {
       "port": "대산",
-      "vessel": "CRANE SPICA",
-      "callSign": "3FEG8",
-      "station": "PS3 → MDK-16",
-      "time": "11-29 13:00",
-      "pilot": "ST",
-      "agent": "대동",
-      "tonnage": "4,416",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "107 m"
-        ],
-        [
-          "접안",
-          "좌현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "유재황"
-        ],
-        [
-          "연락처",
-          "010-5456-5649"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "CRANE SOL",
-      "callSign": "H9HZ",
-      "station": "PS3 → MDS-32",
-      "time": "11-29 13:30",
-      "pilot": "PG",
-      "agent": "에이스",
-      "tonnage": "4,417",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.00 m"
-        ],
-        [
-          "전장",
-          "99 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김민수"
-        ],
-        [
-          "연락처",
-          "041-668-1995"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "MOON STAR",
       "callSign": "5LOE7",
       "station": "PS2 → WAA-08",
@@ -1890,6 +1957,43 @@
         [
           "접안",
           "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "김민수"
+        ],
+        [
+          "연락처",
+          "041-668-1995"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "CRANE SOL",
+      "callSign": "H9HZ",
+      "station": "PS3 → MDS-32",
+      "time": "11-29 13:55",
+      "pilot": "PG",
+      "agent": "에이스",
+      "tonnage": "4,417",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "7.00 m"
+        ],
+        [
+          "전장",
+          "99 m"
+        ],
+        [
+          "접안",
+          "우현"
         ],
         [
           "화물",
@@ -1934,11 +2038,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -1971,11 +2075,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -2181,11 +2285,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
@@ -2288,11 +2392,11 @@
         ],
         [
           "담당자",
-          "유재황"
+          "김만수"
         ],
         [
           "연락처",
-          "010-5456-5649"
+          "041-664-8644"
         ]
       ]
     },
