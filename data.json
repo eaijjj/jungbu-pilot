@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 00:39",
+  "updatedAt": "2026-11-30 01:41",
   "schedules": [
     {
       "port": "평택",
@@ -883,16 +883,6 @@
     },
     {
       "port": "인천",
-      "vessel": "NORDAGER MAERSK",
-      "callSign": "-",
-      "station": "NPPS - HJIT1",
-      "time": "11-30 21:00",
-      "pilot": "-",
-      "agent": "MAERSK",
-      "tonnage": "26,255"
-    },
-    {
-      "port": "인천",
       "vessel": "HARRIER",
       "callSign": "-",
       "station": "NPPS - SNCT3",
@@ -940,6 +930,16 @@
       "pilot": "-",
       "agent": "ALLWAYS",
       "tonnage": "9,940"
+    },
+    {
+      "port": "인천",
+      "vessel": "NORDAGER MAERSK",
+      "callSign": "-",
+      "station": "NPPS - HJIT2",
+      "time": "11-30 23:00",
+      "pilot": "-",
+      "agent": "MAERSK",
+      "tonnage": "26,255"
     },
     {
       "port": "대산",
