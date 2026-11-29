@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 20:20",
+  "updatedAt": "2026-11-29 21:19",
   "schedules": [
     {
       "port": "평택",
@@ -743,6 +743,14 @@
       "callSign": "HOA2334",
       "station": "A → IPA",
       "tonnage": "958",
+      "time": "11-30 16:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "GRAND COSMO",
+      "callSign": "V7B3359",
+      "station": "E3 → IPA",
+      "tonnage": "59,217",
       "time": "11-30 16:00"
     },
     {
