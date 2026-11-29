@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 01:41",
+  "updatedAt": "2026-11-30 02:40",
   "schedules": [
     {
       "port": "평택",
@@ -616,7 +616,7 @@
       "vessel": "AN TAI YUAN",
       "callSign": "-",
       "station": "N15 - PAL",
-      "time": "11-30 08:00",
+      "time": "11-30 07:30",
       "pilot": "BC(2)",
       "agent": "HAN IL",
       "tonnage": "7,498"
