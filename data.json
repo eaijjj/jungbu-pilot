@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 22:37",
+  "updatedAt": "2026-11-29 23:43",
   "schedules": [
     {
       "port": "평택",
@@ -427,14 +427,6 @@
     },
     {
       "port": "평택",
-      "vessel": "SEA FOREST",
-      "callSign": "HSB4555",
-      "station": "W5 → IPA",
-      "tonnage": "7,436",
-      "time": "11-30 01:00"
-    },
-    {
-      "port": "평택",
       "vessel": "DL DIAMOND",
       "callSign": "DSPQ4",
       "station": "E9 → IPA",
@@ -551,6 +543,14 @@
       "callSign": "3E2209",
       "station": "GD9 → IPA",
       "tonnage": "2,988",
+      "time": "11-30 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SEA FOREST",
+      "callSign": "HSB4555",
+      "station": "W5 → IPA",
+      "tonnage": "7,436",
       "time": "11-30 09:00"
     },
     {
