@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 21:19",
+  "updatedAt": "2026-11-29 22:37",
   "schedules": [
     {
       "port": "평택",
@@ -427,14 +427,6 @@
     },
     {
       "port": "평택",
-      "vessel": "HAI DA 77",
-      "callSign": "3E2209",
-      "station": "GD9 → IPA",
-      "tonnage": "2,988",
-      "time": "11-30 01:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SEA FOREST",
       "callSign": "HSB4555",
       "station": "W5 → IPA",
@@ -483,9 +475,9 @@
     },
     {
       "port": "평택",
-      "vessel": "GNS HARVEST",
+      "vessel": "풍협2특",
       "callSign": "3ELB7",
-      "station": "HD4 → HD6",
+      "station": "GNS HARVEST → HD4",
       "tonnage": "40,042",
       "time": "11-30 07:00"
     },
@@ -511,14 +503,6 @@
       "callSign": "5LDL7",
       "station": "GD5 → IPA",
       "tonnage": "25,852",
-      "time": "11-30 07:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "IONIC KLEOS",
-      "callSign": "V7DX4",
-      "station": "HD6 → JANG",
-      "tonnage": "43,013",
       "time": "11-30 07:00"
     },
     {
@@ -559,6 +543,14 @@
       "callSign": "HOA2334",
       "station": "A → IPA",
       "tonnage": "958",
+      "time": "11-30 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "HAI DA 77",
+      "callSign": "3E2209",
+      "station": "GD9 → IPA",
+      "tonnage": "2,988",
       "time": "11-30 09:00"
     },
     {
