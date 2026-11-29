@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 05:45",
+  "updatedAt": "2026-11-30 06:42",
   "schedules": [
     {
       "port": "평택",
@@ -575,9 +575,9 @@
       "port": "인천",
       "vessel": "HAOYUE",
       "callSign": "-",
-      "station": "JANG - YHD2",
+      "station": "JANG - 취소",
       "time": "11-30 07:00",
-      "pilot": "CR(2)",
+      "pilot": "CR(1)",
       "agent": "H-SHIPP",
       "tonnage": "44,127"
     },
@@ -605,9 +605,9 @@
       "port": "인천",
       "vessel": "ODYSSEAS L",
       "callSign": "-",
-      "station": "JANG - YHD1",
+      "station": "JANG - 취소",
       "time": "11-30 07:30",
-      "pilot": "CY(2)",
+      "pilot": "CY(1)",
       "agent": "H-SHIPP",
       "tonnage": "44,180"
     },
@@ -657,7 +657,7 @@
       "callSign": "-",
       "station": "LNG2 - DONG",
       "time": "11-30 09:00",
-      "pilot": "KB(3) KU(3)",
+      "pilot": "KB(3) CR(3)",
       "agent": "UNIPROS",
       "tonnage": "115,408"
     },
@@ -1248,6 +1248,39 @@
     },
     {
       "port": "대산",
+      "vessel": "DHT COLT",
+      "callSign": "V7A3387",
+      "station": "WAA-12 MDK → SPM-01",
+      "time": "11-30 07:30",
+      "pilot": "JK / YM",
+      "agent": "대동",
+      "tonnage": "163,875",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "20.40 m"
+        ],
+        [
+          "전장",
+          "336 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김황경"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "LIMBO",
       "callSign": "V7B2918",
       "station": "MDS-37 → PS2",
@@ -1317,39 +1350,6 @@
         [
           "연락처",
           "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "DHT COLT",
-      "callSign": "V7A3387",
-      "station": "WAA-12 MDK → SPM-01",
-      "time": "11-30 08:00",
-      "pilot": "JK / YM",
-      "agent": "대동",
-      "tonnage": "163,875",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "20.40 m"
-        ],
-        [
-          "전장",
-          "336 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "김황경"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
         ]
       ]
     },
