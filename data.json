@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 11:23",
+  "updatedAt": "2026-11-30 12:37",
   "schedules": [
     {
       "port": "평택",
@@ -219,14 +219,6 @@
     },
     {
       "port": "평택",
-      "vessel": "BAO HAI TUN",
-      "callSign": "BPLQ",
-      "station": "W1 → E10",
-      "tonnage": "2,984",
-      "time": "11-30 15:00"
-    },
-    {
-      "port": "평택",
       "vessel": "HUAN HANG 69",
       "callSign": "3E7698",
       "station": "IPA → HD7",
@@ -247,14 +239,6 @@
       "callSign": "3EKZ6",
       "station": "IPA → E3",
       "tonnage": "61,775",
-      "time": "11-30 15:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "SUPER INFINITY",
-      "callSign": "D8SF",
-      "station": "E10 → IPA",
-      "tonnage": "10,569",
       "time": "11-30 15:00"
     },
     {
@@ -403,14 +387,6 @@
     },
     {
       "port": "평택",
-      "vessel": "BAO HAI TUN",
-      "callSign": "BPLQ",
-      "station": "E10 → IPA",
-      "tonnage": "2,984",
-      "time": "11-30 22:30"
-    },
-    {
-      "port": "평택",
       "vessel": "XIN SHENG SHENG 7",
       "callSign": "3E3710",
       "station": "W7 → IPA",
@@ -435,11 +411,27 @@
     },
     {
       "port": "평택",
+      "vessel": "YUAN CHEN 27",
+      "callSign": "V3IU3",
+      "station": "IPA → W5",
+      "tonnage": "2,995",
+      "time": "12-01 06:30"
+    },
+    {
+      "port": "평택",
       "vessel": "SERI CAMELLIA",
       "callSign": "9MVR8",
       "station": "JANG → LNG2",
       "tonnage": "133,948",
       "time": "12-01 06:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "BAO HAI TUN",
+      "callSign": "BPLQ",
+      "station": "W1 → E10",
+      "tonnage": "2,984",
+      "time": "12-01 07:00"
     },
     {
       "port": "평택",
@@ -471,6 +463,14 @@
       "callSign": "9V8012",
       "station": "E7 → IPA",
       "tonnage": "9,940",
+      "time": "12-01 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUPER INFINITY",
+      "callSign": "D8SF",
+      "station": "E10 → IPA",
+      "tonnage": "10,569",
       "time": "12-01 07:00"
     },
     {
@@ -531,6 +531,14 @@
     },
     {
       "port": "평택",
+      "vessel": "BAO HAI TUN",
+      "callSign": "BPLQ",
+      "station": "E10 → IPA",
+      "tonnage": "2,984",
+      "time": "12-01 15:00"
+    },
+    {
+      "port": "평택",
       "vessel": "BUM YOUNG",
       "callSign": "D7TV",
       "station": "IPA → E10",
@@ -560,6 +568,14 @@
       "station": "IFT2 → IPA",
       "tonnage": "33,165",
       "time": "12-01 18:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "TONG YU",
+      "callSign": "3E8722",
+      "station": "IPA → E11",
+      "tonnage": "9,995",
+      "time": "12-01 21:00"
     },
     {
       "port": "평택",
@@ -1535,11 +1551,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1572,11 +1588,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1609,11 +1625,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1646,11 +1662,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -2239,11 +2255,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -2318,39 +2334,6 @@
         [
           "연락처",
           "041-674-0474"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "HONG KAI",
-      "callSign": "BONU9",
-      "station": "PS3 → MDS-35",
-      "time": "12-01 05:30",
-      "pilot": "-",
-      "agent": "수정",
-      "tonnage": "4,765",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.70 m"
-        ],
-        [
-          "전장",
-          "109 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "정하용"
-        ],
-        [
-          "연락처",
-          "010-4860-9211"
         ]
       ]
     },
