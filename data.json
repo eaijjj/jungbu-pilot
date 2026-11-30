@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 03:05",
+  "updatedAt": "2026-12-01 04:37",
   "schedules": [
     {
       "port": "평택",
@@ -735,7 +735,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-01 09:00",
-      "pilot": "-",
+      "pilot": "RZ(3) UM(3)",
       "agent": "UNIPROS",
       "tonnage": "95,381"
     },
@@ -745,7 +745,7 @@
       "callSign": "-",
       "station": "JANG - E1GT",
       "time": "12-01 10:00",
-      "pilot": "-",
+      "pilot": "JU(3) OS(2)",
       "agent": "ARA AGE",
       "tonnage": "49,943"
     },
