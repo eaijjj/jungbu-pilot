@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 06:50",
+  "updatedAt": "2026-12-01 08:02",
   "schedules": [
     {
       "port": "평택",
@@ -701,21 +701,11 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-01 08:30",
-      "pilot": "JJ(3)",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "FORTUNE KAREN",
       "callSign": "-",
       "station": "PAL - N-HOB",
       "time": "12-01 08:30",
-      "pilot": "SK(3)",
+      "pilot": "JJ(3)",
       "agent": "Joa Shi",
       "tonnage": "7,699"
     },
@@ -741,6 +731,16 @@
     },
     {
       "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-01 09:20",
+      "pilot": "UM(2)",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
+    },
+    {
+      "port": "인천",
       "vessel": "LUPINUS PLANET",
       "callSign": "-",
       "station": "JANG - E1GT",
@@ -754,8 +754,8 @@
       "vessel": "NORDAGER MAERSK",
       "callSign": "-",
       "station": "HJIT2 - NPPS",
-      "time": "12-01 10:00",
-      "pilot": "-",
+      "time": "12-01 10:30",
+      "pilot": "GN(2)",
       "agent": "MAERSK",
       "tonnage": "26,255"
     },
@@ -764,8 +764,8 @@
       "vessel": "HE YUAN 1",
       "callSign": "-",
       "station": "PAL - E1CT",
-      "time": "12-01 12:00",
-      "pilot": "-",
+      "time": "12-01 10:30",
+      "pilot": "GD(3)",
       "agent": "QININ F",
       "tonnage": "9,030"
     },
@@ -834,7 +834,7 @@
       "vessel": "XIN XIANG XUE LAN",
       "callSign": "-",
       "station": "NIPT5 - PAL",
-      "time": "12-01 18:30",
+      "time": "12-01 20:20",
       "pilot": "-",
       "agent": "HAN JOO",
       "tonnage": "32,729"
