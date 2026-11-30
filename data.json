@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 20:36",
+  "updatedAt": "2026-11-30 22:04",
   "schedules": [
     {
       "port": "평택",
@@ -427,18 +427,18 @@
     },
     {
       "port": "평택",
-      "vessel": "NEW GRAND PEACE",
-      "callSign": "H3OX",
-      "station": "IPA → IFT2",
-      "tonnage": "33,165",
-      "time": "12-01 09:00"
-    },
-    {
-      "port": "평택",
       "vessel": "DYNAWAY PIONEER",
       "callSign": "3E3763",
       "station": "IPA → GD1",
       "tonnage": "2,995",
+      "time": "12-01 09:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "NEW GRAND PEACE",
+      "callSign": "H3OX",
+      "station": "IPA → IFT2",
+      "tonnage": "33,165",
       "time": "12-01 09:30"
     },
     {
@@ -2486,43 +2486,6 @@
     },
     {
       "port": "대산",
-      "vessel": "DRACO",
-      "callSign": "9VET6",
-      "station": "PS2 → MDS-36",
-      "time": "12-01 08:00",
-      "pilot": "KS",
-      "agent": "스타",
-      "tonnage": "29,260",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "11.00 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "GAS VALERIA",
       "callSign": "3E7866",
       "station": "WAA-05 → MDK-19",
@@ -2555,6 +2518,43 @@
         [
           "연락처",
           "041-681-9596"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "DRACO",
+      "callSign": "9VET6",
+      "station": "PS2 → MDS-36",
+      "time": "12-01 08:00",
+      "pilot": "KS",
+      "agent": "스타",
+      "tonnage": "29,260",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "11.00 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
         ]
       ]
     },
@@ -2662,43 +2662,6 @@
         [
           "연락처",
           "010-4860-9211"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "CATHERINE GRACE",
-      "callSign": "V7A5777",
-      "station": "PS2 → WAA-08",
-      "time": "12-01 09:30",
-      "pilot": "KY",
-      "agent": "스타",
-      "tonnage": "29,770",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "12.00 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
         ]
       ]
     },
