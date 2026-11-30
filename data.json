@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 19:15",
+  "updatedAt": "2026-11-30 20:36",
   "schedules": [
     {
       "port": "평택",
@@ -1059,6 +1059,16 @@
     },
     {
       "port": "인천",
+      "vessel": "HUADONG PEARL 8",
+      "callSign": "-",
+      "station": "NIPT5 - PAL",
+      "time": "11-30 20:40",
+      "pilot": "CH(2)",
+      "agent": "HUADONG",
+      "tonnage": "35,092"
+    },
+    {
+      "port": "인천",
       "vessel": "SKY TIARA",
       "callSign": "-",
       "station": "HJIT2 - NPPS",
@@ -1066,16 +1076,6 @@
       "pilot": "JK(2)",
       "agent": "ALLWAYS",
       "tonnage": "9,940"
-    },
-    {
-      "port": "인천",
-      "vessel": "HUADONG PEARL 8",
-      "callSign": "-",
-      "station": "NIPT5 - PAL",
-      "time": "11-30 21:00",
-      "pilot": "CH(2)",
-      "agent": "HUADONG",
-      "tonnage": "35,092"
     },
     {
       "port": "인천",
@@ -2486,43 +2486,6 @@
     },
     {
       "port": "대산",
-      "vessel": "GAS VALERIA",
-      "callSign": "3E7866",
-      "station": "WAA-05 → MDK-19",
-      "time": "12-01 08:00",
-      "pilot": "PG",
-      "agent": "우진",
-      "tonnage": "4,312",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.00 m"
-        ],
-        [
-          "전장",
-          "100 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "이세민"
-        ],
-        [
-          "연락처",
-          "041-681-9596"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "DRACO",
       "callSign": "9VET6",
       "station": "PS2 → MDS-36",
@@ -2560,22 +2523,22 @@
     },
     {
       "port": "대산",
-      "vessel": "SANAM",
-      "callSign": "HZMK",
-      "station": "PS2 → MDN-11",
+      "vessel": "GAS VALERIA",
+      "callSign": "3E7866",
+      "station": "WAA-05 → MDK-19",
       "time": "12-01 08:00",
-      "pilot": "LE / GB",
-      "agent": "스타",
-      "tonnage": "154,499",
+      "pilot": "PG",
+      "agent": "우진",
+      "tonnage": "4,312",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "15.60 m"
+          "6.00 m"
         ],
         [
           "전장",
-          "329 m"
+          "100 m"
         ],
         [
           "접안",
@@ -2587,11 +2550,11 @@
         ],
         [
           "담당자",
-          "장재영"
+          "이세민"
         ],
         [
           "연락처",
-          "041-429-2920"
+          "041-681-9596"
         ]
       ]
     },
@@ -2671,6 +2634,39 @@
     },
     {
       "port": "대산",
+      "vessel": "ORIENTAL FRONTIER",
+      "callSign": "DSQM7",
+      "station": "MDT-63 → PS4",
+      "time": "12-01 09:30",
+      "pilot": "ST",
+      "agent": "수정",
+      "tonnage": "39,052",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.50 m"
+        ],
+        [
+          "전장",
+          "224 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "정하용"
+        ],
+        [
+          "연락처",
+          "010-4860-9211"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "CATHERINE GRACE",
       "callSign": "V7A5777",
       "station": "PS2 → WAA-08",
@@ -2703,39 +2699,6 @@
         [
           "연락처",
           "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "ORIENTAL FRONTIER",
-      "callSign": "DSQM7",
-      "station": "MDT-63 → PS4",
-      "time": "12-01 09:30",
-      "pilot": "ST",
-      "agent": "수정",
-      "tonnage": "39,052",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.50 m"
-        ],
-        [
-          "전장",
-          "224 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "정하용"
-        ],
-        [
-          "연락처",
-          "010-4860-9211"
         ]
       ]
     },
@@ -2881,11 +2844,48 @@
     },
     {
       "port": "대산",
+      "vessel": "SANAM",
+      "callSign": "HZMK",
+      "station": "PS2 → MDN-11",
+      "time": "12-01 12:00",
+      "pilot": "LE / GB",
+      "agent": "스타",
+      "tonnage": "154,499",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "15.60 m"
+        ],
+        [
+          "전장",
+          "329 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "ORIENTAL LEADER",
       "callSign": "DSRL5",
       "station": "PS3 → PS4",
       "time": "12-01 12:30",
-      "pilot": "GB / KS",
+      "pilot": "KS",
       "agent": "수정",
       "tonnage": "50,623",
       "transit": false,
@@ -2951,7 +2951,7 @@
       "callSign": "DSRL5",
       "station": "PS4 → MDT-63",
       "time": "12-01 13:30",
-      "pilot": "GB / KS",
+      "pilot": "KS",
       "agent": "수정",
       "tonnage": "50,623",
       "transit": false,
