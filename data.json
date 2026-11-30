@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 04:37",
+  "updatedAt": "2026-12-01 05:42",
   "schedules": [
     {
       "port": "평택",
@@ -671,16 +671,6 @@
     },
     {
       "port": "인천",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "-",
-      "station": "PAL - N-HOB",
-      "time": "12-01 07:30",
-      "pilot": "JK(2)",
-      "agent": "Joa Shi",
-      "tonnage": "7,699"
-    },
-    {
-      "port": "인천",
       "vessel": "HAOYUE",
       "callSign": "-",
       "station": "JANG - YHD2",
@@ -721,6 +711,16 @@
     },
     {
       "port": "인천",
+      "vessel": "FORTUNE KAREN",
+      "callSign": "-",
+      "station": "PAL - N-HOB",
+      "time": "12-01 08:30",
+      "pilot": "SK(3)",
+      "agent": "Joa Shi",
+      "tonnage": "7,699"
+    },
+    {
+      "port": "인천",
       "vessel": "ZHONG YANG SHUN",
       "callSign": "-",
       "station": "51 - PAL",
@@ -735,7 +735,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-01 09:00",
-      "pilot": "RZ(3) UM(3)",
+      "pilot": "OS(2) RZ(3)",
       "agent": "UNIPROS",
       "tonnage": "95,381"
     },
@@ -745,7 +745,7 @@
       "callSign": "-",
       "station": "JANG - E1GT",
       "time": "12-01 10:00",
-      "pilot": "JU(3) OS(2)",
+      "pilot": "JU(3) JK(3)",
       "agent": "ARA AGE",
       "tonnage": "49,943"
     },
