@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 08:40",
+  "updatedAt": "2026-11-30 09:58",
   "schedules": [
     {
       "port": "평택",
@@ -323,14 +323,6 @@
     },
     {
       "port": "평택",
-      "vessel": "XIN QUN DAO",
-      "callSign": "H3OI",
-      "station": "IPA → E15",
-      "tonnage": "7,808",
-      "time": "11-30 17:00"
-    },
-    {
-      "port": "평택",
       "vessel": "REN HE",
       "callSign": "V3UW2",
       "station": "E11 → IPA",
@@ -447,7 +439,7 @@
       "callSign": "9VDP3",
       "station": "JANG → W9",
       "tonnage": "43,223",
-      "time": "12-01 05:00"
+      "time": "12-01 05:30"
     },
     {
       "port": "평택",
@@ -483,6 +475,22 @@
     },
     {
       "port": "평택",
+      "vessel": "XIN QUN DAO",
+      "callSign": "H3OI",
+      "station": "IPA → E15",
+      "tonnage": "7,808",
+      "time": "12-01 08:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "NEW GRAND PEACE",
+      "callSign": "H3OX",
+      "station": "IPA → IFT2",
+      "tonnage": "33,165",
+      "time": "12-01 09:00"
+    },
+    {
+      "port": "평택",
       "vessel": "POSITIVE CHALLENGER",
       "callSign": "D5AG5",
       "station": "E1 → IPA",
@@ -512,6 +520,14 @@
       "station": "SK → JANG",
       "tonnage": "46,945",
       "time": "12-01 14:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "NEW GRAND PEACE",
+      "callSign": "H3OX",
+      "station": "IFT2 → IPA",
+      "tonnage": "33,165",
+      "time": "12-01 18:30"
     },
     {
       "port": "평택",
@@ -745,7 +761,7 @@
       "callSign": "-",
       "station": "PAL - 60",
       "time": "11-30 12:00",
-      "pilot": "-",
+      "pilot": "GD(3) GH(3)",
       "agent": "NEW INC",
       "tonnage": "25,852"
     },
@@ -755,26 +771,16 @@
       "callSign": "-",
       "station": "PAL - ICT2",
       "time": "11-30 12:00",
-      "pilot": "-",
+      "pilot": "KU(3)",
       "agent": "ALLWAYS",
       "tonnage": "18,658"
-    },
-    {
-      "port": "인천",
-      "vessel": "GAIN OCEAN",
-      "callSign": "-",
-      "station": "PAL - N12",
-      "time": "11-30 12:00",
-      "pilot": "-",
-      "agent": "TAE DON",
-      "tonnage": "4,912"
     },
     {
       "port": "인천",
       "vessel": "A ROKKO",
       "callSign": "-",
       "station": "NPPS - HJIT3",
-      "time": "11-30 14:00",
+      "time": "11-30 14:10",
       "pilot": "-",
       "agent": "COSCO K",
       "tonnage": "9,562"
@@ -811,6 +817,16 @@
     },
     {
       "port": "인천",
+      "vessel": "GAIN OCEAN",
+      "callSign": "-",
+      "station": "PAL - N12",
+      "time": "11-30 16:00",
+      "pilot": "-",
+      "agent": "TAE DON",
+      "tonnage": "4,912"
+    },
+    {
+      "port": "인천",
       "vessel": "SE KELLY",
       "callSign": "-",
       "station": "JANG - N14",
@@ -821,16 +837,6 @@
     },
     {
       "port": "인천",
-      "vessel": "TRI FRIEND",
-      "callSign": "-",
-      "station": "PAL - 41",
-      "time": "11-30 17:00",
-      "pilot": "-",
-      "agent": "SEA &I",
-      "tonnage": "7,141"
-    },
-    {
-      "port": "인천",
       "vessel": "ORIENTAL PEARL 8",
       "callSign": "-",
       "station": "NIPT2 - PAL",
@@ -838,16 +844,6 @@
       "pilot": "-",
       "agent": "DONGGAN",
       "tonnage": "24,748"
-    },
-    {
-      "port": "인천",
-      "vessel": "HE YUAN 1",
-      "callSign": "-",
-      "station": "PAL - E1CT",
-      "time": "11-30 18:00",
-      "pilot": "-",
-      "agent": "QININ F",
-      "tonnage": "9,030"
     },
     {
       "port": "인천",
@@ -878,6 +874,16 @@
       "pilot": "-",
       "agent": "WEIDONG",
       "tonnage": "29,554"
+    },
+    {
+      "port": "인천",
+      "vessel": "TRI FRIEND",
+      "callSign": "-",
+      "station": "PAL - 41",
+      "time": "11-30 20:00",
+      "pilot": "-",
+      "agent": "SEA &I",
+      "tonnage": "7,141"
     },
     {
       "port": "인천",
@@ -974,7 +980,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1011,7 +1017,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1048,7 +1054,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1180,7 +1186,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1246,7 +1252,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1279,7 +1285,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1433,43 +1439,6 @@
     },
     {
       "port": "대산",
-      "vessel": "HL TAEAN",
-      "callSign": "HOAH",
-      "station": "PS2 → MDT-53",
-      "time": "11-30 12:00",
-      "pilot": "LE / LT",
-      "agent": "대동",
-      "tonnage": "79,560",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "16.03 m"
-        ],
-        [
-          "전장",
-          "273 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "김황경"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "VARI TRADER",
       "callSign": "H3XM",
       "station": "PS2-2 → MDH-21",
@@ -1497,65 +1466,36 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
     {
       "port": "대산",
-      "vessel": "DL DIAMOND",
-      "callSign": "DSPQ4",
-      "station": "PS3 → MDK-17",
-      "time": "11-30 13:00",
-      "pilot": "GM",
-      "agent": "동양",
-      "tonnage": "5,598",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "113 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김영수"
-        ],
-        [
-          "연락처",
-          "041-667-2033"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "CASTOR",
-      "callSign": "V7A2468",
-      "station": "MDN-11 → PS2",
-      "time": "11-30 13:30",
-      "pilot": "PG",
+      "vessel": "HL TAEAN",
+      "callSign": "HOAH",
+      "station": "PS2 → MDT-53",
+      "time": "11-30 12:00",
+      "pilot": "LE / LT",
       "agent": "대동",
-      "tonnage": "29,917",
+      "tonnage": "79,560",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "11.00 m"
+          "16.03 m"
         ],
         [
           "전장",
-          "183 m"
+          "273 m"
+        ],
+        [
+          "접안",
+          "우현"
         ],
         [
           "화물",
@@ -1563,11 +1503,85 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
           "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "CORAL ACROPORA",
+      "callSign": "PCIG",
+      "station": "MDS-33 → PS3",
+      "time": "11-30 13:15",
+      "pilot": "GM",
+      "agent": "수정",
+      "tonnage": "6,288",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.50 m"
+        ],
+        [
+          "전장",
+          "115 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "정하용"
+        ],
+        [
+          "연락처",
+          "010-4860-9211"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "HONG KAI",
+      "callSign": "BONU9",
+      "station": "PS3 → MDS-33",
+      "time": "11-30 13:15",
+      "pilot": "GB",
+      "agent": "수정",
+      "tonnage": "4,765",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "109 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "정하용"
+        ],
+        [
+          "연락처",
+          "010-4860-9211"
         ]
       ]
     },
@@ -1600,11 +1614,44 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "CASTOR",
+      "callSign": "V7A2468",
+      "station": "MDN-11 → PS2",
+      "time": "11-30 13:30",
+      "pilot": "PG",
+      "agent": "대동",
+      "tonnage": "29,917",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "11.00 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김만수"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
         ]
       ]
     },
@@ -1633,7 +1680,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1703,7 +1750,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1806,7 +1853,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1839,7 +1886,7 @@
         ],
         [
           "담당자",
-          "현동준"
+          "이세민"
         ],
         [
           "연락처",
@@ -1872,7 +1919,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1905,48 +1952,11 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
           "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "D8BU",
-      "station": "MDK-16 → PS2",
-      "time": "11-30 18:30",
-      "pilot": "LE",
-      "agent": "대산",
-      "tonnage": "7,699",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.40 m"
-        ],
-        [
-          "전장",
-          "116 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
         ]
       ]
     },
@@ -1975,7 +1985,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1985,22 +1995,22 @@
     },
     {
       "port": "대산",
-      "vessel": "DS VEGA",
-      "callSign": "D7BX",
-      "station": "MDS-37 → PS2",
-      "time": "11-30 19:00",
-      "pilot": "KS",
+      "vessel": "FORTUNE KAREN",
+      "callSign": "D8BU",
+      "station": "MDK-16 → PS2",
+      "time": "11-30 18:30",
+      "pilot": "LE",
       "agent": "대산",
-      "tonnage": "8,242",
+      "tonnage": "7,699",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "8.20 m"
+          "7.40 m"
         ],
         [
           "전장",
-          "120 m"
+          "116 m"
         ],
         [
           "접안",
@@ -2059,6 +2069,43 @@
     },
     {
       "port": "대산",
+      "vessel": "DS VEGA",
+      "callSign": "D7BX",
+      "station": "MDS-37 → PS2",
+      "time": "11-30 19:00",
+      "pilot": "KS",
+      "agent": "대산",
+      "tonnage": "8,242",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "8.20 m"
+        ],
+        [
+          "전장",
+          "120 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "KUN SHUN",
       "callSign": "BOGI3",
       "station": "PS3 → MDH-24",
@@ -2086,48 +2133,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "HONG KAI",
-      "callSign": "BONU9",
-      "station": "PS3 → MDS-32",
-      "time": "11-30 19:30",
-      "pilot": "JK",
-      "agent": "수정",
-      "tonnage": "4,765",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "109 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "류승철"
-        ],
-        [
-          "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
@@ -2202,43 +2212,6 @@
         [
           "연락처",
           "041-668-1995"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "CORAL ACROPORA",
-      "callSign": "PCIG",
-      "station": "MDS-33 → PS3",
-      "time": "11-30 20:00",
-      "pilot": "GB",
-      "agent": "수정",
-      "tonnage": "6,288",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.50 m"
-        ],
-        [
-          "전장",
-          "115 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "류승철"
-        ],
-        [
-          "연락처",
-          "010-3999-3187"
         ]
       ]
     },
