@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 02:16",
+  "updatedAt": "2026-12-02 04:16",
   "schedules": [
     {
       "port": "평택",
@@ -505,7 +505,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-02 08:00",
-      "pilot": "-",
+      "pilot": "GH(1)",
       "agent": "ALLWAYS",
       "tonnage": "17,933"
     },
@@ -515,7 +515,7 @@
       "callSign": "-",
       "station": "PAL - N41",
       "time": "12-02 08:00",
-      "pilot": "-",
+      "pilot": "KX(1)",
       "agent": "MASTER",
       "tonnage": "23,753"
     },
@@ -525,7 +525,7 @@
       "callSign": "-",
       "station": "PAL - NIPT2",
       "time": "12-02 08:30",
-      "pilot": "-",
+      "pilot": "JJ(2)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
     },
@@ -535,7 +535,7 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-02 09:00",
-      "pilot": "-",
+      "pilot": "OS(2)",
       "agent": "HUADONG",
       "tonnage": "35,092"
     },
@@ -545,7 +545,7 @@
       "callSign": "-",
       "station": "PAL - NIPT4",
       "time": "12-02 09:30",
-      "pilot": "-",
+      "pilot": "RZ(2)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
     },
@@ -555,7 +555,7 @@
       "callSign": "-",
       "station": "SNCT2 - NPPS",
       "time": "12-02 10:00",
-      "pilot": "-",
+      "pilot": "GH(2)",
       "agent": "COSCO K",
       "tonnage": "5,250"
     },
@@ -565,7 +565,7 @@
       "callSign": "-",
       "station": "PAL - 72",
       "time": "12-02 10:00",
-      "pilot": "-",
+      "pilot": "UM(2) JK(1)",
       "agent": "NEW INC",
       "tonnage": "44,232"
     },
@@ -575,7 +575,7 @@
       "callSign": "-",
       "station": "PAL - N21",
       "time": "12-02 10:00",
-      "pilot": "-",
+      "pilot": "GJ(2)",
       "agent": "TAE DON",
       "tonnage": "1,490"
     },
@@ -585,7 +585,7 @@
       "callSign": "-",
       "station": "SKI 3 - DONG",
       "time": "12-02 11:30",
-      "pilot": "-",
+      "pilot": "KX(3) GN(3)",
       "agent": "HAN IL",
       "tonnage": "166,223"
     },
