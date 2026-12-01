@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 06:27",
+  "updatedAt": "2026-12-02 08:13",
   "schedules": [
     {
       "port": "평택",
@@ -395,6 +395,14 @@
     },
     {
       "port": "평택",
+      "vessel": "YUAN CHEN 27",
+      "callSign": "V3IU3",
+      "station": "W5 → IPA",
+      "tonnage": "2,995",
+      "time": "12-03 12:00"
+    },
+    {
+      "port": "평택",
       "vessel": "MATTERHORN EXPLORER",
       "callSign": "5LBE2",
       "station": "SK → JANG",
@@ -534,7 +542,7 @@
       "vessel": "HUADONG PEARL 8",
       "callSign": "-",
       "station": "PAL - NIPT5",
-      "time": "12-02 09:00",
+      "time": "12-02 09:20",
       "pilot": "OS(2)",
       "agent": "HUADONG",
       "tonnage": "35,092"
@@ -561,6 +569,16 @@
     },
     {
       "port": "인천",
+      "vessel": "CONCERTO",
+      "callSign": "-",
+      "station": "NPPS - HJIT1",
+      "time": "12-02 09:30",
+      "pilot": "JK(1)",
+      "agent": "COSCO K",
+      "tonnage": "9,972"
+    },
+    {
+      "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 5",
       "callSign": "-",
       "station": "PAL - NIPT4",
@@ -571,21 +589,11 @@
     },
     {
       "port": "인천",
-      "vessel": "PRABHU SUMAT",
-      "callSign": "-",
-      "station": "PAL - 72",
-      "time": "12-02 10:00",
-      "pilot": "UM(2) JK(1)",
-      "agent": "NEW INC",
-      "tonnage": "44,232"
-    },
-    {
-      "port": "인천",
       "vessel": "MING JIANG",
       "callSign": "-",
       "station": "PAL - N21",
-      "time": "12-02 10:00",
-      "pilot": "GJ(2)",
+      "time": "12-02 09:30",
+      "pilot": "UM(2)",
       "agent": "TAE DON",
       "tonnage": "1,490"
     },
@@ -595,19 +603,9 @@
       "callSign": "-",
       "station": "SKI 3 - DONG",
       "time": "12-02 11:30",
-      "pilot": "KX(3) GN(3)",
+      "pilot": "KX(3) GJ(3)",
       "agent": "HAN IL",
       "tonnage": "166,223"
-    },
-    {
-      "port": "인천",
-      "vessel": "CONCERTO",
-      "callSign": "-",
-      "station": "NPPS - HJIT1",
-      "time": "12-02 12:00",
-      "pilot": "-",
-      "agent": "COSCO K",
-      "tonnage": "9,972"
     },
     {
       "port": "인천",
@@ -638,16 +636,6 @@
       "pilot": "-",
       "agent": "GAON SH",
       "tonnage": "1,635"
-    },
-    {
-      "port": "인천",
-      "vessel": "GAIN OCEAN",
-      "callSign": "-",
-      "station": "N12 - PAL",
-      "time": "12-02 16:00",
-      "pilot": "-",
-      "agent": "TAE DON",
-      "tonnage": "4,912"
     },
     {
       "port": "인천",
@@ -698,6 +686,16 @@
       "pilot": "-",
       "agent": "MAERSK",
       "tonnage": "27,100"
+    },
+    {
+      "port": "인천",
+      "vessel": "GAIN OCEAN",
+      "callSign": "-",
+      "station": "N12 - PAL",
+      "time": "12-02 18:00",
+      "pilot": "-",
+      "agent": "TAE DON",
+      "tonnage": "4,912"
     },
     {
       "port": "인천",
@@ -788,6 +786,16 @@
       "pilot": "-",
       "agent": "ALLWAYS",
       "tonnage": "9,870"
+    },
+    {
+      "port": "인천",
+      "vessel": "PRABHU SUMAT",
+      "callSign": "-",
+      "station": "PAL - 72",
+      "time": "12-02 22:00",
+      "pilot": "-",
+      "agent": "NEW INC",
+      "tonnage": "44,232"
     },
     {
       "port": "인천",
