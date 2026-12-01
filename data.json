@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 19:08",
+  "updatedAt": "2026-12-01 21:43",
   "schedules": [
     {
       "port": "평택",
@@ -459,6 +459,14 @@
     },
     {
       "port": "평택",
+      "vessel": "XIN DE 1",
+      "callSign": "JVWE8",
+      "station": "GD8 → IPA",
+      "tonnage": "2,971",
+      "time": "12-02 00:00"
+    },
+    {
+      "port": "평택",
       "vessel": "QINGDAO TRADER",
       "callSign": "D7IG",
       "station": "E8 → IPA",
@@ -472,14 +480,6 @@
       "station": "E15 → IPA",
       "tonnage": "7,808",
       "time": "12-02 01:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "XIN DE 1",
-      "callSign": "JVWE8",
-      "station": "GD8 → IPA",
-      "tonnage": "2,971",
-      "time": "12-02 02:30"
     },
     {
       "port": "평택",
@@ -1444,7 +1444,7 @@
       "port": "대산",
       "vessel": "OC GRANDE",
       "callSign": "V7EX8",
-      "station": "PS2-2 → WAA-3 MDK",
+      "station": "PS2-2 → WAA-4 MDK",
       "time": "12-01 09:30",
       "pilot": "LT",
       "agent": "동양",
@@ -2107,7 +2107,7 @@
       "port": "대산",
       "vessel": "KUN SHUN",
       "callSign": "BOGI3",
-      "station": "MDH-24 → WAA-03",
+      "station": "MDH-24 → WAA-08",
       "time": "12-01 21:30",
       "pilot": "ST",
       "agent": "수정",
@@ -2459,7 +2459,7 @@
       "callSign": "V7A3387",
       "station": "SPM-01 → PS2",
       "time": "12-02 07:30",
-      "pilot": "LE / LT",
+      "pilot": "KW / LT",
       "agent": "대동",
       "tonnage": "163,875",
       "transit": false,
@@ -2599,7 +2599,7 @@
       "callSign": "HZMK",
       "station": "PS2 → MDN-11",
       "time": "12-02 09:15",
-      "pilot": "LE / LT",
+      "pilot": "KW / LT",
       "agent": "스타",
       "tonnage": "154,499",
       "transit": false,
