@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 08:02",
+  "updatedAt": "2026-12-01 09:20",
   "schedules": [
     {
       "port": "평택",
@@ -75,14 +75,6 @@
     },
     {
       "port": "평택",
-      "vessel": "BAO HAI TUN",
-      "callSign": "BPLQ",
-      "station": "W1 → E10",
-      "tonnage": "2,984",
-      "time": "12-01 07:30"
-    },
-    {
-      "port": "평택",
       "vessel": "SHAO YUN",
       "callSign": "BPOB2",
       "station": "IPA → E6",
@@ -103,14 +95,6 @@
       "callSign": "DSPQ4",
       "station": "E9 → IPA",
       "tonnage": "5,598",
-      "time": "12-01 07:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "SUPER INFINITY",
-      "callSign": "D8SF",
-      "station": "E10 → IPA",
-      "tonnage": "10,569",
       "time": "12-01 07:30"
     },
     {
@@ -259,6 +243,22 @@
     },
     {
       "port": "평택",
+      "vessel": "BAO HAI TUN",
+      "callSign": "BPLQ",
+      "station": "W1 → E10",
+      "tonnage": "2,984",
+      "time": "12-01 11:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUPER INFINITY",
+      "callSign": "D8SF",
+      "station": "E10 → IPA",
+      "tonnage": "10,569",
+      "time": "12-01 11:00"
+    },
+    {
+      "port": "평택",
       "vessel": "LUCKY ANNIE",
       "callSign": "8PTJ",
       "station": "W5 → IPA",
@@ -379,10 +379,26 @@
     },
     {
       "port": "평택",
+      "vessel": "BELLE CONFIDENCE",
+      "callSign": "CQ2290",
+      "station": "IPA → GD9",
+      "tonnage": "24,465",
+      "time": "12-01 17:00"
+    },
+    {
+      "port": "평택",
       "vessel": "LARA",
       "callSign": "9VCV4",
       "station": "HD11 → IPA",
       "tonnage": "26,104",
+      "time": "12-01 17:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "XIN RONG SHENG 19",
+      "callSign": "3E6117",
+      "station": "GD9 → IPA",
+      "tonnage": "7,066",
       "time": "12-01 17:00"
     },
     {
@@ -395,19 +411,19 @@
     },
     {
       "port": "평택",
+      "vessel": "XIUSHAN STAR",
+      "callSign": "9VEO7",
+      "station": "W4 → IPA",
+      "tonnage": "8,784",
+      "time": "12-01 17:00"
+    },
+    {
+      "port": "평택",
       "vessel": "JI ZHE 7",
       "callSign": "3E2374",
       "station": "W6 → IPA",
       "tonnage": "2,996",
       "time": "12-01 17:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "XIUSHAN STAR",
-      "callSign": "9VEO7",
-      "station": "W4 → IPA",
-      "tonnage": "8,784",
-      "time": "12-01 18:00"
     },
     {
       "port": "평택",
@@ -459,14 +475,6 @@
     },
     {
       "port": "평택",
-      "vessel": "XIN RONG SHENG 19",
-      "callSign": "3E6117",
-      "station": "GD9 → IPA",
-      "tonnage": "7,066",
-      "time": "12-01 23:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SHAO YUN",
       "callSign": "BPOB2",
       "station": "E6 → IPA",
@@ -496,6 +504,14 @@
       "station": "E2 → IPA",
       "tonnage": "59,217",
       "time": "12-02 01:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TEN JUPITER",
+      "callSign": "3E8470",
+      "station": "IPA → E16",
+      "tonnage": "9,858",
+      "time": "12-02 06:00"
     },
     {
       "port": "평택",
@@ -725,7 +741,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-01 09:00",
-      "pilot": "OS(2) RZ(3)",
+      "pilot": "OS(3) RZ(3)",
       "agent": "UNIPROS",
       "tonnage": "95,381"
     },
@@ -791,10 +807,20 @@
     },
     {
       "port": "인천",
+      "vessel": "XI PING",
+      "callSign": "-",
+      "station": "PAL - 23",
+      "time": "12-01 14:30",
+      "pilot": "-",
+      "agent": "SUN YAN",
+      "tonnage": "1,976"
+    },
+    {
+      "port": "인천",
       "vessel": "HARMONY YUN GANG",
       "callSign": "-",
       "station": "PAL - NIPT1",
-      "time": "12-01 15:00",
+      "time": "12-01 15:30",
       "pilot": "-",
       "agent": "LIAN YU",
       "tonnage": "35,187"
@@ -808,16 +834,6 @@
       "pilot": "-",
       "agent": "WORLD S",
       "tonnage": "19,011"
-    },
-    {
-      "port": "인천",
-      "vessel": "XI PING",
-      "callSign": "-",
-      "station": "PAL - 23",
-      "time": "12-01 16:00",
-      "pilot": "-",
-      "agent": "SUN YAN",
-      "tonnage": "1,976"
     },
     {
       "port": "인천",
@@ -871,13 +887,13 @@
     },
     {
       "port": "인천",
-      "vessel": "HE YUAN 1",
+      "vessel": "FORTUNE KAREN",
       "callSign": "-",
-      "station": "E1CT - PAL",
+      "station": "N-HOB - PAL",
       "time": "12-01 21:00",
       "pilot": "-",
-      "agent": "QININ F",
-      "tonnage": "9,030"
+      "agent": "Joa Shi",
+      "tonnage": "7,699"
     },
     {
       "port": "인천",
@@ -898,6 +914,16 @@
       "pilot": "-",
       "agent": "NEW INC",
       "tonnage": "9,990"
+    },
+    {
+      "port": "인천",
+      "vessel": "HE YUAN 1",
+      "callSign": "-",
+      "station": "E1CT - PAL",
+      "time": "12-01 23:00",
+      "pilot": "-",
+      "agent": "QININ F",
+      "tonnage": "9,030"
     },
     {
       "port": "대산",
@@ -973,7 +999,7 @@
       "port": "대산",
       "vessel": "GAS VALERIA",
       "callSign": "3E7866",
-      "station": "WAA-05 → MDK-19",
+      "station": "WAA-5 MDK → MDK-19",
       "time": "12-01 08:00",
       "pilot": "PG",
       "agent": "우진",
@@ -1492,7 +1518,7 @@
         ],
         [
           "담당자",
-          "오현"
+          "김민수"
         ],
         [
           "연락처",
@@ -1584,6 +1610,76 @@
         [
           "전장",
           "120 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "홍흥표"
+        ],
+        [
+          "연락처",
+          "041-667-2033"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "MOON STAR",
+      "callSign": "5LOE7",
+      "station": "PS2-2 → MDS-31",
+      "time": "12-01 15:00",
+      "pilot": "ST",
+      "agent": "에이스",
+      "tonnage": "29,940",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "9.45 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "접안",
+          "좌현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김민수"
+        ],
+        [
+          "연락처",
+          "041-668-1995"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "FC ADONIS",
+      "callSign": "V7B2983",
+      "station": "MDS-31 → WAA-03",
+      "time": "12-01 15:30",
+      "pilot": "GB",
+      "agent": "동양",
+      "tonnage": "8,277",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "8.00 m"
+        ],
+        [
+          "전장",
+          "121 m"
         ],
         [
           "화물",
@@ -1708,7 +1804,7 @@
       "callSign": "D6A3847",
       "station": "PS3 → MB3-01",
       "time": "12-01 17:20",
-      "pilot": "ST",
+      "pilot": "GB",
       "agent": "스타",
       "tonnage": "5,415",
       "transit": false,
@@ -1880,39 +1976,6 @@
         [
           "연락처",
           "010-4860-9211"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "FC ADONIS",
-      "callSign": "V7B2983",
-      "station": "MDS-31 → WAA-03",
-      "time": "12-01 21:30",
-      "pilot": "GB",
-      "agent": "동양",
-      "tonnage": "8,277",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.00 m"
-        ],
-        [
-          "전장",
-          "121 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "홍흥표"
-        ],
-        [
-          "연락처",
-          "041-667-2033"
         ]
       ]
     },
