@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02 20:45",
+  "updatedAt": "2026-12-02 22:58",
   "schedules": [
     {
       "port": "평택",
@@ -335,15 +335,7 @@
       "callSign": "HOAG",
       "station": "E14 → IPA",
       "tonnage": "25,318",
-      "time": "12-02 23:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "HARUMI",
-      "callSign": "6YYB9",
-      "station": "GD3 → IPA",
-      "tonnage": "1,497",
-      "time": "12-03 00:00"
+      "time": "12-02 23:30"
     },
     {
       "port": "평택",
@@ -355,11 +347,19 @@
     },
     {
       "port": "평택",
+      "vessel": "HARUMI",
+      "callSign": "6YYB9",
+      "station": "GD3 → IPA",
+      "tonnage": "1,497",
+      "time": "12-03 01:00"
+    },
+    {
+      "port": "평택",
       "vessel": "TEN JUPITER",
       "callSign": "3E8470",
       "station": "E16 → IPA",
       "tonnage": "9,858",
-      "time": "12-03 02:00"
+      "time": "12-03 03:30"
     },
     {
       "port": "평택",
@@ -384,6 +384,14 @@
       "station": "JANG → HD6",
       "tonnage": "43,672",
       "time": "12-03 07:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "CHEMROAD QUEEN",
+      "callSign": "3FTY4",
+      "station": "W2 → IPA",
+      "tonnage": "21,255",
+      "time": "12-03 08:00"
     },
     {
       "port": "평택",
@@ -439,14 +447,6 @@
       "callSign": "V3BX2",
       "station": "IPA → E11",
       "tonnage": "1,431",
-      "time": "12-03 10:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "CHEMROAD QUEEN",
-      "callSign": "3FTY4",
-      "station": "W2 → IPA",
-      "tonnage": "21,255",
       "time": "12-03 10:00"
     },
     {
@@ -1008,16 +1008,6 @@
       "pilot": "CY(4) JU(3)",
       "agent": "NEW INC",
       "tonnage": "44,232"
-    },
-    {
-      "port": "인천",
-      "vessel": "KMTC NAGOYA",
-      "callSign": "-",
-      "station": "SNCT1 - NPPS",
-      "time": "12-02 23:00",
-      "pilot": "JK(3)",
-      "agent": "ALLWAYS",
-      "tonnage": "17,933"
     },
     {
       "port": "인천",
