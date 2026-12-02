@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 01:17",
+  "updatedAt": "2026-12-03 03:24",
   "schedules": [
     {
       "port": "평택",
@@ -400,7 +400,7 @@
       "vessel": "CONCERTO",
       "callSign": "-",
       "station": "HJIT1 - NPPS",
-      "time": "12-03 04:00",
+      "time": "12-03 04:30",
       "pilot": "OS(1)",
       "agent": "COSCO K",
       "tonnage": "9,972"
@@ -411,7 +411,7 @@
       "callSign": "-",
       "station": "PAL - E6",
       "time": "12-03 06:00",
-      "pilot": "JJ(1)",
+      "pilot": "OS(2)",
       "agent": "DA SAN",
       "tonnage": "3,936"
     },
@@ -421,7 +421,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-03 07:00",
-      "pilot": "JJ(2)",
+      "pilot": "OS(3)",
       "agent": "COSCO K",
       "tonnage": "9,562"
     },
@@ -431,7 +431,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-03 07:00",
-      "pilot": "CH(1)",
+      "pilot": "JJ(1)",
       "agent": "ALLWAYS",
       "tonnage": "5,276"
     },
@@ -451,7 +451,7 @@
       "callSign": "-",
       "station": "PAL - W11",
       "time": "12-03 08:00",
-      "pilot": "GJ(1)",
+      "pilot": "CH(1)",
       "agent": "DA SAN",
       "tonnage": "5,376"
     },
@@ -461,7 +461,7 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-03 09:00",
-      "pilot": "GH(1)",
+      "pilot": "GJ(1)",
       "agent": "HAN JOO",
       "tonnage": "32,729"
     },
@@ -471,7 +471,7 @@
       "callSign": "-",
       "station": "PAL - SKI 4",
       "time": "12-03 09:00",
-      "pilot": "KX(1)",
+      "pilot": "GH(1)",
       "agent": "Joa Shi",
       "tonnage": "8,593"
     },
@@ -481,7 +481,7 @@
       "callSign": "-",
       "station": "PAL - GS-HD",
       "time": "12-03 09:30",
-      "pilot": "-",
+      "pilot": "KX(1)",
       "agent": "ILJIN S",
       "tonnage": "29,543"
     },
