@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 03:24",
+  "updatedAt": "2026-12-03 05:35",
   "schedules": [
     {
       "port": "평택",
@@ -491,7 +491,7 @@
       "callSign": "-",
       "station": "PAL - NIPT4",
       "time": "12-03 10:00",
-      "pilot": "-",
+      "pilot": "JK(2)",
       "agent": "WEIDONG",
       "tonnage": "17,137"
     },
