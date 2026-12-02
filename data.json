@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 05:35",
+  "updatedAt": "2026-12-03 07:43",
   "schedules": [
     {
       "port": "평택",
@@ -457,21 +457,11 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-03 09:00",
-      "pilot": "GJ(1)",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "BS NGHI SON",
       "callSign": "-",
       "station": "PAL - SKI 4",
-      "time": "12-03 09:00",
-      "pilot": "GH(1)",
+      "time": "12-03 09:10",
+      "pilot": "GJ(1)",
       "agent": "Joa Shi",
       "tonnage": "8,593"
     },
@@ -480,8 +470,8 @@
       "vessel": "KOREA VENUS",
       "callSign": "-",
       "station": "PAL - GS-HD",
-      "time": "12-03 09:30",
-      "pilot": "KX(1)",
+      "time": "12-03 09:20",
+      "pilot": "GH(1)",
       "agent": "ILJIN S",
       "tonnage": "29,543"
     },
@@ -491,9 +481,19 @@
       "callSign": "-",
       "station": "PAL - NIPT4",
       "time": "12-03 10:00",
-      "pilot": "JK(2)",
+      "pilot": "KX(1)",
       "agent": "WEIDONG",
       "tonnage": "17,137"
+    },
+    {
+      "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-03 10:40",
+      "pilot": "JU(2)",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
     },
     {
       "port": "인천",
@@ -1029,7 +1029,7 @@
       "callSign": "J5BK1",
       "station": "MDT-61 → PS4",
       "time": "12-03 10:00",
-      "pilot": "-",
+      "pilot": "KG / GM",
       "agent": "해양",
       "tonnage": "40,437",
       "transit": false,
@@ -1136,7 +1136,7 @@
       "callSign": "3EKC9",
       "station": "PS3 → PS4",
       "time": "12-03 10:30",
-      "pilot": "-",
+      "pilot": "JO",
       "agent": "해양",
       "tonnage": "39,973",
       "transit": false,
@@ -1202,7 +1202,7 @@
       "callSign": "J5BK1",
       "station": "PS4 → PS3",
       "time": "12-03 11:00",
-      "pilot": "-",
+      "pilot": "KG / GM",
       "agent": "해양",
       "tonnage": "40,437",
       "transit": false,
@@ -1375,7 +1375,7 @@
       "callSign": "3EKC9",
       "station": "PS4 → MDT-61",
       "time": "12-03 11:30",
-      "pilot": "-",
+      "pilot": "JO",
       "agent": "해양",
       "tonnage": "39,973",
       "transit": false,
