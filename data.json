@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 20:03",
+  "updatedAt": "2026-12-03 22:37",
   "schedules": [
     {
       "port": "평택",
@@ -367,7 +367,7 @@
       "callSign": "D5MO4",
       "station": "IPA → E15",
       "tonnage": "19,480",
-      "time": "12-04 09:00"
+      "time": "12-04 09:30"
     },
     {
       "port": "평택",
@@ -515,9 +515,9 @@
     },
     {
       "port": "평택",
-      "vessel": "가협2특2",
+      "vessel": "OCEANUS",
       "callSign": "D5GY2",
-      "station": "OCEANUS → IPA",
+      "station": "IPA → HD14",
       "tonnage": "36,362",
       "time": "12-04 17:30"
     },
