@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 03:31",
+  "updatedAt": "2026-12-04 05:39",
   "schedules": [
     {
       "port": "평택",
@@ -23,14 +23,6 @@
       "callSign": "LATE8",
       "station": "E5 → IPA",
       "tonnage": "67,141",
-      "time": "12-04 05:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "KMTC LAEM CHABANG",
-      "callSign": "D5MP9",
-      "station": "E15 → IPA",
-      "tonnage": "18,318",
       "time": "12-04 05:00"
     },
     {
@@ -79,6 +71,14 @@
       "callSign": "CQ2290",
       "station": "GD9 → IPA",
       "tonnage": "24,465",
+      "time": "12-04 06:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "KMTC LAEM CHABANG",
+      "callSign": "D5MP9",
+      "station": "E15 → IPA",
+      "tonnage": "18,318",
       "time": "12-04 06:00"
     },
     {
