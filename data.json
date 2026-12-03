@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 01:25",
+  "updatedAt": "2026-12-04 03:31",
   "schedules": [
     {
       "port": "평택",
@@ -577,7 +577,7 @@
       "callSign": "-",
       "station": "PAL - NIPT2",
       "time": "12-04 08:30",
-      "pilot": "HY(2)",
+      "pilot": "JJ(3)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
     },
@@ -587,7 +587,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-04 09:00",
-      "pilot": "CN(2)",
+      "pilot": "HY(2)",
       "agent": "COSCO K",
       "tonnage": "5,275"
     },
@@ -597,7 +597,7 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-04 09:00",
-      "pilot": "OS(2)",
+      "pilot": "CN(2)",
       "agent": "HUADONG",
       "tonnage": "35,092"
     },
@@ -607,7 +607,7 @@
       "callSign": "-",
       "station": "PAL - 11",
       "time": "12-04 09:00",
-      "pilot": "RZ(2)",
+      "pilot": "OS(2)",
       "agent": "HAN IL",
       "tonnage": "6,280"
     },
@@ -647,7 +647,7 @@
       "callSign": "-",
       "station": "JANG - SKI 3",
       "time": "12-04 11:30",
-      "pilot": "-",
+      "pilot": "JU(3) JK(3)",
       "agent": "DA SAN",
       "tonnage": "30,264"
     },
@@ -657,7 +657,7 @@
       "callSign": "-",
       "station": "YHD1 - DONG",
       "time": "12-04 11:30",
-      "pilot": "-",
+      "pilot": "KN(3)",
       "agent": "H-SHIPP",
       "tonnage": "44,180"
     },
@@ -677,7 +677,7 @@
       "callSign": "-",
       "station": "JANG - YHD3",
       "time": "12-04 12:00",
-      "pilot": "-",
+      "pilot": "SC(3)",
       "agent": "H-SHIPP",
       "tonnage": "43,989"
     },
