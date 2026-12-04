@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 06:21",
+  "updatedAt": "2026-12-05 07:23",
   "schedules": [
     {
       "port": "평택",
@@ -131,14 +131,6 @@
     },
     {
       "port": "평택",
-      "vessel": "FPMC 29",
-      "callSign": "A8ZM8",
-      "station": "KHO → IPA",
-      "tonnage": "29,744",
-      "time": "12-05 11:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SANTANDER KNUTSEN",
       "callSign": "LAQZ8",
       "station": "LNG2 → JANG",
@@ -151,6 +143,14 @@
       "callSign": "3FKE7",
       "station": "JANG → HD4",
       "tonnage": "43,013",
+      "time": "12-05 11:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "FPMC 29",
+      "callSign": "A8ZM8",
+      "station": "KHO → IPA",
+      "tonnage": "29,744",
       "time": "12-05 11:30"
     },
     {
@@ -251,6 +251,14 @@
     },
     {
       "port": "평택",
+      "vessel": "XIN QUN DAO",
+      "callSign": "H3OI",
+      "station": "IPA → E15",
+      "tonnage": "7,808",
+      "time": "12-06 09:00"
+    },
+    {
+      "port": "평택",
       "vessel": "GLORY STAR",
       "callSign": "9V6537",
       "station": "IPA → W6",
@@ -288,6 +296,14 @@
       "station": "IFT2 → IPA",
       "tonnage": "33,165",
       "time": "12-06 17:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "XIN QUN DAO",
+      "callSign": "H3OI",
+      "station": "E15 → IPA",
+      "tonnage": "7,808",
+      "time": "12-06 19:30"
     },
     {
       "port": "평택",
@@ -409,16 +425,6 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-05 08:30",
-      "pilot": "-",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "FORTUNE KAREN",
       "callSign": "-",
       "station": "N-HOB - PAL",
@@ -439,11 +445,21 @@
     },
     {
       "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-05 09:30",
+      "pilot": "HY(2)",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
+    },
+    {
+      "port": "인천",
       "vessel": "DONGJIN FORTUNE",
       "callSign": "-",
       "station": "NPPS - SNCT3",
       "time": "12-05 10:00",
-      "pilot": "-",
+      "pilot": "GN(3)",
       "agent": "WORLD S",
       "tonnage": "7,683"
     },
@@ -453,7 +469,7 @@
       "callSign": "-",
       "station": "PAL - 61",
       "time": "12-05 10:00",
-      "pilot": "-",
+      "pilot": "GJ(3)",
       "agent": "NEW INC",
       "tonnage": "36,025"
     },
@@ -463,7 +479,7 @@
       "callSign": "-",
       "station": "PAL - 41",
       "time": "12-05 11:00",
-      "pilot": "-",
+      "pilot": "KX(2)",
       "agent": "MASTER",
       "tonnage": "5,211"
     },
@@ -1217,6 +1233,43 @@
     },
     {
       "port": "대산",
+      "vessel": "MRC BELIZ",
+      "callSign": "9HA5738",
+      "station": "MDS-36 → WAA-08",
+      "time": "12-05 12:30",
+      "pilot": "OC",
+      "agent": "스타",
+      "tonnage": "29,584",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "9.00 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "FORTUNE KAREN",
       "callSign": "D8BU",
       "station": "PS2 → MDK-16",
@@ -1282,43 +1335,6 @@
         [
           "연락처",
           "010-4860-9211"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "MRC BELIZ",
-      "callSign": "9HA5738",
-      "station": "MDS-36 → WAA-08",
-      "time": "12-05 13:00",
-      "pilot": "OC",
-      "agent": "스타",
-      "tonnage": "29,584",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "9.00 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
         ]
       ]
     },
