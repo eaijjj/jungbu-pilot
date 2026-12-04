@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 02:55",
+  "updatedAt": "2026-12-05 03:58",
   "schedules": [
     {
       "port": "평택",
@@ -342,7 +342,7 @@
       "vessel": "REMIT",
       "callSign": "-",
       "station": "PAL - N21",
-      "time": "12-05 04:30",
+      "time": "12-05 05:00",
       "pilot": "RZ(1)",
       "agent": "SUN YAN",
       "tonnage": "1,972"
@@ -373,7 +373,7 @@
       "callSign": "-",
       "station": "SKI 3 - DONG",
       "time": "12-05 07:00",
-      "pilot": "CN(3) RZ(3)",
+      "pilot": "GJ(1) GN(2)",
       "agent": "DA SAN",
       "tonnage": "30,264"
     },
@@ -383,7 +383,7 @@
       "callSign": "-",
       "station": "PAL - E1CT",
       "time": "12-05 08:00",
-      "pilot": "GJ(1)",
+      "pilot": "JJ(1)",
       "agent": "QININ F",
       "tonnage": "9,030"
     },
@@ -403,7 +403,7 @@
       "callSign": "-",
       "station": "65 - PAL",
       "time": "12-05 08:00",
-      "pilot": "GN(1)",
+      "pilot": "KX(1)",
       "agent": "NEW INC",
       "tonnage": "11,954"
     },
@@ -413,7 +413,7 @@
       "callSign": "-",
       "station": "LNG2 - DONG",
       "time": "12-05 08:30",
-      "pilot": "JJ(2) KX(2)",
+      "pilot": "JU(3) JK(3)",
       "agent": "UNIPROS",
       "tonnage": "117,031"
     },
@@ -916,7 +916,7 @@
       "callSign": "DSRL5",
       "station": "MDT-63 → PS4",
       "time": "12-05 08:00",
-      "pilot": "-",
+      "pilot": "PK / LT",
       "agent": "수정",
       "tonnage": "50,623",
       "transit": false,
@@ -1048,7 +1048,7 @@
       "callSign": "DSRL5",
       "station": "PS4 → PS3",
       "time": "12-05 09:00",
-      "pilot": "-",
+      "pilot": "PK / LT",
       "agent": "수정",
       "tonnage": "50,623",
       "transit": false,
@@ -1188,7 +1188,7 @@
       "callSign": "7JPS",
       "station": "PS3 → PS4",
       "time": "12-05 12:30",
-      "pilot": "-",
+      "pilot": "MC / LH",
       "agent": "수정",
       "tonnage": "91,467",
       "transit": false,
@@ -1328,7 +1328,7 @@
       "callSign": "7JPS",
       "station": "PS4 → MDT-63",
       "time": "12-05 13:30",
-      "pilot": "-",
+      "pilot": "MC / LH",
       "agent": "수정",
       "tonnage": "91,467",
       "transit": false,
