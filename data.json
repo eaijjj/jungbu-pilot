@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 12:17",
+  "updatedAt": "2026-12-04 13:47",
   "schedules": [
     {
       "port": "평택",
@@ -443,6 +443,14 @@
     },
     {
       "port": "평택",
+      "vessel": "MOZU ARROW",
+      "callSign": "C6NI8",
+      "station": "IPA → E11",
+      "tonnage": "28,157",
+      "time": "12-05 05:00"
+    },
+    {
+      "port": "평택",
       "vessel": "BELLE CONFIDENCE",
       "callSign": "CQ2290",
       "station": "IPA → HD10",
@@ -487,14 +495,6 @@
       "callSign": "D7OY",
       "station": "IPA → HD11",
       "tonnage": "1,970",
-      "time": "12-05 11:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "XIN TAI PING",
-      "callSign": "BSDU",
-      "station": "E8 → IPA",
-      "tonnage": "5,275",
       "time": "12-05 11:00"
     },
     {
@@ -544,6 +544,14 @@
       "station": "KHO → IPA",
       "tonnage": "29,744",
       "time": "12-05 13:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "XIN TAI PING",
+      "callSign": "BSDU",
+      "station": "E8 → IPA",
+      "tonnage": "5,275",
+      "time": "12-05 14:00"
     },
     {
       "port": "평택",
@@ -787,7 +795,7 @@
       "callSign": "-",
       "station": "JANG - 취소",
       "time": "12-04 12:30",
-      "pilot": "-",
+      "pilot": "JJ(5)",
       "agent": "H-SHIPP",
       "tonnage": "39,978"
     },
@@ -823,21 +831,11 @@
     },
     {
       "port": "인천",
-      "vessel": "KMTC GWANGYANG",
-      "callSign": "-",
-      "station": "ICT2 - PAL",
-      "time": "12-04 15:00",
-      "pilot": "OS(3)",
-      "agent": "ALLWAYS",
-      "tonnage": "17,933"
-    },
-    {
-      "port": "인천",
       "vessel": "FORTUNE KAREN",
       "callSign": "-",
       "station": "PAL - N-HOB",
       "time": "12-04 15:40",
-      "pilot": "CH(3)",
+      "pilot": "OS(3)",
       "agent": "Joa Shi",
       "tonnage": "7,699"
     },
@@ -847,9 +845,19 @@
       "callSign": "-",
       "station": "PAL - NIPT1",
       "time": "12-04 15:50",
-      "pilot": "OS(4)",
+      "pilot": "CH(3)",
       "agent": "LIAN YU",
       "tonnage": "35,187"
+    },
+    {
+      "port": "인천",
+      "vessel": "KMTC GWANGYANG",
+      "callSign": "-",
+      "station": "ICT2 - PAL",
+      "time": "12-04 16:00",
+      "pilot": "JH(3)",
+      "agent": "ALLWAYS",
+      "tonnage": "17,933"
     },
     {
       "port": "인천",
@@ -857,7 +865,7 @@
       "callSign": "-",
       "station": "40 - PAL",
       "time": "12-04 16:30",
-      "pilot": "JH(3)",
+      "pilot": "HY(3)",
       "agent": "A-PLUS",
       "tonnage": "5,582"
     },
@@ -867,29 +875,9 @@
       "callSign": "-",
       "station": "NIPT2 - PAL",
       "time": "12-04 17:20",
-      "pilot": "-",
+      "pilot": "CH(4)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
-    },
-    {
-      "port": "인천",
-      "vessel": "AN DONG 68",
-      "callSign": "-",
-      "station": "SNCT3 - NPPS",
-      "time": "12-04 17:30",
-      "pilot": "-",
-      "agent": "Doowoo",
-      "tonnage": "3,988"
-    },
-    {
-      "port": "인천",
-      "vessel": "ODYSSEAS L",
-      "callSign": "-",
-      "station": "YHD1 - DONG",
-      "time": "12-04 18:00",
-      "pilot": "HY(4)",
-      "agent": "H-SHIPP",
-      "tonnage": "44,180"
     },
     {
       "port": "인천",
@@ -903,13 +891,13 @@
     },
     {
       "port": "인천",
-      "vessel": "BS NGHI SON",
+      "vessel": "AN DONG 68",
       "callSign": "-",
-      "station": "SKI 4 - PAL",
+      "station": "SNCT3 - NPPS",
       "time": "12-04 18:00",
       "pilot": "-",
-      "agent": "Joa Shi",
-      "tonnage": "8,593"
+      "agent": "Doowoo",
+      "tonnage": "3,988"
     },
     {
       "port": "인천",
@@ -923,11 +911,21 @@
     },
     {
       "port": "인천",
+      "vessel": "BS NGHI SON",
+      "callSign": "-",
+      "station": "SKI 4 - PAL",
+      "time": "12-04 19:00",
+      "pilot": "-",
+      "agent": "Joa Shi",
+      "tonnage": "8,593"
+    },
+    {
+      "port": "인천",
       "vessel": "LAPIS ARROW",
       "callSign": "-",
       "station": "JANG - PAL",
       "time": "12-04 21:00",
-      "pilot": "HY(5)",
+      "pilot": "-",
       "agent": "PHOENIX",
       "tonnage": "41,000"
     },
@@ -940,6 +938,16 @@
       "pilot": "-",
       "agent": "HUADONG",
       "tonnage": "35,092"
+    },
+    {
+      "port": "인천",
+      "vessel": "ODYSSEAS L",
+      "callSign": "-",
+      "station": "YHD1 - DONG",
+      "time": "12-04 22:00",
+      "pilot": "-",
+      "agent": "H-SHIPP",
+      "tonnage": "44,180"
     },
     {
       "port": "인천",
@@ -1000,11 +1008,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1037,11 +1045,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1111,11 +1119,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1148,11 +1156,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1296,11 +1304,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1469,11 +1477,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1543,11 +1551,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1650,11 +1658,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1761,11 +1769,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "류승철"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-3999-3187"
         ]
       ]
     },
@@ -1907,7 +1915,7 @@
       "callSign": "V7GA3",
       "station": "MDA-01 → PS1",
       "time": "12-05 09:00",
-      "pilot": "-",
+      "pilot": "TW / GH",
       "agent": "해양",
       "tonnage": "43,158",
       "transit": false,
@@ -1940,7 +1948,7 @@
       "callSign": "5LQA4",
       "station": "PS1 → MDA-52",
       "time": "12-05 11:30",
-      "pilot": "-",
+      "pilot": "GH / TW",
       "agent": "보령",
       "tonnage": "114,795",
       "transit": false,
