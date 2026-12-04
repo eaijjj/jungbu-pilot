@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 05:09",
+  "updatedAt": "2026-12-05 06:21",
   "schedules": [
     {
       "port": "평택",
@@ -99,6 +99,14 @@
     },
     {
       "port": "평택",
+      "vessel": "SHENG MAY",
+      "callSign": "D5PW9",
+      "station": "HD4 → JANG",
+      "tonnage": "94,528",
+      "time": "12-05 09:00"
+    },
+    {
+      "port": "평택",
       "vessel": "NEW GRAND PEACE",
       "callSign": "H3OX",
       "station": "IPA → IFT2",
@@ -151,14 +159,6 @@
       "callSign": "D8FS",
       "station": "E5 → IPA",
       "tonnage": "68,701",
-      "time": "12-05 11:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "SHENG MAY",
-      "callSign": "D5PW9",
-      "station": "HD4 → JANG",
-      "tonnage": "94,528",
       "time": "12-05 11:30"
     },
     {
@@ -389,16 +389,6 @@
     },
     {
       "port": "인천",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "-",
-      "station": "N-HOB - PAL",
-      "time": "12-05 08:00",
-      "pilot": "CH(2)",
-      "agent": "Joa Shi",
-      "tonnage": "7,699"
-    },
-    {
-      "port": "인천",
       "vessel": "BUM YOUNG",
       "callSign": "-",
       "station": "65 - PAL",
@@ -426,6 +416,16 @@
       "pilot": "-",
       "agent": "HAN JOO",
       "tonnage": "32,729"
+    },
+    {
+      "port": "인천",
+      "vessel": "FORTUNE KAREN",
+      "callSign": "-",
+      "station": "N-HOB - PAL",
+      "time": "12-05 08:30",
+      "pilot": "CH(2)",
+      "agent": "Joa Shi",
+      "tonnage": "7,699"
     },
     {
       "port": "인천",
