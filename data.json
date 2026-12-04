@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 07:23",
+  "updatedAt": "2026-12-05 08:26",
   "schedules": [
     {
       "port": "평택",
@@ -435,16 +435,6 @@
     },
     {
       "port": "인천",
-      "vessel": "BR FAIRY",
-      "callSign": "-",
-      "station": "PAL - N21",
-      "time": "12-05 09:00",
-      "pilot": "-",
-      "agent": "SUN YAN",
-      "tonnage": "2,509"
-    },
-    {
-      "port": "인천",
       "vessel": "XIN XIANG XUE LAN",
       "callSign": "-",
       "station": "PAL - NIPT5",
@@ -469,9 +459,19 @@
       "callSign": "-",
       "station": "PAL - 61",
       "time": "12-05 10:00",
-      "pilot": "GJ(3)",
+      "pilot": "GJ(3) OS(2)",
       "agent": "NEW INC",
       "tonnage": "36,025"
+    },
+    {
+      "port": "인천",
+      "vessel": "BR FAIRY",
+      "callSign": "-",
+      "station": "PAL - N21",
+      "time": "12-05 10:30",
+      "pilot": "KX(2)",
+      "agent": "SUN YAN",
+      "tonnage": "2,509"
     },
     {
       "port": "인천",
@@ -479,7 +479,7 @@
       "callSign": "-",
       "station": "PAL - 41",
       "time": "12-05 11:00",
-      "pilot": "KX(2)",
+      "pilot": "CH(3)",
       "agent": "MASTER",
       "tonnage": "5,211"
     },
@@ -489,7 +489,7 @@
       "callSign": "-",
       "station": "N41 - PAL",
       "time": "12-05 11:00",
-      "pilot": "-",
+      "pilot": "RZ(2)",
       "agent": "MASTER",
       "tonnage": "23,753"
     },
@@ -499,7 +499,7 @@
       "callSign": "-",
       "station": "N53 - PAL",
       "time": "12-05 11:00",
-      "pilot": "-",
+      "pilot": "UM(2)",
       "agent": "Joa Shi",
       "tonnage": "6,545"
     },
@@ -535,16 +535,6 @@
     },
     {
       "port": "인천",
-      "vessel": "HAOYUE",
-      "callSign": "-",
-      "station": "YHD2 - DONG",
-      "time": "12-05 13:00",
-      "pilot": "-",
-      "agent": "H-SHIPP",
-      "tonnage": "44,127"
-    },
-    {
-      "port": "인천",
       "vessel": "XIN FENG HAI 8",
       "callSign": "-",
       "station": "N31 - N21",
@@ -577,7 +567,7 @@
       "port": "인천",
       "vessel": "JIN NING 77",
       "callSign": "-",
-      "station": "JANG - YHD2",
+      "station": "JANG - YHD1",
       "time": "12-05 13:30",
       "pilot": "-",
       "agent": "H-SHIPP",
@@ -635,6 +625,16 @@
     },
     {
       "port": "인천",
+      "vessel": "XIN CHI WAN",
+      "callSign": "-",
+      "station": "SNCT1 - NPPS",
+      "time": "12-05 18:00",
+      "pilot": "-",
+      "agent": "COSCO K",
+      "tonnage": "66,452"
+    },
+    {
+      "port": "인천",
       "vessel": "DONGJIN FORTUNE",
       "callSign": "-",
       "station": "SNCT3 - NPPS",
@@ -652,6 +652,16 @@
       "pilot": "-",
       "agent": "NEW INC",
       "tonnage": "9,990"
+    },
+    {
+      "port": "인천",
+      "vessel": "YA LU JIANG",
+      "callSign": "-",
+      "station": "NPPS - SNCT3",
+      "time": "12-05 18:00",
+      "pilot": "-",
+      "agent": "COSCO K",
+      "tonnage": "5,250"
     },
     {
       "port": "인천",
@@ -722,6 +732,16 @@
       "pilot": "-",
       "agent": "PHOENIX",
       "tonnage": "19,885"
+    },
+    {
+      "port": "인천",
+      "vessel": "HAOYUE",
+      "callSign": "-",
+      "station": "YHD2 - DONG",
+      "time": "12-05 22:00",
+      "pilot": "-",
+      "agent": "H-SHIPP",
+      "tonnage": "44,127"
     },
     {
       "port": "인천",
