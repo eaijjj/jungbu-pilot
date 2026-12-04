@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 03:58",
+  "updatedAt": "2026-12-05 05:09",
   "schedules": [
     {
       "port": "평택",
@@ -332,7 +332,7 @@
       "vessel": "PLOVER ARROW",
       "callSign": "-",
       "station": "PAL - N12",
-      "time": "12-05 04:30",
+      "time": "12-05 04:10",
       "pilot": "CN(2)",
       "agent": "MARINER",
       "tonnage": "36,008"
@@ -373,7 +373,7 @@
       "callSign": "-",
       "station": "SKI 3 - DONG",
       "time": "12-05 07:00",
-      "pilot": "GJ(1) GN(2)",
+      "pilot": "GJ(2) GN(2)",
       "agent": "DA SAN",
       "tonnage": "30,264"
     },
