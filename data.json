@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 13:00",
+  "updatedAt": "2026-12-05 14:04",
   "schedules": [
     {
       "port": "평택",
@@ -187,14 +187,6 @@
     },
     {
       "port": "평택",
-      "vessel": "GLOVIS SIGMA",
-      "callSign": "C6CF6",
-      "station": "E1 → IPA",
-      "tonnage": "71,177",
-      "time": "12-05 16:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SUNNY KALMIA",
       "callSign": "3E8980",
       "station": "IPA → E8",
@@ -211,14 +203,6 @@
     },
     {
       "port": "평택",
-      "vessel": "TRANS FUTURE 8",
-      "callSign": "3EZG6",
-      "station": "IPA → E3",
-      "tonnage": "28,755",
-      "time": "12-06 05:30"
-    },
-    {
-      "port": "평택",
       "vessel": "GLOVIS LEGEND",
       "callSign": "3E9658",
       "station": "IPA → E1",
@@ -231,6 +215,22 @@
       "callSign": "LAYN8",
       "station": "E4 → E2",
       "tonnage": "68,903",
+      "time": "12-06 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TRANS FUTURE 8",
+      "callSign": "3EZG6",
+      "station": "IPA → E3",
+      "tonnage": "28,755",
+      "time": "12-06 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "GLOVIS SIGMA",
+      "callSign": "C6CF6",
+      "station": "E1 → IPA",
+      "tonnage": "71,177",
       "time": "12-06 07:00"
     },
     {
@@ -655,7 +655,7 @@
       "callSign": "-",
       "station": "SNCT1 - NPPS",
       "time": "12-05 18:00",
-      "pilot": "-",
+      "pilot": "JJ(3)",
       "agent": "COSCO K",
       "tonnage": "66,452"
     },
@@ -665,7 +665,7 @@
       "callSign": "-",
       "station": "SNCT3 - NPPS",
       "time": "12-05 18:00",
-      "pilot": "-",
+      "pilot": "CY(3)",
       "agent": "WORLD S",
       "tonnage": "7,683"
     },
@@ -675,7 +675,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-05 18:00",
-      "pilot": "-",
+      "pilot": "JH(4)",
       "agent": "NEW INC",
       "tonnage": "9,990"
     },
@@ -721,13 +721,13 @@
     },
     {
       "port": "인천",
-      "vessel": "HIROMI",
+      "vessel": "SAM SUNG 2HO",
       "callSign": "-",
-      "station": "32 - PAL",
+      "station": "N31 - PAL",
       "time": "12-05 19:00",
       "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "4,076"
+      "agent": "GL SHIP",
+      "tonnage": "2,881"
     },
     {
       "port": "인천",
@@ -758,16 +758,6 @@
       "pilot": "-",
       "agent": "Wilhelm",
       "tonnage": "22,863"
-    },
-    {
-      "port": "인천",
-      "vessel": "SAM SUNG 2HO",
-      "callSign": "-",
-      "station": "N31 - PAL",
-      "time": "12-05 22:00",
-      "pilot": "-",
-      "agent": "GL SHIP",
-      "tonnage": "2,881"
     },
     {
       "port": "대산",
@@ -934,7 +924,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "홍흥표"
         ],
         [
           "연락처",
@@ -1350,7 +1340,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "홍흥표"
         ],
         [
           "연락처",
@@ -1425,6 +1415,43 @@
         [
           "연락처",
           "010-4855-4920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "SM SAMARINDA",
+      "callSign": "V7JR8",
+      "station": "PS1 → B.WAA-03",
+      "time": "12-06 15:00",
+      "pilot": "-",
+      "agent": "신성",
+      "tonnage": "51,265",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "14.72 m"
+        ],
+        [
+          "전장",
+          "229 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "서우주"
+        ],
+        [
+          "연락처",
+          "010-5057-6856"
         ]
       ]
     }
