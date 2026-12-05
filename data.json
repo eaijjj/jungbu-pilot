@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 08:26",
+  "updatedAt": "2026-12-05 09:26",
   "schedules": [
     {
       "port": "평택",
@@ -176,14 +176,6 @@
       "station": "E8 → IPA",
       "tonnage": "5,275",
       "time": "12-05 15:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ST STELLA",
-      "callSign": "D7OY",
-      "station": "IPA → HD11",
-      "tonnage": "1,970",
-      "time": "12-05 16:00"
     },
     {
       "port": "평택",
@@ -509,7 +501,7 @@
       "callSign": "-",
       "station": "PAL - ICT2",
       "time": "12-05 12:00",
-      "pilot": "-",
+      "pilot": "JH(2)",
       "agent": "WORLD S",
       "tonnage": "26,771"
     },
@@ -519,7 +511,7 @@
       "callSign": "-",
       "station": "PAL - 33",
       "time": "12-05 12:00",
-      "pilot": "-",
+      "pilot": "JJ(2)",
       "agent": "ONE INT",
       "tonnage": "6,061"
     },
@@ -529,7 +521,7 @@
       "callSign": "-",
       "station": "CP - PAL",
       "time": "12-05 12:00",
-      "pilot": "-",
+      "pilot": "HY(3)",
       "agent": "MASTER",
       "tonnage": "19,921"
     },
@@ -539,29 +531,9 @@
       "callSign": "-",
       "station": "N31 - N21",
       "time": "12-05 13:00",
-      "pilot": "-",
+      "pilot": "KX(3)",
       "agent": "Wilhelm",
       "tonnage": "5,920"
-    },
-    {
-      "port": "인천",
-      "vessel": "REMIT",
-      "callSign": "-",
-      "station": "N21 - PAL",
-      "time": "12-05 13:00",
-      "pilot": "-",
-      "agent": "SUN YAN",
-      "tonnage": "1,972"
-    },
-    {
-      "port": "인천",
-      "vessel": "LFG MELUR",
-      "callSign": "-",
-      "station": "W2 - PAL",
-      "time": "12-05 13:00",
-      "pilot": "-",
-      "agent": "HAN IL",
-      "tonnage": "33,194"
     },
     {
       "port": "인천",
@@ -569,7 +541,7 @@
       "callSign": "-",
       "station": "JANG - YHD1",
       "time": "12-05 13:30",
-      "pilot": "-",
+      "pilot": "RZ(4)",
       "agent": "H-SHIPP",
       "tonnage": "39,978"
     },
@@ -579,7 +551,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-05 14:00",
-      "pilot": "-",
+      "pilot": "CN(3)",
       "agent": "WORLD S",
       "tonnage": "17,119"
     },
@@ -588,8 +560,8 @@
       "vessel": "A ROKKO",
       "callSign": "-",
       "station": "NPPS - HJIT2",
-      "time": "12-05 14:00",
-      "pilot": "-",
+      "time": "12-05 14:30",
+      "pilot": "OS(3)",
       "agent": "COSCO K",
       "tonnage": "9,562"
     },
@@ -612,6 +584,16 @@
       "pilot": "-",
       "agent": "LIAN YU",
       "tonnage": "35,187"
+    },
+    {
+      "port": "인천",
+      "vessel": "LFG MELUR",
+      "callSign": "-",
+      "station": "W2 - PAL",
+      "time": "12-05 16:00",
+      "pilot": "-",
+      "agent": "HAN IL",
+      "tonnage": "33,194"
     },
     {
       "port": "인천",
@@ -705,6 +687,16 @@
     },
     {
       "port": "인천",
+      "vessel": "JN CAMELLIA",
+      "callSign": "-",
+      "station": "PAL - SKI 1",
+      "time": "12-05 19:30",
+      "pilot": "-",
+      "agent": "Joa Shi",
+      "tonnage": "8,278"
+    },
+    {
+      "port": "인천",
       "vessel": "영하모니호",
       "callSign": "-",
       "station": "PAL - W11",
@@ -712,16 +704,6 @@
       "pilot": "-",
       "agent": "MARINER",
       "tonnage": "36,259"
-    },
-    {
-      "port": "인천",
-      "vessel": "JN CAMELLIA",
-      "callSign": "-",
-      "station": "PAL - SKI 1",
-      "time": "12-05 20:00",
-      "pilot": "-",
-      "agent": "Joa Shi",
-      "tonnage": "8,278"
     },
     {
       "port": "인천",
@@ -812,7 +794,7 @@
       "callSign": "5LAJ3",
       "station": "PS2 → WAA-12 MDK",
       "time": "12-05 06:00",
-      "pilot": "MC / OC",
+      "pilot": "OC / MC",
       "agent": "대동",
       "tonnage": "160,061",
       "transit": false,
@@ -843,7 +825,7 @@
       "port": "대산",
       "vessel": "GOLDEN SUNNY HANA",
       "callSign": "D7RM",
-      "station": "MDK-19 → WAA-2 MDK",
+      "station": "MDK-19 → WAA-1 MDK",
       "time": "12-05 06:00",
       "pilot": "JO",
       "agent": "수정",
@@ -880,7 +862,7 @@
       "port": "대산",
       "vessel": "BAO QIAO",
       "callSign": "BPGE2",
-      "station": "MDH-23 → WAA-03",
+      "station": "MDH-23 → WAA-04",
       "time": "12-05 06:30",
       "pilot": "LH",
       "agent": "수정",
@@ -917,7 +899,7 @@
       "port": "대산",
       "vessel": "HUA NAN 1",
       "callSign": "BRZH",
-      "station": "PS3 → WAA-03",
+      "station": "PS3 → WAA-04",
       "time": "12-05 07:30",
       "pilot": "JO",
       "agent": "동양",
@@ -1150,6 +1132,43 @@
     },
     {
       "port": "대산",
+      "vessel": "CORAL ALICIA",
+      "callSign": "PCPA",
+      "station": "PS3 → WAA-04",
+      "time": "12-05 10:30",
+      "pilot": "KG",
+      "agent": "수정",
+      "tonnage": "6,288",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "5.00 m"
+        ],
+        [
+          "전장",
+          "109 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "정하용"
+        ],
+        [
+          "연락처",
+          "010-4860-9211"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "NEW SILVER",
       "callSign": "D8SV",
       "station": "PS2 → WAA-03",
@@ -1318,43 +1337,6 @@
         [
           "연락처",
           "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "CORAL ALICIA",
-      "callSign": "PCPA",
-      "station": "PS3 → WAA-04",
-      "time": "12-05 13:00",
-      "pilot": "KG",
-      "agent": "수정",
-      "tonnage": "6,288",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "109 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "정하용"
-        ],
-        [
-          "연락처",
-          "010-4860-9211"
         ]
       ]
     },
@@ -1532,8 +1514,8 @@
       "vessel": "WOODSIDE SCARLET IBIS",
       "callSign": "5LQA4",
       "station": "PS1 → MDA-52",
-      "time": "12-05 11:00",
-      "pilot": "GH / TW",
+      "time": "12-06 12:30",
+      "pilot": "-",
       "agent": "보령",
       "tonnage": "114,795",
       "transit": false,
