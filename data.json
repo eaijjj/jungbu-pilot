@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 16:46",
+  "updatedAt": "2026-12-05 17:45",
   "schedules": [
     {
       "port": "평택",
@@ -179,30 +179,6 @@
     },
     {
       "port": "평택",
-      "vessel": "SUNNY KALMIA",
-      "callSign": "3E8980",
-      "station": "IPA → E8",
-      "tonnage": "9,940",
-      "time": "12-06 05:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "SUN BIRDIE",
-      "callSign": "3E8881",
-      "station": "IPA → W1",
-      "tonnage": "3,101",
-      "time": "12-06 05:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "GLOVIS LEGEND",
-      "callSign": "3E9658",
-      "station": "IPA → E1",
-      "tonnage": "102,588",
-      "time": "12-06 06:00"
-    },
-    {
-      "port": "평택",
       "vessel": "NOCC ADRIATIC",
       "callSign": "LAYN8",
       "station": "E4 → E2",
@@ -247,6 +223,22 @@
       "callSign": "3EZG6",
       "station": "IPA → E3",
       "tonnage": "28,755",
+      "time": "12-06 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUNNY KALMIA",
+      "callSign": "3E8980",
+      "station": "IPA → E8",
+      "tonnage": "9,940",
+      "time": "12-06 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUN BIRDIE",
+      "callSign": "3E8881",
+      "station": "IPA → W1",
+      "tonnage": "3,101",
       "time": "12-06 08:30"
     },
     {
@@ -307,6 +299,14 @@
     },
     {
       "port": "평택",
+      "vessel": "GLOVIS LEGEND",
+      "callSign": "3E9658",
+      "station": "IPA → E1",
+      "tonnage": "102,588",
+      "time": "12-06 12:30"
+    },
+    {
+      "port": "평택",
       "vessel": "BADRINATH",
       "callSign": "V7A3181",
       "station": "JANG → SK",
@@ -355,14 +355,6 @@
     },
     {
       "port": "평택",
-      "vessel": "SUN BIRDIE",
-      "callSign": "3E8881",
-      "station": "W1 → IPA",
-      "tonnage": "3,101",
-      "time": "12-06 17:30"
-    },
-    {
-      "port": "평택",
       "vessel": "MOZU ARROW",
       "callSign": "C6NI8",
       "station": "E11 → IPA",
@@ -371,19 +363,19 @@
     },
     {
       "port": "평택",
-      "vessel": "MANON",
-      "callSign": "LATJ8",
-      "station": "IPA → E4",
-      "tonnage": "67,264",
-      "time": "12-06 19:30"
-    },
-    {
-      "port": "평택",
       "vessel": "XIN QUN DAO",
       "callSign": "H3OI",
       "station": "E15 → IPA",
       "tonnage": "7,808",
       "time": "12-06 19:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUN BIRDIE",
+      "callSign": "3E8881",
+      "station": "W1 → IPA",
+      "tonnage": "3,101",
+      "time": "12-06 20:30"
     },
     {
       "port": "평택",
@@ -719,7 +711,7 @@
       "callSign": "-",
       "station": "52 - PAL",
       "time": "12-05 18:00",
-      "pilot": "JU(5) JK(4)",
+      "pilot": "JU(4) JK(4)",
       "agent": "PHOENIX",
       "tonnage": "41,000"
     },
@@ -769,7 +761,7 @@
       "callSign": "-",
       "station": "YHD2 - DONG",
       "time": "12-05 22:00",
-      "pilot": "-",
+      "pilot": "UM(5)",
       "agent": "H-SHIPP",
       "tonnage": "44,127"
     },
@@ -779,7 +771,7 @@
       "callSign": "-",
       "station": "PAL - N31",
       "time": "12-05 22:00",
-      "pilot": "-",
+      "pilot": "CH(4)",
       "agent": "Wilhelm",
       "tonnage": "22,863"
     },
@@ -1753,39 +1745,6 @@
     },
     {
       "port": "대산",
-      "vessel": "C. BRAVE",
-      "callSign": "5LAJ3",
-      "station": "WAA-12 MDK → SPM-01",
-      "time": "12-06 14:00",
-      "pilot": "-",
-      "agent": "대동",
-      "tonnage": "160,061",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "20.40 m"
-        ],
-        [
-          "전장",
-          "332 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "김황경"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "FRONTIER DISCOVERY",
       "callSign": "7JPS",
       "station": "PS4 → MDT-63",
@@ -1892,7 +1851,7 @@
       "vessel": "SUN DAHLIA",
       "callSign": "V7A2621",
       "station": "PS3 → WAA-03",
-      "time": "12-06 15:00",
+      "time": "12-06 14:30",
       "pilot": "-",
       "agent": "수정",
       "tonnage": "3,595",
@@ -1917,6 +1876,39 @@
         [
           "연락처",
           "010-4002-8751"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "C. BRAVE",
+      "callSign": "5LAJ3",
+      "station": "WAA-12 MDK → SPM-01",
+      "time": "12-06 14:45",
+      "pilot": "-",
+      "agent": "대동",
+      "tonnage": "160,061",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "20.40 m"
+        ],
+        [
+          "전장",
+          "332 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김황경"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
         ]
       ]
     },
