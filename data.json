@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 03:14",
+  "updatedAt": "2026-12-06 04:27",
   "schedules": [
     {
       "port": "평택",
@@ -354,7 +354,7 @@
       "vessel": "SITC GUANGXI",
       "callSign": "-",
       "station": "HJIT3 - NPPS",
-      "time": "12-06 06:00",
+      "time": "12-06 06:30",
       "pilot": "JK(1)",
       "agent": "WORLD S",
       "tonnage": "17,119"
@@ -365,7 +365,7 @@
       "callSign": "-",
       "station": "PAL - E1CT",
       "time": "12-06 07:00",
-      "pilot": "JK(2)",
+      "pilot": "JU(1)",
       "agent": "CK LINE",
       "tonnage": "7,535"
     },
@@ -375,7 +375,7 @@
       "callSign": "-",
       "station": "W12 - 72",
       "time": "12-06 07:00",
-      "pilot": "JU(1)",
+      "pilot": "CN(1)",
       "agent": "GAON SH",
       "tonnage": "1,154"
     },
@@ -385,7 +385,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-06 08:00",
-      "pilot": "CN(1)",
+      "pilot": "JK(2)",
       "agent": "NEW INC",
       "tonnage": "17,846"
     },
@@ -415,7 +415,7 @@
       "callSign": "-",
       "station": "KIST - JAK",
       "time": "12-06 10:00",
-      "pilot": "-",
+      "pilot": "CH(1)",
       "agent": "hdmegal",
       "tonnage": "3,543"
     },
