@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 00:12",
+  "updatedAt": "2026-12-06 01:17",
   "schedules": [
     {
       "port": "평택",
@@ -421,16 +421,6 @@
     },
     {
       "port": "인천",
-      "vessel": "HONOR PROSPER",
-      "callSign": "-",
-      "station": "SNCT1 - NPPS",
-      "time": "12-06 10:00",
-      "pilot": "-",
-      "agent": "NEW INC",
-      "tonnage": "9,990"
-    },
-    {
-      "port": "인천",
       "vessel": "XIN MING ZHOU 20",
       "callSign": "-",
       "station": "SNCT2 - NPPS",
@@ -438,6 +428,16 @@
       "pilot": "-",
       "agent": "Doowoo",
       "tonnage": "9,653"
+    },
+    {
+      "port": "인천",
+      "vessel": "HONOR PROSPER",
+      "callSign": "-",
+      "station": "SNCT1 - NPPS",
+      "time": "12-06 11:00",
+      "pilot": "-",
+      "agent": "NEW INC",
+      "tonnage": "9,990"
     },
     {
       "port": "인천",
