@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 05:21",
+  "updatedAt": "2026-12-06 06:16",
   "schedules": [
     {
       "port": "평택",
@@ -425,7 +425,7 @@
       "callSign": "-",
       "station": "SNCT2 - NPPS",
       "time": "12-06 10:00",
-      "pilot": "-",
+      "pilot": "JK(3)",
       "agent": "Doowoo",
       "tonnage": "9,653"
     },
@@ -445,7 +445,7 @@
       "callSign": "-",
       "station": "JANG - N41",
       "time": "12-06 11:30",
-      "pilot": "-",
+      "pilot": "GJ(3)",
       "agent": "SEA &I",
       "tonnage": "24,472"
     },
