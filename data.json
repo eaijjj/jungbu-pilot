@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 20:46",
+  "updatedAt": "2026-12-05 21:53",
   "schedules": [
     {
       "port": "평택",
@@ -1146,7 +1146,7 @@
       "port": "대산",
       "vessel": "CORAL ALICIA",
       "callSign": "PCPA",
-      "station": "PS3 → WAA-04",
+      "station": "PS3 → WAA-05",
       "time": "12-05 10:30",
       "pilot": "KG",
       "agent": "수정",
