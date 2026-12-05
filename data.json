@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 10:59",
+  "updatedAt": "2026-12-05 11:59",
   "schedules": [
     {
       "port": "평택",
@@ -167,7 +167,15 @@
       "callSign": "3E4954",
       "station": "IPA → E10",
       "tonnage": "29,742",
-      "time": "12-05 12:00"
+      "time": "12-05 13:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "NOCC OCEANIC",
+      "callSign": "LANK8",
+      "station": "E3 → IPA",
+      "tonnage": "58,250",
+      "time": "12-05 15:00"
     },
     {
       "port": "평택",
@@ -179,10 +187,10 @@
     },
     {
       "port": "평택",
-      "vessel": "NOCC OCEANIC",
-      "callSign": "LANK8",
-      "station": "E3 → IPA",
-      "tonnage": "58,250",
+      "vessel": "GLOVIS SIGMA",
+      "callSign": "C6CF6",
+      "station": "E1 → IPA",
+      "tonnage": "71,177",
       "time": "12-05 16:00"
     },
     {
@@ -192,22 +200,6 @@
       "station": "SK → JANG",
       "tonnage": "49,118",
       "time": "12-05 16:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "GLOVIS SIGMA",
-      "callSign": "C6CF6",
-      "station": "E1 → IPA",
-      "tonnage": "71,177",
-      "time": "12-05 21:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "NOCC ADRIATIC",
-      "callSign": "LAYN8",
-      "station": "E4 → IPA",
-      "tonnage": "68,903",
-      "time": "12-05 21:00"
     },
     {
       "port": "평택",
@@ -243,6 +235,14 @@
     },
     {
       "port": "평택",
+      "vessel": "NOCC ADRIATIC",
+      "callSign": "LAYN8",
+      "station": "E4 → E2",
+      "tonnage": "68,903",
+      "time": "12-06 07:00"
+    },
+    {
+      "port": "평택",
       "vessel": "QINGDAO TRADER",
       "callSign": "D7IG",
       "station": "E7 → IPA",
@@ -263,14 +263,6 @@
       "callSign": "9V6537",
       "station": "IPA → W6",
       "tonnage": "4,562",
-      "time": "12-06 09:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "PRIVACY",
-      "callSign": "5LUX8",
-      "station": "JANG → W8",
-      "tonnage": "43,543",
       "time": "12-06 09:00"
     },
     {
@@ -296,6 +288,14 @@
       "station": "IPA → W7",
       "tonnage": "8,426",
       "time": "12-06 10:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "PRIVACY",
+      "callSign": "5LUX8",
+      "station": "JANG → W8",
+      "tonnage": "43,543",
+      "time": "12-06 12:00"
     },
     {
       "port": "평택",
@@ -344,6 +344,14 @@
       "station": "W1 → IPA",
       "tonnage": "3,101",
       "time": "12-06 17:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "MANON",
+      "callSign": "LATJ8",
+      "station": "IPA → E4",
+      "tonnage": "67,264",
+      "time": "12-06 19:30"
     },
     {
       "port": "평택",
@@ -597,7 +605,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-05 14:00",
-      "pilot": "CN(3)",
+      "pilot": "UM(3)",
       "agent": "WORLD S",
       "tonnage": "17,119"
     },
@@ -607,7 +615,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-05 14:30",
-      "pilot": "OS(3)",
+      "pilot": "CN(3)",
       "agent": "COSCO K",
       "tonnage": "9,562"
     },
@@ -617,7 +625,7 @@
       "callSign": "-",
       "station": "NIPT1 - PAL",
       "time": "12-05 15:30",
-      "pilot": "-",
+      "pilot": "OS(3)",
       "agent": "LIAN YU",
       "tonnage": "35,187"
     },
@@ -627,7 +635,7 @@
       "callSign": "-",
       "station": "W2 - PAL",
       "time": "12-05 16:00",
-      "pilot": "-",
+      "pilot": "RZ(3)",
       "agent": "HAN IL",
       "tonnage": "33,194"
     },
@@ -637,7 +645,7 @@
       "callSign": "-",
       "station": "E1CT - PAL",
       "time": "12-05 17:00",
-      "pilot": "-",
+      "pilot": "JH(3)",
       "agent": "QININ F",
       "tonnage": "9,030"
     },
@@ -665,7 +673,7 @@
       "port": "인천",
       "vessel": "HONOR PROSPER",
       "callSign": "-",
-      "station": "NPPS - SNCT3",
+      "station": "NPPS - SNCT1",
       "time": "12-05 18:00",
       "pilot": "-",
       "agent": "NEW INC",
@@ -806,7 +814,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -839,7 +847,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -876,11 +884,11 @@
         ],
         [
           "담당자",
-          "이형우"
+          "정하용"
         ],
         [
           "연락처",
-          "010-4002-8751"
+          "010-4860-9211"
         ]
       ]
     },
@@ -913,11 +921,11 @@
         ],
         [
           "담당자",
-          "이형우"
+          "정하용"
         ],
         [
           "연락처",
-          "010-4002-8751"
+          "010-4860-9211"
         ]
       ]
     },
@@ -979,11 +987,11 @@
         ],
         [
           "담당자",
-          "이형우"
+          "정하용"
         ],
         [
           "연락처",
-          "010-4002-8751"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1012,7 +1020,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -1045,7 +1053,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -1111,11 +1119,11 @@
         ],
         [
           "담당자",
-          "이형우"
+          "정하용"
         ],
         [
           "연락처",
-          "010-4002-8751"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1148,7 +1156,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -1185,11 +1193,11 @@
         ],
         [
           "담당자",
-          "이형우"
+          "정하용"
         ],
         [
           "연락처",
-          "010-4002-8751"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1222,11 +1230,11 @@
         ],
         [
           "담당자",
-          "박근홍"
+          "임종훈"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-674-0474"
         ]
       ]
     },
@@ -1255,7 +1263,7 @@
         ],
         [
           "담당자",
-          "김만수"
+          "김황경"
         ],
         [
           "연락처",
@@ -1288,11 +1296,81 @@
         ],
         [
           "담당자",
-          "박근홍"
+          "임종훈"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-674-0474"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "FORTUNE KAREN",
+      "callSign": "D8BU",
+      "station": "PS2 → MDK-16",
+      "time": "12-06 06:00",
+      "pilot": "-",
+      "agent": "대산",
+      "tonnage": "7,699",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "116 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "FORTUNE KAREN",
+      "callSign": "D8BU",
+      "station": "MDK-16 → PS2",
+      "time": "12-06 19:30",
+      "pilot": "-",
+      "agent": "대산",
+      "tonnage": "7,699",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "7.50 m"
+        ],
+        [
+          "전장",
+          "116 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
         ]
       ]
     },
