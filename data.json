@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 06:16",
+  "updatedAt": "2026-12-06 07:15",
   "schedules": [
     {
       "port": "평택",
@@ -394,7 +394,7 @@
       "vessel": "NEW GOLDEN BRIDGE 9",
       "callSign": "-",
       "station": "PAL - NIPT3",
-      "time": "12-06 08:00",
+      "time": "12-06 08:10",
       "pilot": "OS(1)",
       "agent": "WEIDONG",
       "tonnage": "34,360"
@@ -404,7 +404,7 @@
       "vessel": "WOO CHAN",
       "callSign": "-",
       "station": "PAL - SOD1",
-      "time": "12-06 08:30",
+      "time": "12-06 08:20",
       "pilot": "RZ(1)",
       "agent": "ILJIN S",
       "tonnage": "8,539"
