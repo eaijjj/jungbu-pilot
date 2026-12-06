@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06 11:49",
+  "updatedAt": "2026-12-06 12:52",
   "schedules": [
     {
       "port": "평택",
       "vessel": "NOCC ADRIATIC",
-      "callSign": "V3ZQ6",
+      "callSign": "D7XF",
       "station": "E4 → E2",
       "tonnage": "68,903",
       "time": "12-06 07:00"
@@ -219,6 +219,14 @@
     },
     {
       "port": "평택",
+      "vessel": "DONGJIN CONFIDENT",
+      "callSign": "D7XF",
+      "station": "IPA → E8",
+      "tonnage": "18,340",
+      "time": "12-07 04:00"
+    },
+    {
+      "port": "평택",
       "vessel": "DONG LI 9",
       "callSign": "J5BI5",
       "station": "IPA → W5",
@@ -295,7 +303,7 @@
       "callSign": "3E3921",
       "station": "E7 → IPA",
       "tonnage": "25,709",
-      "time": "12-07 11:00"
+      "time": "12-07 11:30"
     },
     {
       "port": "평택",
@@ -331,6 +339,14 @@
     },
     {
       "port": "평택",
+      "vessel": "MORNING LISA",
+      "callSign": "D8FS",
+      "station": "IPA → E2",
+      "tonnage": "68,701",
+      "time": "12-07 14:00"
+    },
+    {
+      "port": "평택",
       "vessel": "ATLANTIC PIONEER",
       "callSign": "9V7919",
       "station": "IPA → E16",
@@ -339,10 +355,26 @@
     },
     {
       "port": "평택",
+      "vessel": "MANON",
+      "callSign": "LATJ8",
+      "station": "E3 → E12",
+      "tonnage": "67,264",
+      "time": "12-07 16:00"
+    },
+    {
+      "port": "평택",
       "vessel": "HUA HAI ZHI XING",
       "callSign": "3E6720",
       "station": "IPA → GD9",
       "tonnage": "10,276",
+      "time": "12-07 16:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "NOCC ADRIATIC",
+      "callSign": "LAYN8",
+      "station": "E4 → IPA",
+      "tonnage": "68,903",
       "time": "12-07 16:00"
     },
     {
@@ -371,11 +403,35 @@
     },
     {
       "port": "평택",
+      "vessel": "MORNING LISA",
+      "callSign": "D8FS",
+      "station": "E2 → E5",
+      "tonnage": "68,701",
+      "time": "12-07 21:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "BOHEME",
+      "callSign": "9V8514",
+      "station": "E5 → IPA",
+      "tonnage": "67,264",
+      "time": "12-07 21:00"
+    },
+    {
+      "port": "평택",
       "vessel": "XIANG HAN 8",
       "callSign": "V3ZQ6",
       "station": "W6 → IPA",
       "tonnage": "2,991",
       "time": "12-07 22:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "DONGJIN CONFIDENT",
+      "callSign": "D7XF",
+      "station": "E8 → IPA",
+      "tonnage": "18,340",
+      "time": "12-07 23:00"
     },
     {
       "port": "인천",
@@ -659,16 +715,6 @@
     },
     {
       "port": "인천",
-      "vessel": "AC KATHRYN",
-      "callSign": "-",
-      "station": "35 - DONG",
-      "time": "12-06 17:00",
-      "pilot": "-",
-      "agent": "PHOENIX",
-      "tonnage": "19,885"
-    },
-    {
-      "port": "인천",
       "vessel": "PACIFIC MONACO",
       "callSign": "-",
       "station": "E1CT - PAL",
@@ -686,6 +732,16 @@
       "pilot": "-",
       "agent": "MASTER",
       "tonnage": "2,994"
+    },
+    {
+      "port": "인천",
+      "vessel": "AC KATHRYN",
+      "callSign": "-",
+      "station": "35 - DONG",
+      "time": "12-06 18:00",
+      "pilot": "-",
+      "agent": "PHOENIX",
+      "tonnage": "19,885"
     },
     {
       "port": "인천",
@@ -716,16 +772,6 @@
       "pilot": "-",
       "agent": "WORLD S",
       "tonnage": "29,232"
-    },
-    {
-      "port": "인천",
-      "vessel": "SUNNY KALMIA",
-      "callSign": "-",
-      "station": "NPPS - HJIT2",
-      "time": "12-06 23:00",
-      "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "9,940"
     },
     {
       "port": "대산",
