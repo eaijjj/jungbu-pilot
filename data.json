@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 19:25",
+  "updatedAt": "2026-12-06 20:21",
   "schedules": [
     {
       "port": "평택",
@@ -363,6 +363,14 @@
     },
     {
       "port": "평택",
+      "vessel": "SMC YANTAI",
+      "callSign": "3E7846",
+      "station": "IPA → E15",
+      "tonnage": "5,982",
+      "time": "12-07 14:30"
+    },
+    {
+      "port": "평택",
       "vessel": "MANON",
       "callSign": "LATJ8",
       "station": "E3 → E4",
@@ -432,14 +440,6 @@
       "station": "W6 → IPA",
       "tonnage": "2,991",
       "time": "12-07 22:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "DONGJIN CONFIDENT",
-      "callSign": "D7XF",
-      "station": "E8 → IPA",
-      "tonnage": "18,340",
-      "time": "12-07 23:00"
     },
     {
       "port": "평택",
