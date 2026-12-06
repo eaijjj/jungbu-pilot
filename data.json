@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 12:52",
+  "updatedAt": "2026-12-06 13:58",
   "schedules": [
     {
       "port": "평택",
@@ -191,7 +191,7 @@
       "callSign": "C6NI8",
       "station": "E11 → IPA",
       "tonnage": "28,157",
-      "time": "12-06 18:00"
+      "time": "12-06 20:00"
     },
     {
       "port": "평택",
@@ -705,16 +705,6 @@
     },
     {
       "port": "인천",
-      "vessel": "NEW GOLDEN BRIDGE 9",
-      "callSign": "-",
-      "station": "NIPT3 - PAL",
-      "time": "12-06 17:00",
-      "pilot": "-",
-      "agent": "WEIDONG",
-      "tonnage": "34,360"
-    },
-    {
-      "port": "인천",
       "vessel": "PACIFIC MONACO",
       "callSign": "-",
       "station": "E1CT - PAL",
@@ -722,6 +712,16 @@
       "pilot": "-",
       "agent": "CK LINE",
       "tonnage": "7,535"
+    },
+    {
+      "port": "인천",
+      "vessel": "NEW GOLDEN BRIDGE 9",
+      "callSign": "-",
+      "station": "NIPT3 - PAL",
+      "time": "12-06 17:30",
+      "pilot": "-",
+      "agent": "WEIDONG",
+      "tonnage": "34,360"
     },
     {
       "port": "인천",
@@ -872,11 +872,11 @@
         ],
         [
           "담당자",
-          "박근홍"
+          "황인용"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-932-5005"
         ]
       ]
     },
@@ -1045,7 +1045,7 @@
         ],
         [
           "담당자",
-          "김태형"
+          "오현"
         ],
         [
           "연락처",
@@ -1467,44 +1467,11 @@
     },
     {
       "port": "대산",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "D8BU",
-      "station": "MDK-16 → PS2",
-      "time": "12-06 19:30",
-      "pilot": "KG",
-      "agent": "대산",
-      "tonnage": "7,699",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.50 m"
-        ],
-        [
-          "전장",
-          "116 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "SUN DAHLIA",
       "callSign": "V7A2621",
       "station": "WAA-03 → PS3",
       "time": "12-06 20:00",
-      "pilot": "JY",
+      "pilot": "KG",
       "agent": "수정",
       "tonnage": "3,595",
       "transit": false,
@@ -1644,6 +1611,43 @@
     },
     {
       "port": "대산",
+      "vessel": "ZHONG XIN FA ZHAN",
+      "callSign": "BOTR5",
+      "station": "PS2 → MDT-53",
+      "time": "12-07 07:00",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "51,255",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "12.70 m"
+        ],
+        [
+          "전장",
+          "229 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "황인용"
+        ],
+        [
+          "연락처",
+          "041-932-5005"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "FORTUNE KAREN",
       "callSign": "D8BU",
       "station": "MDK-16 → PS2",
@@ -1750,6 +1754,43 @@
         [
           "연락처",
           "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "NEW CHALLENGE",
+      "callSign": "DSQA4",
+      "station": "PS3 → MDS-32",
+      "time": "12-07 08:30",
+      "pilot": "-",
+      "agent": "스타",
+      "tonnage": "4,060",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "105 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
         ]
       ]
     },
@@ -1940,6 +1981,39 @@
     },
     {
       "port": "대산",
+      "vessel": "BOCHEM CALLAO",
+      "callSign": "CQ2883",
+      "station": "PS2 → WAA-05",
+      "time": "12-07 16:00",
+      "pilot": "-",
+      "agent": "스타",
+      "tonnage": "17,023",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.00 m"
+        ],
+        [
+          "전장",
+          "158 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
       "station": "WAA-06 → PS3",
@@ -2009,6 +2083,39 @@
         [
           "연락처",
           "010-5057-6856"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "ODYSSEAS L",
+      "callSign": "D5ES4",
+      "station": "PS1 → B.WAA-03",
+      "time": "12-07 11:45",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "44,180",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "12.40 m"
+        ],
+        [
+          "전장",
+          "229 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "황인용"
+        ],
+        [
+          "연락처",
+          "041-932-5005"
         ]
       ]
     },
