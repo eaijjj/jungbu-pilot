@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 02:40",
+  "updatedAt": "2026-12-07 03:42",
   "schedules": [
     {
       "port": "평택",
@@ -27,27 +27,11 @@
     },
     {
       "port": "평택",
-      "vessel": "FRONTIER SPIRIT",
-      "callSign": "3E6587",
-      "station": "HD5 → JANG",
-      "tonnage": "93,367",
-      "time": "12-07 07:00"
-    },
-    {
-      "port": "평택",
       "vessel": "TEN JUPITER",
       "callSign": "3E8470",
       "station": "E15 → IPA",
       "tonnage": "9,858",
       "time": "12-07 08:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "MING XING HAI",
-      "callSign": "J5BI1",
-      "station": "IPA → HD5",
-      "tonnage": "30,002",
-      "time": "12-07 08:30"
     },
     {
       "port": "평택",
@@ -139,11 +123,27 @@
     },
     {
       "port": "평택",
+      "vessel": "FRONTIER SPIRIT",
+      "callSign": "3E6587",
+      "station": "HD5 → JANG",
+      "tonnage": "93,367",
+      "time": "12-07 11:00"
+    },
+    {
+      "port": "평택",
       "vessel": "DARYA RUCHI",
       "callSign": "V7A5264",
       "station": "HD6 → JANG",
       "tonnage": "43,672",
       "time": "12-07 12:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "MING XING HAI",
+      "callSign": "J5BI1",
+      "station": "IPA → HD5",
+      "tonnage": "30,002",
+      "time": "12-07 12:30"
     },
     {
       "port": "평택",
