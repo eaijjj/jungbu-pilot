@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 07:42",
+  "updatedAt": "2026-12-07 08:39",
   "schedules": [
     {
       "port": "평택",
@@ -107,14 +107,6 @@
     },
     {
       "port": "평택",
-      "vessel": "INTRANS TINA",
-      "callSign": "-",
-      "station": "HD8 → IPA",
-      "tonnage": "36,559",
-      "time": "12-07 10:00"
-    },
-    {
-      "port": "평택",
       "vessel": "NIKEN",
       "callSign": "3E3921",
       "station": "E7 → IPA",
@@ -191,6 +183,14 @@
       "callSign": "3E6720",
       "station": "IPA → GD9",
       "tonnage": "10,276",
+      "time": "12-07 16:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "INTRANS TINA",
+      "callSign": "-",
+      "station": "HD8 → IPA",
+      "tonnage": "36,559",
       "time": "12-07 16:00"
     },
     {
@@ -449,16 +449,6 @@
     },
     {
       "port": "인천",
-      "vessel": "NEW GOLDEN BRIDGE 5",
-      "callSign": "-",
-      "station": "PAL - NIPT4",
-      "time": "12-07 10:00",
-      "pilot": "JH(2)",
-      "agent": "WEIDONG",
-      "tonnage": "29,554"
-    },
-    {
-      "port": "인천",
       "vessel": "BW PAVILION ARANDA",
       "callSign": "-",
       "station": "JANG - LNG1",
@@ -483,7 +473,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-07 11:00",
-      "pilot": "-",
+      "pilot": "JH(2)",
       "agent": "ALLWAYS",
       "tonnage": "27,094"
     },
@@ -493,9 +483,29 @@
       "callSign": "-",
       "station": "NPPS - HJIT2",
       "time": "12-07 11:00",
-      "pilot": "-",
+      "pilot": "CY(2)",
       "agent": "COSCO K",
       "tonnage": "9,972"
+    },
+    {
+      "port": "인천",
+      "vessel": "NEW GOLDEN BRIDGE 5",
+      "callSign": "-",
+      "station": "PAL - NIPT4",
+      "time": "12-07 11:00",
+      "pilot": "JU(2)",
+      "agent": "WEIDONG",
+      "tonnage": "29,554"
+    },
+    {
+      "port": "인천",
+      "vessel": "PES ALIOTH",
+      "callSign": "-",
+      "station": "NIPT4 - NIPT3",
+      "time": "12-07 11:00",
+      "pilot": "JJ(3)",
+      "agent": "WEIDONG",
+      "tonnage": "17,137"
     },
     {
       "port": "인천",
@@ -503,7 +513,7 @@
       "callSign": "-",
       "station": "PAL - 32",
       "time": "12-07 12:00",
-      "pilot": "-",
+      "pilot": "GN(3)",
       "agent": "TAE DON",
       "tonnage": "1,498"
     },
@@ -512,8 +522,8 @@
       "vessel": "FORTUNE KAREN",
       "callSign": "-",
       "station": "PAL - N-HOB",
-      "time": "12-07 12:15",
-      "pilot": "-",
+      "time": "12-07 12:30",
+      "pilot": "UM(2)",
       "agent": "Joa Shi",
       "tonnage": "7,699"
     },
@@ -523,7 +533,7 @@
       "callSign": "-",
       "station": "N21 - PAL",
       "time": "12-07 13:00",
-      "pilot": "-",
+      "pilot": "KX(3)",
       "agent": "SUN YAN",
       "tonnage": "1,972"
     },
@@ -533,7 +543,7 @@
       "callSign": "-",
       "station": "JANG - LNG2",
       "time": "12-07 13:30",
-      "pilot": "-",
+      "pilot": "OS(3) JK(3)",
       "agent": "UNIPROS",
       "tonnage": "113,037"
     },
@@ -543,7 +553,7 @@
       "callSign": "-",
       "station": "JANG - LEN",
       "time": "12-07 13:30",
-      "pilot": "-",
+      "pilot": "RZ(3)",
       "agent": "A-PLUS",
       "tonnage": "44,601"
     },
@@ -646,16 +656,6 @@
       "pilot": "-",
       "agent": "ALLWAYS",
       "tonnage": "17,853"
-    },
-    {
-      "port": "인천",
-      "vessel": "PES ALIOTH",
-      "callSign": "-",
-      "station": "NIPT4 - NIPT3",
-      "time": "12-07 18:00",
-      "pilot": "-",
-      "agent": "WEIDONG",
-      "tonnage": "17,137"
     },
     {
       "port": "인천",
@@ -1320,6 +1320,117 @@
     },
     {
       "port": "대산",
+      "vessel": "KHOS STELLAR",
+      "callSign": "HOA2334",
+      "station": "PS3 → WAA-06",
+      "time": "12-07 10:30",
+      "pilot": "JO",
+      "agent": "-",
+      "tonnage": "958",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "59 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이서원"
+        ],
+        [
+          "연락처",
+          "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "KHOS STELLAR",
+      "callSign": "HOA2334",
+      "station": "WAA-06 → PS3",
+      "time": "12-07 11:15",
+      "pilot": "JO",
+      "agent": "-",
+      "tonnage": "958",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "59 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이서원"
+        ],
+        [
+          "연락처",
+          "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "KHOS STELLAR",
+      "callSign": "HOA2334",
+      "station": "PS3 → WAA-06",
+      "time": "12-07 12:00",
+      "pilot": "JO",
+      "agent": "-",
+      "tonnage": "958",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "59 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이서원"
+        ],
+        [
+          "연락처",
+          "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "ZHAO YUAN",
       "callSign": "BOFY7",
       "station": "PS3 → MDK-12",
@@ -1357,44 +1468,11 @@
     },
     {
       "port": "대산",
-      "vessel": "VENUS 3",
-      "callSign": "5LWT4",
-      "station": "PS2 → WAA-9 MDK",
-      "time": "12-07 13:00",
-      "pilot": "JO",
-      "agent": "대동",
-      "tonnage": "30,019",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.00 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김황경"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-07 14:00",
-      "pilot": "YM",
+      "station": "WAA-06 → PS3",
+      "time": "12-07 12:45",
+      "pilot": "JO",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -1422,6 +1500,39 @@
         [
           "연락처",
           "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "VENUS 3",
+      "callSign": "5LWT4",
+      "station": "PS2 → WAA-9 MDK",
+      "time": "12-07 13:30",
+      "pilot": "JO",
+      "agent": "대동",
+      "tonnage": "30,019",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "8.00 m"
+        ],
+        [
+          "전장",
+          "183 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "김황경"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
         ]
       ]
     },
@@ -1488,43 +1599,6 @@
         [
           "연락처",
           "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-07 15:00",
-      "pilot": "YM",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
         ]
       ]
     },
@@ -1633,43 +1707,6 @@
     },
     {
       "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-07 16:00",
-      "pilot": "YM",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "HONG JIA",
       "callSign": "BPFC2",
       "station": "MDH-23 → PS3",
@@ -1731,43 +1768,6 @@
         [
           "연락처",
           "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-07 17:00",
-      "pilot": "YM",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
         ]
       ]
     },
