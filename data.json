@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 01:42",
+  "updatedAt": "2026-12-07 02:40",
   "schedules": [
     {
       "port": "평택",
@@ -352,7 +352,7 @@
       "vessel": "YUHAN",
       "callSign": "-",
       "station": "E1 - PAL",
-      "time": "12-07 03:00",
+      "time": "12-07 03:30",
       "pilot": "GJ(1)",
       "agent": "ONE INT",
       "tonnage": "23,253"
@@ -362,7 +362,7 @@
       "vessel": "KMTC OSAKA",
       "callSign": "-",
       "station": "PAL - ICT1",
-      "time": "12-07 05:20",
+      "time": "12-07 05:30",
       "pilot": "GN(1)",
       "agent": "ALLWAYS",
       "tonnage": "17,853"
