@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 03:42",
+  "updatedAt": "2026-12-07 04:49",
   "schedules": [
     {
       "port": "평택",
@@ -409,21 +409,11 @@
     },
     {
       "port": "인천",
-      "vessel": "RUN FENG",
-      "callSign": "-",
-      "station": "PAL - 32",
-      "time": "12-07 07:00",
-      "pilot": "JU(1)",
-      "agent": "TAE DON",
-      "tonnage": "1,498"
-    },
-    {
-      "port": "인천",
       "vessel": "JOY CHEMIST",
       "callSign": "-",
       "station": "W11 - SKI 4",
       "time": "12-07 07:30",
-      "pilot": "UM(1)",
+      "pilot": "JU(1)",
       "agent": "DA SAN",
       "tonnage": "5,376"
     },
@@ -433,9 +423,19 @@
       "callSign": "-",
       "station": "PAL - NIPT2",
       "time": "12-07 08:30",
-      "pilot": "CH(2)",
+      "pilot": "UM(1)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
+    },
+    {
+      "port": "인천",
+      "vessel": "RUN FENG",
+      "callSign": "-",
+      "station": "PAL - 32",
+      "time": "12-07 09:00",
+      "pilot": "-",
+      "agent": "TAE DON",
+      "tonnage": "1,498"
     },
     {
       "port": "인천",
@@ -639,16 +639,6 @@
     },
     {
       "port": "인천",
-      "vessel": "HARRIER",
-      "callSign": "-",
-      "station": "NPPS - SNCT1",
-      "time": "12-07 18:00",
-      "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "9,971"
-    },
-    {
-      "port": "인천",
       "vessel": "KMTC OSAKA",
       "callSign": "-",
       "station": "ICT1 - PAL",
@@ -729,6 +719,16 @@
     },
     {
       "port": "인천",
+      "vessel": "HARRIER",
+      "callSign": "-",
+      "station": "NPPS - SNCT2",
+      "time": "12-07 22:00",
+      "pilot": "-",
+      "agent": "ALLWAYS",
+      "tonnage": "9,971"
+    },
+    {
+      "port": "인천",
       "vessel": "HAE SHIN",
       "callSign": "-",
       "station": "PAL - 40",
@@ -756,16 +756,6 @@
       "pilot": "-",
       "agent": "HML",
       "tonnage": "2,715"
-    },
-    {
-      "port": "인천",
-      "vessel": "XING PING",
-      "callSign": "-",
-      "station": "NPPS - HJIT2",
-      "time": "12-07 23:00",
-      "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "5,275"
     },
     {
       "port": "대산",
