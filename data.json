@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 21:19",
+  "updatedAt": "2026-12-06 22:35",
   "schedules": [
     {
       "port": "평택",
@@ -291,19 +291,19 @@
     },
     {
       "port": "평택",
-      "vessel": "OCEAN BLUE WHALE",
-      "callSign": "D5MO4",
-      "station": "IPA → E15",
-      "tonnage": "19,480",
-      "time": "12-07 09:00"
-    },
-    {
-      "port": "평택",
       "vessel": "DONG LI 9",
       "callSign": "J5BI5",
       "station": "IPA → W5",
       "tonnage": "2,992",
       "time": "12-07 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "OCEAN BLUE WHALE",
+      "callSign": "D5MO4",
+      "station": "IPA → E15",
+      "tonnage": "19,480",
+      "time": "12-07 10:00"
     },
     {
       "port": "평택",
