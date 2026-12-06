@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 06:43",
+  "updatedAt": "2026-12-07 07:42",
   "schedules": [
     {
       "port": "평택",
@@ -391,7 +391,7 @@
       "port": "인천",
       "vessel": "PES ALIOTH",
       "callSign": "-",
-      "station": "PAL - NIPT4",
+      "station": "PAL - E1",
       "time": "12-07 06:30",
       "pilot": "KX(1)",
       "agent": "WEIDONG",
@@ -406,6 +406,16 @@
       "pilot": "JK(1)",
       "agent": "WORLD S",
       "tonnage": "29,232"
+    },
+    {
+      "port": "인천",
+      "vessel": "PES ALIOTH",
+      "callSign": "-",
+      "station": "E1 - NIPT4",
+      "time": "12-07 07:30",
+      "pilot": "KX(2)",
+      "agent": "WEIDONG",
+      "tonnage": "17,137"
     },
     {
       "port": "인천",
@@ -429,53 +439,23 @@
     },
     {
       "port": "인천",
-      "vessel": "RUN FENG",
-      "callSign": "-",
-      "station": "PAL - 32",
-      "time": "12-07 09:00",
-      "pilot": "-",
-      "agent": "TAE DON",
-      "tonnage": "1,498"
-    },
-    {
-      "port": "인천",
       "vessel": "HUADONG PEARL 8",
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-07 09:50",
-      "pilot": "-",
+      "pilot": "JJ(2)",
       "agent": "HUADONG",
       "tonnage": "35,092"
-    },
-    {
-      "port": "인천",
-      "vessel": "CONSISTENCE",
-      "callSign": "-",
-      "station": "NPPS - HJIT2",
-      "time": "12-07 10:00",
-      "pilot": "-",
-      "agent": "COSCO K",
-      "tonnage": "9,972"
     },
     {
       "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 5",
       "callSign": "-",
       "station": "PAL - NIPT4",
-      "time": "12-07 10:10",
-      "pilot": "-",
+      "time": "12-07 10:00",
+      "pilot": "JH(2)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
-    },
-    {
-      "port": "인천",
-      "vessel": "PES ALIOTH",
-      "callSign": "-",
-      "station": "NIPT4 - NIPT3",
-      "time": "12-07 10:10",
-      "pilot": "-",
-      "agent": "WEIDONG",
-      "tonnage": "17,137"
     },
     {
       "port": "인천",
@@ -483,7 +463,7 @@
       "callSign": "-",
       "station": "JANG - LNG1",
       "time": "12-07 10:30",
-      "pilot": "-",
+      "pilot": "CH(3) GJ(3)",
       "agent": "UNIPROS",
       "tonnage": "114,355"
     },
@@ -493,7 +473,7 @@
       "callSign": "-",
       "station": "HJIT2 - NPPS",
       "time": "12-07 11:00",
-      "pilot": "-",
+      "pilot": "GN(2)",
       "agent": "Doowoo",
       "tonnage": "7,808"
     },
@@ -509,23 +489,23 @@
     },
     {
       "port": "인천",
-      "vessel": "SUNNY KALMIA",
+      "vessel": "CONSISTENCE",
       "callSign": "-",
-      "station": "HJIT1 - NPPS",
-      "time": "12-07 12:00",
+      "station": "NPPS - HJIT2",
+      "time": "12-07 11:00",
       "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "9,940"
+      "agent": "COSCO K",
+      "tonnage": "9,972"
     },
     {
       "port": "인천",
-      "vessel": "GUO YI HAI",
+      "vessel": "RUN FENG",
       "callSign": "-",
-      "station": "NPPS - HJIT1",
+      "station": "PAL - 32",
       "time": "12-07 12:00",
       "pilot": "-",
-      "agent": "COSCO K",
-      "tonnage": "50,502"
+      "agent": "TAE DON",
+      "tonnage": "1,498"
     },
     {
       "port": "인천",
@@ -566,6 +546,26 @@
       "pilot": "-",
       "agent": "A-PLUS",
       "tonnage": "44,601"
+    },
+    {
+      "port": "인천",
+      "vessel": "SUNNY KALMIA",
+      "callSign": "-",
+      "station": "HJIT1 - NPPS",
+      "time": "12-07 14:00",
+      "pilot": "-",
+      "agent": "ALLWAYS",
+      "tonnage": "9,940"
+    },
+    {
+      "port": "인천",
+      "vessel": "GUO YI HAI",
+      "callSign": "-",
+      "station": "NPPS - HJIT1",
+      "time": "12-07 14:00",
+      "pilot": "-",
+      "agent": "COSCO K",
+      "tonnage": "50,502"
     },
     {
       "port": "인천",
@@ -646,6 +646,16 @@
       "pilot": "-",
       "agent": "ALLWAYS",
       "tonnage": "17,853"
+    },
+    {
+      "port": "인천",
+      "vessel": "PES ALIOTH",
+      "callSign": "-",
+      "station": "NIPT4 - NIPT3",
+      "time": "12-07 18:00",
+      "pilot": "-",
+      "agent": "WEIDONG",
+      "tonnage": "17,137"
     },
     {
       "port": "인천",
