@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 20:21",
+  "updatedAt": "2026-12-06 21:19",
   "schedules": [
     {
       "port": "평택",
@@ -219,14 +219,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ST STELLA",
-      "callSign": "D7OY",
-      "station": "HD11 → IPA",
-      "tonnage": "1,970",
-      "time": "12-07 08:00"
-    },
-    {
-      "port": "평택",
       "vessel": "TEN JUPITER",
       "callSign": "3E8470",
       "station": "E15 → IPA",
@@ -400,6 +392,14 @@
       "station": "E14 → IPA",
       "tonnage": "25,318",
       "time": "12-07 16:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "ST STELLA",
+      "callSign": "D7OY",
+      "station": "HD11 → IPA",
+      "tonnage": "1,970",
+      "time": "12-07 17:00"
     },
     {
       "port": "평택",
