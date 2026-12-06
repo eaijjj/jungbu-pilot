@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 08:12",
+  "updatedAt": "2026-12-06 09:12",
   "schedules": [
     {
       "port": "평택",
@@ -123,6 +123,14 @@
     },
     {
       "port": "평택",
+      "vessel": "TEN JUPITER",
+      "callSign": "3E8470",
+      "station": "IPA → E15",
+      "tonnage": "9,858",
+      "time": "12-06 14:00"
+    },
+    {
+      "port": "평택",
       "vessel": "BADRINATH",
       "callSign": "V7A3181",
       "station": "JANG → SK",
@@ -135,14 +143,6 @@
       "callSign": "3E3921",
       "station": "IPA → E7",
       "tonnage": "25,709",
-      "time": "12-06 15:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "TEN JUPITER",
-      "callSign": "3E8470",
-      "station": "IPA → E15",
-      "tonnage": "9,858",
       "time": "12-06 15:00"
     },
     {
@@ -179,6 +179,14 @@
     },
     {
       "port": "평택",
+      "vessel": "SUNNY KALMIA",
+      "callSign": "3E8980",
+      "station": "E8 → IPA",
+      "tonnage": "9,940",
+      "time": "12-06 18:00"
+    },
+    {
+      "port": "평택",
       "vessel": "MOZU ARROW",
       "callSign": "C6NI8",
       "station": "E11 → IPA",
@@ -192,14 +200,6 @@
       "station": "W1 → IPA",
       "tonnage": "3,101",
       "time": "12-06 20:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "SUNNY KALMIA",
-      "callSign": "3E8980",
-      "station": "E8 → IPA",
-      "tonnage": "9,940",
-      "time": "12-06 21:00"
     },
     {
       "port": "평택",
@@ -221,7 +221,7 @@
       "port": "평택",
       "vessel": "TEN JUPITER",
       "callSign": "3E8470",
-      "station": "E16 → IPA",
+      "station": "E15 → IPA",
       "tonnage": "9,858",
       "time": "12-07 05:00"
     },
@@ -473,7 +473,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-06 12:00",
-      "pilot": "-",
+      "pilot": "GN(3)",
       "agent": "DA SAN",
       "tonnage": "18,340"
     },
@@ -483,9 +483,19 @@
       "callSign": "-",
       "station": "43 - DONG",
       "time": "12-06 12:00",
-      "pilot": "-",
+      "pilot": "JJ(3) CY(2)",
       "agent": "PHOENIX",
       "tonnage": "43,152"
+    },
+    {
+      "port": "인천",
+      "vessel": "HIROMI",
+      "callSign": "-",
+      "station": "32 - PAL",
+      "time": "12-06 12:00",
+      "pilot": "-",
+      "agent": "ONE INT",
+      "tonnage": "4,076"
     },
     {
       "port": "인천",
@@ -516,16 +526,6 @@
       "pilot": "-",
       "agent": "MARINER",
       "tonnage": "36,259"
-    },
-    {
-      "port": "인천",
-      "vessel": "HIROMI",
-      "callSign": "-",
-      "station": "32 - PAL",
-      "time": "12-06 13:00",
-      "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "4,076"
     },
     {
       "port": "인천",
@@ -1215,39 +1215,6 @@
     },
     {
       "port": "대산",
-      "vessel": "SUN DAHLIA",
-      "callSign": "V7A2621",
-      "station": "PS3 → WAA-03",
-      "time": "12-06 14:30",
-      "pilot": "LH",
-      "agent": "수정",
-      "tonnage": "3,595",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.00 m"
-        ],
-        [
-          "전장",
-          "102 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이형우"
-        ],
-        [
-          "연락처",
-          "010-4002-8751"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "C. BRAVE",
       "callSign": "5LAJ3",
       "station": "WAA-12 MDK → SPM-01",
@@ -1353,9 +1320,9 @@
       "port": "대산",
       "vessel": "SUN DAHLIA",
       "callSign": "V7A2621",
-      "station": "WAA-03 → PS3",
-      "time": "12-06 19:00",
-      "pilot": "JY",
+      "station": "PS3 → WAA-03",
+      "time": "12-06 16:00",
+      "pilot": "LH",
       "agent": "수정",
       "tonnage": "3,595",
       "transit": false,
@@ -1417,6 +1384,39 @@
     },
     {
       "port": "대산",
+      "vessel": "SUN DAHLIA",
+      "callSign": "V7A2621",
+      "station": "WAA-03 → PS3",
+      "time": "12-06 20:00",
+      "pilot": "JY",
+      "agent": "수정",
+      "tonnage": "3,595",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.00 m"
+        ],
+        [
+          "전장",
+          "102 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이형우"
+        ],
+        [
+          "연락처",
+          "010-4002-8751"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "WOODSIDE SCARLET IBIS",
       "callSign": "5LQA4",
       "station": "PS1 → MDA-52",
@@ -1457,7 +1457,7 @@
       "vessel": "SM SAMARINDA",
       "callSign": "V7JR8",
       "station": "PS1 → B.WAA-03",
-      "time": "12-06 15:00",
+      "time": "12-06 14:15",
       "pilot": "MC / LT",
       "agent": "신성",
       "tonnage": "51,265",
