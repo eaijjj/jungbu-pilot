@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 06:53",
+  "updatedAt": "2026-12-08 07:57",
   "schedules": [
     {
       "port": "평택",
@@ -649,16 +649,6 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "NIPT5 - PAL",
-      "time": "12-08 18:30",
-      "pilot": "-",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "CHIOS LUCK",
       "callSign": "-",
       "station": "LEN - 42",
@@ -666,6 +656,16 @@
       "pilot": "-",
       "agent": "A-PLUS",
       "tonnage": "23,462"
+    },
+    {
+      "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "NIPT5 - PAL",
+      "time": "12-08 20:00",
+      "pilot": "-",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
     },
     {
       "port": "인천",
