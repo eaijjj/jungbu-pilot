@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 08:39",
+  "updatedAt": "2026-12-07 09:55",
   "schedules": [
     {
       "port": "평택",
@@ -7,14 +7,6 @@
       "callSign": "V7A5387",
       "station": "E11 → IPA",
       "tonnage": "28,157",
-      "time": "12-07 07:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "XIN QUN DAO",
-      "callSign": "H3OI",
-      "station": "E15 → IPA",
-      "tonnage": "7,808",
       "time": "12-07 07:00"
     },
     {
@@ -211,14 +203,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ST STELLA",
-      "callSign": "D7OY",
-      "station": "HD11 → IPA",
-      "tonnage": "1,970",
-      "time": "12-07 17:00"
-    },
-    {
-      "port": "평택",
       "vessel": "BADRINATH",
       "callSign": "V7A3181",
       "station": "SK → JANG",
@@ -259,6 +243,14 @@
     },
     {
       "port": "평택",
+      "vessel": "KMTC OSAKA",
+      "callSign": "3EHZ9",
+      "station": "IPA → E15",
+      "tonnage": "17,853",
+      "time": "12-07 23:00"
+    },
+    {
+      "port": "평택",
       "vessel": "SILVER SAFETY",
       "callSign": "VRGJ4",
       "station": "W4 → IPA",
@@ -275,11 +267,27 @@
     },
     {
       "port": "평택",
+      "vessel": "ST STELLA",
+      "callSign": "D7OY",
+      "station": "HD11 → IPA",
+      "tonnage": "1,970",
+      "time": "12-08 06:30"
+    },
+    {
+      "port": "평택",
       "vessel": "SAWASDEE MIMOSA",
       "callSign": "D8OR",
       "station": "E6 → IPA",
       "tonnage": "18,072",
       "time": "12-08 07:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "XIN QUN DAO",
+      "callSign": "H3OI",
+      "station": "E15 → IPA",
+      "tonnage": "7,808",
+      "time": "12-08 08:00"
     },
     {
       "port": "평택",
@@ -320,6 +328,14 @@
       "station": "JANG → LNG2",
       "tonnage": "105,773",
       "time": "12-08 14:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "KMTC OSAKA",
+      "callSign": "3EHZ9",
+      "station": "E15 → IPA",
+      "tonnage": "17,853",
+      "time": "12-08 17:00"
     },
     {
       "port": "평택",
@@ -459,6 +475,16 @@
     },
     {
       "port": "인천",
+      "vessel": "PES ALIOTH",
+      "callSign": "-",
+      "station": "NIPT4 - NIPT3",
+      "time": "12-07 10:50",
+      "pilot": "JJ(3)",
+      "agent": "WEIDONG",
+      "tonnage": "17,137"
+    },
+    {
+      "port": "인천",
       "vessel": "XIN HE DA",
       "callSign": "-",
       "station": "HJIT2 - NPPS",
@@ -499,16 +525,6 @@
     },
     {
       "port": "인천",
-      "vessel": "PES ALIOTH",
-      "callSign": "-",
-      "station": "NIPT4 - NIPT3",
-      "time": "12-07 11:00",
-      "pilot": "JJ(3)",
-      "agent": "WEIDONG",
-      "tonnage": "17,137"
-    },
-    {
-      "port": "인천",
       "vessel": "RUN FENG",
       "callSign": "-",
       "station": "PAL - 32",
@@ -526,16 +542,6 @@
       "pilot": "UM(2)",
       "agent": "Joa Shi",
       "tonnage": "7,699"
-    },
-    {
-      "port": "인천",
-      "vessel": "REMIT",
-      "callSign": "-",
-      "station": "N21 - PAL",
-      "time": "12-07 13:00",
-      "pilot": "KX(3)",
-      "agent": "SUN YAN",
-      "tonnage": "1,972"
     },
     {
       "port": "인천",
@@ -563,7 +569,7 @@
       "callSign": "-",
       "station": "HJIT1 - NPPS",
       "time": "12-07 14:00",
-      "pilot": "-",
+      "pilot": "SK(1)",
       "agent": "ALLWAYS",
       "tonnage": "9,940"
     },
@@ -573,7 +579,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-07 14:00",
-      "pilot": "-",
+      "pilot": "CR(1)",
       "agent": "COSCO K",
       "tonnage": "50,502"
     },
@@ -583,7 +589,7 @@
       "callSign": "-",
       "station": "PAL - SKI 2",
       "time": "12-07 14:00",
-      "pilot": "-",
+      "pilot": "DS(1)",
       "agent": "DA SAN",
       "tonnage": "5,598"
     },
@@ -593,7 +599,7 @@
       "callSign": "-",
       "station": "JANG - YHD3",
       "time": "12-07 15:00",
-      "pilot": "-",
+      "pilot": "KN(2) LO(2)",
       "agent": "H-SHIPP",
       "tonnage": "79,340"
     },
@@ -689,16 +695,6 @@
     },
     {
       "port": "인천",
-      "vessel": "GUO YI HAI",
-      "callSign": "-",
-      "station": "HJIT1 - NPPS",
-      "time": "12-07 21:00",
-      "pilot": "-",
-      "agent": "COSCO K",
-      "tonnage": "50,502"
-    },
-    {
-      "port": "인천",
       "vessel": "SKY PRIDE",
       "callSign": "-",
       "station": "NPPS - HJIT1",
@@ -706,16 +702,6 @@
       "pilot": "-",
       "agent": "ALLWAYS",
       "tonnage": "27,154"
-    },
-    {
-      "port": "인천",
-      "vessel": "A ROKKO",
-      "callSign": "-",
-      "station": "NPPS - HJIT1",
-      "time": "12-07 21:00",
-      "pilot": "-",
-      "agent": "COSCO K",
-      "tonnage": "9,562"
     },
     {
       "port": "인천",
@@ -796,11 +782,11 @@
         ],
         [
           "담당자",
-          "이종수"
+          "이근영"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-352-6444"
         ]
       ]
     },
@@ -907,7 +893,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
@@ -1014,11 +1000,11 @@
         ],
         [
           "담당자",
-          "이종수"
+          "이근영"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-352-6444"
         ]
       ]
     },
@@ -1125,11 +1111,11 @@
         ],
         [
           "담당자",
-          "이종수"
+          "이근영"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-352-6444"
         ]
       ]
     },
@@ -1172,43 +1158,6 @@
     },
     {
       "port": "대산",
-      "vessel": "DS VEGA",
-      "callSign": "D7BX",
-      "station": "WAA-04 → MDS-37",
-      "time": "12-07 09:00",
-      "pilot": "JY",
-      "agent": "대산",
-      "tonnage": "8,242",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "120 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
       "station": "PS3 → WAA-06",
@@ -1241,6 +1190,43 @@
         [
           "연락처",
           "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "DS VEGA",
+      "callSign": "D7BX",
+      "station": "WAA-04 → MDS-37",
+      "time": "12-07 09:00",
+      "pilot": "JY",
+      "agent": "대산",
+      "tonnage": "8,242",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "120 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
         ]
       ]
     },
@@ -1528,7 +1514,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1561,7 +1547,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1575,7 +1561,7 @@
       "callSign": "9HA6032",
       "station": "PS2 → SPM-01",
       "time": "12-07 14:30",
-      "pilot": "JY / JK",
+      "pilot": "JY / YM",
       "agent": "대동",
       "tonnage": "154,036",
       "transit": false,
@@ -1594,7 +1580,7 @@
         ],
         [
           "담당자",
-          "김황경"
+          "김만수"
         ],
         [
           "연락처",
@@ -1664,7 +1650,7 @@
         ],
         [
           "담당자",
-          "이세민"
+          "현동준"
         ],
         [
           "연락처",
@@ -1676,7 +1662,7 @@
       "port": "대산",
       "vessel": "PRAGUE",
       "callSign": "5LGY9",
-      "station": "MDH-21 → PS2",
+      "station": "MDH-21 → WAA-10",
       "time": "12-07 16:00",
       "pilot": "KG",
       "agent": "우진",
@@ -1697,7 +1683,7 @@
         ],
         [
           "담당자",
-          "이세민"
+          "현동준"
         ],
         [
           "연락처",
@@ -1973,11 +1959,11 @@
         ],
         [
           "담당자",
-          "이종수"
+          "이근영"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-352-6444"
         ]
       ]
     },
@@ -2117,11 +2103,11 @@
         ],
         [
           "담당자",
-          "이종수"
+          "이근영"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-352-6444"
         ]
       ]
     }
