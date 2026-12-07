@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 19:11",
+  "updatedAt": "2026-12-07 20:34",
   "schedules": [
     {
       "port": "평택",
@@ -866,7 +866,7 @@
       "vessel": "SITC YUANMING",
       "callSign": "-",
       "station": "HJIT3 - NPPS",
-      "time": "12-07 23:00",
+      "time": "12-07 23:30",
       "pilot": "KN(3)",
       "agent": "WORLD S",
       "tonnage": "29,232"
