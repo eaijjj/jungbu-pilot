@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 04:58",
+  "updatedAt": "2026-12-08 05:55",
   "schedules": [
     {
       "port": "평택",
@@ -248,14 +248,6 @@
       "station": "W6 → IPA",
       "tonnage": "2,991",
       "time": "12-08 17:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ATLANTIC PIONEER",
-      "callSign": "9V7919",
-      "station": "IPA → E16",
-      "tonnage": "7,532",
-      "time": "12-08 17:30"
     },
     {
       "port": "평택",
