@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 05:55",
+  "updatedAt": "2026-12-08 06:53",
   "schedules": [
     {
       "port": "평택",
@@ -469,16 +469,6 @@
     },
     {
       "port": "인천",
-      "vessel": "HARRIER",
-      "callSign": "-",
-      "station": "SNCT2 - NPPS",
-      "time": "12-08 08:30",
-      "pilot": "HY(3)",
-      "agent": "ALLWAYS",
-      "tonnage": "9,971"
-    },
-    {
-      "port": "인천",
       "vessel": "BW PAVILION ARANDA",
       "callSign": "-",
       "station": "LNG1 - DONG",
@@ -489,11 +479,21 @@
     },
     {
       "port": "인천",
+      "vessel": "HARRIER",
+      "callSign": "-",
+      "station": "SNCT2 - NPPS",
+      "time": "12-08 09:30",
+      "pilot": "CN(1)",
+      "agent": "ALLWAYS",
+      "tonnage": "9,971"
+    },
+    {
+      "port": "인천",
       "vessel": "XIN XIANG XUE LAN",
       "callSign": "-",
       "station": "PAL - NIPT5",
-      "time": "12-08 09:00",
-      "pilot": "-",
+      "time": "12-08 09:50",
+      "pilot": "KN(1)",
       "agent": "HAN JOO",
       "tonnage": "32,729"
     },
