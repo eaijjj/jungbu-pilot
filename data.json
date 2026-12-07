@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 02:04",
+  "updatedAt": "2026-12-08 03:24",
   "schedules": [
     {
       "port": "평택",
@@ -139,14 +139,6 @@
     },
     {
       "port": "평택",
-      "vessel": "KEY KNIGHT",
-      "callSign": "3FKE7",
-      "station": "HD4 → JANG",
-      "tonnage": "43,013",
-      "time": "12-08 09:30"
-    },
-    {
-      "port": "평택",
       "vessel": "VIKING DRIVE",
       "callSign": "V7A5387",
       "station": "IPA → E1",
@@ -183,6 +175,14 @@
       "callSign": "3EPQ5",
       "station": "JANG → LNG1",
       "tonnage": "97,529",
+      "time": "12-08 13:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "KEY KNIGHT",
+      "callSign": "3FKE7",
+      "station": "HD4 → JANG",
+      "tonnage": "43,013",
       "time": "12-08 13:00"
     },
     {
@@ -471,7 +471,7 @@
       "callSign": "-",
       "station": "SNCT2 - NPPS",
       "time": "12-08 07:00",
-      "pilot": "-",
+      "pilot": "GO(1)",
       "agent": "ALLWAYS",
       "tonnage": "9,971"
     },
@@ -481,7 +481,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT2",
       "time": "12-08 07:00",
-      "pilot": "-",
+      "pilot": "HY(2)",
       "agent": "DA SAN",
       "tonnage": "9,946"
     },
