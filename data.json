@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 19:10",
+  "updatedAt": "2026-12-08 20:28",
   "schedules": [
     {
       "port": "평택",
@@ -767,31 +767,11 @@
     },
     {
       "port": "인천",
-      "vessel": "DONGJIN CONTINENTAL",
-      "callSign": "-",
-      "station": "HJIT2 - NPPS",
-      "time": "12-08 23:00",
-      "pilot": "GO(3)",
-      "agent": "DA SAN",
-      "tonnage": "9,946"
-    },
-    {
-      "port": "인천",
-      "vessel": "TS NAGOYA",
-      "callSign": "-",
-      "station": "NPPS - HJIT2",
-      "time": "12-08 23:00",
-      "pilot": "CN(3)",
-      "agent": "Duk San",
-      "tonnage": "18,725"
-    },
-    {
-      "port": "인천",
       "vessel": "REMIT",
       "callSign": "-",
       "station": "N21 - PAL",
       "time": "12-08 23:00",
-      "pilot": "KN(3)",
+      "pilot": "GO(3)",
       "agent": "SUN YAN",
       "tonnage": "1,972"
     },
