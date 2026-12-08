@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09 04:34",
+  "updatedAt": "2026-12-09 05:50",
   "schedules": [
     {
       "port": "평택",
       "vessel": "SUN BIRDIE",
-      "callSign": "9V7919",
+      "callSign": "HOAG",
       "station": "IPA → E10",
       "tonnage": "3,101",
       "time": "12-09 04:00"
@@ -208,14 +208,6 @@
       "station": "E14 → IPA",
       "tonnage": "25,318",
       "time": "12-10 02:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ATLANTIC PIONEER",
-      "callSign": "9V7919",
-      "station": "IPA → E16",
-      "tonnage": "7,532",
-      "time": "12-10 17:30"
     },
     {
       "port": "인천",
