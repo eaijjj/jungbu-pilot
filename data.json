@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 05:50",
+  "updatedAt": "2026-12-09 06:51",
   "schedules": [
     {
       "port": "평택",
@@ -314,7 +314,7 @@
       "vessel": "SITC JIANGSU",
       "callSign": "-",
       "station": "HJIT3 - NPPS",
-      "time": "12-09 10:00",
+      "time": "12-09 11:00",
       "pilot": "HB(2)",
       "agent": "WORLD S",
       "tonnage": "17,119"
@@ -325,7 +325,7 @@
       "callSign": "-",
       "station": "PAL - E1CT",
       "time": "12-09 11:00",
-      "pilot": "HB(3)",
+      "pilot": "-",
       "agent": "MIRAE S",
       "tonnage": "9,520"
     },
@@ -661,43 +661,6 @@
     },
     {
       "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-09 07:30",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "IONIAN DUCHESS",
       "callSign": "A8YJ7",
       "station": "PS2 → MDN-11",
@@ -871,43 +834,6 @@
     },
     {
       "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-09 08:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "LOTUS SAMBU",
       "callSign": "DSQI2",
       "station": "PS3 → MDS-33",
@@ -1048,43 +974,6 @@
     },
     {
       "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-09 09:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "GAS VALERIA",
       "callSign": "3E7866",
       "station": "WAA-07 → MDH-22",
@@ -1113,43 +1002,6 @@
         [
           "연락처",
           "041-681-9596"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-09 10:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
         ]
       ]
     },
@@ -1298,154 +1150,6 @@
         [
           "연락처",
           "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-09 11:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-09 13:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → WAA-06",
-      "time": "12-09 14:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "WAA-06 → PS3",
-      "time": "12-09 15:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
         ]
       ]
     },
