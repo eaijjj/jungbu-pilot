@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 07:53",
+  "updatedAt": "2026-12-09 08:54",
   "schedules": [
     {
       "port": "평택",
@@ -59,14 +59,6 @@
     },
     {
       "port": "평택",
-      "vessel": "TIAN HAI PING ZE",
-      "callSign": "BOPY4",
-      "station": "E15 → IPA",
-      "tonnage": "7,360",
-      "time": "12-09 12:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SILVER SAFETY",
       "callSign": "VRGJ4",
       "station": "W4 → IPA",
@@ -87,6 +79,14 @@
       "callSign": "D5MO4",
       "station": "JANG → E15",
       "tonnage": "19,480",
+      "time": "12-09 13:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TIAN HAI PING ZE",
+      "callSign": "BOPY4",
+      "station": "E15 → IPA",
+      "tonnage": "7,360",
       "time": "12-09 13:00"
     },
     {
@@ -321,21 +321,11 @@
     },
     {
       "port": "인천",
-      "vessel": "STAR SKIPPER",
-      "callSign": "-",
-      "station": "PAL - E1CT",
-      "time": "12-09 11:00",
-      "pilot": "-",
-      "agent": "MIRAE S",
-      "tonnage": "9,520"
-    },
-    {
-      "port": "인천",
       "vessel": "ORIENTAL PEARL 8",
       "callSign": "-",
       "station": "PAL - NIPT2",
       "time": "12-09 12:10",
-      "pilot": "-",
+      "pilot": "HB(3)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
     },
@@ -351,6 +341,26 @@
     },
     {
       "port": "인천",
+      "vessel": "LNG MEGREZ",
+      "callSign": "-",
+      "station": "LNG1 - DONG",
+      "time": "12-09 14:00",
+      "pilot": "-",
+      "agent": "UNIPROS",
+      "tonnage": "114,790"
+    },
+    {
+      "port": "인천",
+      "vessel": "STAR SKIPPER",
+      "callSign": "-",
+      "station": "PAL - E1CT",
+      "time": "12-09 14:00",
+      "pilot": "-",
+      "agent": "MIRAE S",
+      "tonnage": "9,520"
+    },
+    {
+      "port": "인천",
       "vessel": "DK IWAY",
       "callSign": "-",
       "station": "PAL - N53",
@@ -358,16 +368,6 @@
       "pilot": "-",
       "agent": "MARINER",
       "tonnage": "2,017"
-    },
-    {
-      "port": "인천",
-      "vessel": "LNG MEGREZ",
-      "callSign": "-",
-      "station": "LNG1 - DONG",
-      "time": "12-09 15:00",
-      "pilot": "-",
-      "agent": "UNIPROS",
-      "tonnage": "114,790"
     },
     {
       "port": "인천",
@@ -398,16 +398,6 @@
       "pilot": "-",
       "agent": "WEIDONG",
       "tonnage": "34,360"
-    },
-    {
-      "port": "인천",
-      "vessel": "STAR SKIPPER",
-      "callSign": "-",
-      "station": "E1CT - PAL",
-      "time": "12-09 17:00",
-      "pilot": "-",
-      "agent": "MIRAE S",
-      "tonnage": "9,520"
     },
     {
       "port": "인천",
@@ -478,6 +468,16 @@
       "pilot": "-",
       "agent": "Joa Shi",
       "tonnage": "7,699"
+    },
+    {
+      "port": "인천",
+      "vessel": "STAR SKIPPER",
+      "callSign": "-",
+      "station": "E1CT - PAL",
+      "time": "12-09 20:00",
+      "pilot": "-",
+      "agent": "MIRAE S",
+      "tonnage": "9,520"
     },
     {
       "port": "인천",
@@ -754,7 +754,7 @@
         ],
         [
           "담당자",
-          "현동ㅜㄴ"
+          "현동준"
         ],
         [
           "연락처",
@@ -997,7 +997,7 @@
         ],
         [
           "담당자",
-          "현동ㅜㄴ"
+          "현동준"
         ],
         [
           "연락처",
@@ -1355,7 +1355,7 @@
         ],
         [
           "담당자",
-          "현동ㅜㄴ"
+          "현동준"
         ],
         [
           "연락처",
