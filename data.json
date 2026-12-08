@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 03:16",
+  "updatedAt": "2026-12-09 04:34",
   "schedules": [
     {
       "port": "평택",
@@ -289,11 +289,21 @@
     },
     {
       "port": "인천",
+      "vessel": "HUADONG PEARL 8",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-09 09:00",
+      "pilot": "DS(1)",
+      "agent": "HUADONG",
+      "tonnage": "35,092"
+    },
+    {
+      "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 5",
       "callSign": "-",
       "station": "PAL - NIPT4",
       "time": "12-09 09:30",
-      "pilot": "-",
+      "pilot": "GD(1)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
     },
@@ -303,7 +313,7 @@
       "callSign": "-",
       "station": "PAL - ICT2",
       "time": "12-09 09:30",
-      "pilot": "-",
+      "pilot": "GH(1)",
       "agent": "ALLWAYS",
       "tonnage": "18,658"
     },
@@ -313,19 +323,9 @@
       "callSign": "-",
       "station": "HJIT3 - NPPS",
       "time": "12-09 10:00",
-      "pilot": "-",
+      "pilot": "HB(2)",
       "agent": "WORLD S",
       "tonnage": "17,119"
-    },
-    {
-      "port": "인천",
-      "vessel": "HUADONG PEARL 8",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-09 10:30",
-      "pilot": "-",
-      "agent": "HUADONG",
-      "tonnage": "35,092"
     },
     {
       "port": "인천",
@@ -333,7 +333,7 @@
       "callSign": "-",
       "station": "PAL - E1CT",
       "time": "12-09 11:00",
-      "pilot": "-",
+      "pilot": "HB(3)",
       "agent": "MIRAE S",
       "tonnage": "9,520"
     },
