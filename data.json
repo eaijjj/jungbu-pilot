@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 00:33",
+  "updatedAt": "2026-12-09 02:03",
   "schedules": [
     {
       "port": "평택",
@@ -262,7 +262,7 @@
       "vessel": "KMTC ULSAN",
       "callSign": "-",
       "station": "SNCT1 - NPPS",
-      "time": "12-09 04:00",
+      "time": "12-09 03:30",
       "pilot": "LO(2)",
       "agent": "ALLWAYS",
       "tonnage": "16,717"
@@ -286,16 +286,6 @@
       "pilot": "SK(1)",
       "agent": "Doowoo",
       "tonnage": "3,988"
-    },
-    {
-      "port": "인천",
-      "vessel": "HUADONG PEARL 8",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-09 09:00",
-      "pilot": "-",
-      "agent": "HUADONG",
-      "tonnage": "35,092"
     },
     {
       "port": "인천",
@@ -326,6 +316,16 @@
       "pilot": "-",
       "agent": "WORLD S",
       "tonnage": "17,119"
+    },
+    {
+      "port": "인천",
+      "vessel": "HUADONG PEARL 8",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-09 10:30",
+      "pilot": "-",
+      "agent": "HUADONG",
+      "tonnage": "35,092"
     },
     {
       "port": "인천",
