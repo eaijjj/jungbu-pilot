@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 09:59",
+  "updatedAt": "2026-12-08 11:25",
   "schedules": [
     {
       "port": "평택",
@@ -163,14 +163,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ST STELLA",
-      "callSign": "D7OY",
-      "station": "HD11 → IPA",
-      "tonnage": "1,970",
-      "time": "12-08 12:00"
-    },
-    {
-      "port": "평택",
       "vessel": "K.JASMINE",
       "callSign": "3EPQ5",
       "station": "JANG → LNG1",
@@ -275,14 +267,6 @@
     },
     {
       "port": "평택",
-      "vessel": "SMC YANTAI",
-      "callSign": "3E7846",
-      "station": "E14 → IPA",
-      "tonnage": "5,982",
-      "time": "12-08 20:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SUN BIRDIE",
       "callSign": "3E8881",
       "station": "IPA → E10",
@@ -315,6 +299,14 @@
     },
     {
       "port": "평택",
+      "vessel": "SMC YANTAI",
+      "callSign": "3E7846",
+      "station": "E14 → IPA",
+      "tonnage": "5,982",
+      "time": "12-08 21:30"
+    },
+    {
+      "port": "평택",
       "vessel": "NO.2 HEUNG A PIONEE",
       "callSign": "3EBD8",
       "station": "GD6 → IPA",
@@ -331,11 +323,11 @@
     },
     {
       "port": "평택",
-      "vessel": "SILVER SAFETY",
-      "callSign": "VRGJ4",
-      "station": "W4 → IPA",
-      "tonnage": "7,243",
-      "time": "12-08 23:00"
+      "vessel": "ST STELLA",
+      "callSign": "D7OY",
+      "station": "HD11 → IPA",
+      "tonnage": "1,970",
+      "time": "12-09 00:00"
     },
     {
       "port": "평택",
@@ -355,6 +347,14 @@
     },
     {
       "port": "평택",
+      "vessel": "PACIFIC SHENZHEN",
+      "callSign": "9V8012",
+      "station": "IPA → E6",
+      "tonnage": "9,940",
+      "time": "12-09 09:00"
+    },
+    {
+      "port": "평택",
       "vessel": "OCEAN BLUE WHALE",
       "callSign": "D5MO4",
       "station": "JANG → E15",
@@ -367,6 +367,14 @@
       "callSign": "DSNR6",
       "station": "W1 → IPA",
       "tonnage": "2,748",
+      "time": "12-09 12:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SILVER SAFETY",
+      "callSign": "VRGJ4",
+      "station": "W4 → IPA",
+      "tonnage": "7,243",
       "time": "12-09 12:00"
     },
     {
@@ -542,7 +550,7 @@
       "vessel": "KMTC ULSAN",
       "callSign": "-",
       "station": "NPPS - SNCT1",
-      "time": "12-08 12:00",
+      "time": "12-08 12:30",
       "pilot": "JU(1)",
       "agent": "ALLWAYS",
       "tonnage": "16,717"
@@ -679,16 +687,6 @@
     },
     {
       "port": "인천",
-      "vessel": "XING PING",
-      "callSign": "-",
-      "station": "NPPS - HJIT2",
-      "time": "12-08 22:00",
-      "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "5,275"
-    },
-    {
-      "port": "인천",
       "vessel": "DONGJIN CONTINENTAL",
       "callSign": "-",
       "station": "HJIT2 - NPPS",
@@ -806,7 +804,7 @@
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
@@ -839,11 +837,11 @@
         ],
         [
           "화물",
-          "공선"
+          "적재"
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
@@ -876,7 +874,7 @@
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
@@ -909,7 +907,7 @@
         ],
         [
           "담당자",
-          "홍흥표"
+          "김영수"
         ],
         [
           "연락처",
@@ -946,7 +944,7 @@
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
@@ -975,11 +973,11 @@
         ],
         [
           "화물",
-          "공선"
+          "적재"
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
@@ -1055,39 +1053,6 @@
     },
     {
       "port": "대산",
-      "vessel": "SUNNY SIRIUS",
-      "callSign": "9VBX6",
-      "station": "PS3 → MDK-18",
-      "time": "12-08 08:30",
-      "pilot": "PK",
-      "agent": "대동",
-      "tonnage": "5,063",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "106 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김만수"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "NEW CHALLENGE",
       "callSign": "DSQA4",
       "station": "MDS-32 → PS3",
@@ -1125,6 +1090,39 @@
     },
     {
       "port": "대산",
+      "vessel": "SUNNY SIRIUS",
+      "callSign": "9VBX6",
+      "station": "PS3 → MDK-18",
+      "time": "12-08 08:30",
+      "pilot": "PK",
+      "agent": "대동",
+      "tonnage": "5,063",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "5.00 m"
+        ],
+        [
+          "전장",
+          "106 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "김만수"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "HUA NAN 1",
       "callSign": "BRZH",
       "station": "WAA-4 MDK → MDK-11",
@@ -1152,7 +1150,7 @@
         ],
         [
           "담당자",
-          "홍흥표"
+          "김영수"
         ],
         [
           "연락처",
@@ -1251,11 +1249,48 @@
         ],
         [
           "담당자",
-          "홍흥표"
+          "김영수"
         ],
         [
           "연락처",
           "041-667-2033"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "HENRIETTE MAERSK",
+      "callSign": "9V3479",
+      "station": "PS2 → MDS-36",
+      "time": "12-08 13:00",
+      "pilot": "YM",
+      "agent": "스타",
+      "tonnage": "25,723",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "12.00 m"
+        ],
+        [
+          "전장",
+          "180 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
         ]
       ]
     },
@@ -1298,39 +1333,6 @@
     },
     {
       "port": "대산",
-      "vessel": "DL DIAMOND",
-      "callSign": "DSPQ4",
-      "station": "PS3 → MDK-17",
-      "time": "12-08 14:00",
-      "pilot": "JY",
-      "agent": "동양",
-      "tonnage": "5,598",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "5.00 m"
-        ],
-        [
-          "전장",
-          "113 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "홍흥표"
-        ],
-        [
-          "연락처",
-          "041-667-2033"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "LUCKY FEB",
       "callSign": "V7A6629",
       "station": "MDK-19 → PS2",
@@ -1364,22 +1366,22 @@
     },
     {
       "port": "대산",
-      "vessel": "POLARIS",
-      "callSign": "DSQN4",
-      "station": "PS2 → MDS-37",
-      "time": "12-08 14:30",
-      "pilot": "JO",
-      "agent": "대산",
-      "tonnage": "11,290",
+      "vessel": "DL DIAMOND",
+      "callSign": "DSPQ4",
+      "station": "PS3 → MDK-17",
+      "time": "12-08 14:00",
+      "pilot": "JY",
+      "agent": "동양",
+      "tonnage": "5,598",
       "transit": false,
       "detail": [
         [
           "흘수",
-          "4.50 m"
+          "5.00 m"
         ],
         [
           "전장",
-          "144 m"
+          "113 m"
         ],
         [
           "화물",
@@ -1387,11 +1389,11 @@
         ],
         [
           "담당자",
-          "채수일"
+          "김영수"
         ],
         [
           "연락처",
-          "041-681-9300"
+          "041-667-2033"
         ]
       ]
     },
@@ -1467,6 +1469,39 @@
     },
     {
       "port": "대산",
+      "vessel": "POLARIS",
+      "callSign": "DSQN4",
+      "station": "PS2 → MDS-37",
+      "time": "12-08 14:30",
+      "pilot": "JO",
+      "agent": "대산",
+      "tonnage": "11,290",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "144 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "채수일"
+        ],
+        [
+          "연락처",
+          "041-681-9300"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "HENRIETTE MAERSK",
       "callSign": "9V3479",
       "station": "PS2 → MDS-36",
@@ -1486,7 +1521,7 @@
         ],
         [
           "접안",
-          "무관"
+          "좌현"
         ],
         [
           "화물",
@@ -1560,7 +1595,7 @@
         ],
         [
           "담당자",
-          "홍흥표"
+          "김영수"
         ],
         [
           "연락처",
@@ -1630,7 +1665,7 @@
         ],
         [
           "담당자",
-          "이종수"
+          "박근홍"
         ],
         [
           "연락처",
