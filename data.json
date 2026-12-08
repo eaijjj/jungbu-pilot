@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 21:35",
+  "updatedAt": "2026-12-08 23:15",
   "schedules": [
     {
       "port": "평택",
@@ -303,7 +303,7 @@
       "callSign": "D7OY",
       "station": "HD11 → IPA",
       "tonnage": "1,970",
-      "time": "12-09 00:00"
+      "time": "12-08 23:00"
     },
     {
       "port": "평택",
@@ -403,6 +403,14 @@
     },
     {
       "port": "평택",
+      "vessel": "MARAN GAS POSIDONIA",
+      "callSign": "SVBW5",
+      "station": "LNG2 → JANG",
+      "tonnage": "105,773",
+      "time": "12-09 13:30"
+    },
+    {
+      "port": "평택",
       "vessel": "PAN DELIGHT",
       "callSign": "D7KQ",
       "station": "JANG → HD5",
@@ -415,14 +423,6 @@
       "callSign": "J5BI1",
       "station": "HD5 → IPA",
       "tonnage": "30,002",
-      "time": "12-09 14:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "MARAN GAS POSIDONIA",
-      "callSign": "SVBW5",
-      "station": "LNG2 → JANG",
-      "tonnage": "105,773",
       "time": "12-09 14:30"
     },
     {
