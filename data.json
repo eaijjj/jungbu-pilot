@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 11:25",
+  "updatedAt": "2026-12-08 12:34",
   "schedules": [
     {
       "port": "평택",
@@ -567,26 +567,6 @@
     },
     {
       "port": "인천",
-      "vessel": "MERATUS JAYAGIRI",
-      "callSign": "-",
-      "station": "HJIT1 - NPPS",
-      "time": "12-08 15:00",
-      "pilot": "GD(2)",
-      "agent": "MAERSK",
-      "tonnage": "25,535"
-    },
-    {
-      "port": "인천",
-      "vessel": "A ROKKO",
-      "callSign": "-",
-      "station": "NPPS - HJIT1",
-      "time": "12-08 15:00",
-      "pilot": "GH(2)",
-      "agent": "COSCO K",
-      "tonnage": "9,562"
-    },
-    {
-      "port": "인천",
       "vessel": "STAR KVARVEN",
       "callSign": "-",
       "station": "JANG - N12",
@@ -601,9 +581,29 @@
       "callSign": "-",
       "station": "HJIT3 - NPPS",
       "time": "12-08 16:00",
-      "pilot": "-",
+      "pilot": "GH(2)",
       "agent": "ALLWAYS",
       "tonnage": "27,154"
+    },
+    {
+      "port": "인천",
+      "vessel": "MERATUS JAYAGIRI",
+      "callSign": "-",
+      "station": "HJIT1 - NPPS",
+      "time": "12-08 16:00",
+      "pilot": "HB(2)",
+      "agent": "MAERSK",
+      "tonnage": "25,535"
+    },
+    {
+      "port": "인천",
+      "vessel": "A ROKKO",
+      "callSign": "-",
+      "station": "NPPS - HJIT1",
+      "time": "12-08 16:00",
+      "pilot": "CN(2)",
+      "agent": "COSCO K",
+      "tonnage": "9,562"
     },
     {
       "port": "인천",
@@ -611,7 +611,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-08 16:30",
-      "pilot": "-",
+      "pilot": "KN(2)",
       "agent": "WORLD S",
       "tonnage": "17,119"
     },
@@ -621,7 +621,7 @@
       "callSign": "-",
       "station": "JANG - LEN",
       "time": "12-08 17:00",
-      "pilot": "-",
+      "pilot": "GD(3)",
       "agent": "A-PLUS",
       "tonnage": "23,462"
     },
@@ -641,7 +641,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT3",
       "time": "12-08 17:00",
-      "pilot": "-",
+      "pilot": "GH(3)",
       "agent": "Doowoo",
       "tonnage": "3,988"
     },
@@ -671,7 +671,7 @@
       "callSign": "-",
       "station": "LEN - 42",
       "time": "12-08 19:30",
-      "pilot": "-",
+      "pilot": "GD(4)",
       "agent": "A-PLUS",
       "tonnage": "23,462"
     },
@@ -704,6 +704,16 @@
       "pilot": "-",
       "agent": "Duk San",
       "tonnage": "18,725"
+    },
+    {
+      "port": "인천",
+      "vessel": "REMIT",
+      "callSign": "-",
+      "station": "N21 - PAL",
+      "time": "12-08 23:00",
+      "pilot": "-",
+      "agent": "SUN YAN",
+      "tonnage": "1,972"
     },
     {
       "port": "대산",
@@ -907,7 +917,7 @@
         ],
         [
           "담당자",
-          "김영수"
+          "윤원희"
         ],
         [
           "연락처",
@@ -1150,7 +1160,7 @@
         ],
         [
           "담당자",
-          "김영수"
+          "윤원희"
         ],
         [
           "연락처",
@@ -1249,7 +1259,7 @@
         ],
         [
           "담당자",
-          "김영수"
+          "윤원희"
         ],
         [
           "연락처",
@@ -1389,7 +1399,7 @@
         ],
         [
           "담당자",
-          "김영수"
+          "윤원희"
         ],
         [
           "연락처",
@@ -1595,7 +1605,7 @@
         ],
         [
           "담당자",
-          "김영수"
+          "윤원희"
         ],
         [
           "연락처",
