@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09 08:54",
+  "updatedAt": "2026-12-09 10:08",
   "schedules": [
     {
       "port": "평택",
       "vessel": "SUN BIRDIE",
-      "callSign": "HOAG",
+      "callSign": "H3OX",
       "station": "IPA → E10",
       "tonnage": "3,101",
       "time": "12-09 04:00"
@@ -151,7 +151,7 @@
       "callSign": "HOAG",
       "station": "IPA → E14",
       "tonnage": "25,318",
-      "time": "12-09 18:30"
+      "time": "12-09 19:00"
     },
     {
       "port": "평택",
@@ -208,6 +208,30 @@
       "station": "E14 → IPA",
       "tonnage": "25,318",
       "time": "12-10 02:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "JIN NING 18",
+      "callSign": "3E7768",
+      "station": "HD6 → IPA",
+      "tonnage": "33,481",
+      "time": "12-10 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "NEW GRAND PEACE",
+      "callSign": "H3OX",
+      "station": "IPA → IFT2",
+      "tonnage": "33,165",
+      "time": "12-10 09:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "NEW GRAND PEACE",
+      "callSign": "H3OX",
+      "station": "IFT2 → IPA",
+      "tonnage": "33,165",
+      "time": "12-10 18:30"
     },
     {
       "port": "인천",
@@ -335,7 +359,7 @@
       "callSign": "-",
       "station": "32 - PAL",
       "time": "12-09 13:00",
-      "pilot": "-",
+      "pilot": "KB(2)",
       "agent": "TAE DON",
       "tonnage": "1,498"
     },
@@ -345,7 +369,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-09 14:00",
-      "pilot": "-",
+      "pilot": "KN(3) CN(3)",
       "agent": "UNIPROS",
       "tonnage": "114,790"
     },
@@ -355,7 +379,7 @@
       "callSign": "-",
       "station": "PAL - E1CT",
       "time": "12-09 14:00",
-      "pilot": "-",
+      "pilot": "HY(2)",
       "agent": "MIRAE S",
       "tonnage": "9,520"
     },
@@ -365,7 +389,7 @@
       "callSign": "-",
       "station": "PAL - N53",
       "time": "12-09 14:00",
-      "pilot": "-",
+      "pilot": "JU(2)",
       "agent": "MARINER",
       "tonnage": "2,017"
     },
@@ -375,7 +399,7 @@
       "callSign": "-",
       "station": "YHD1 - DONG",
       "time": "12-09 15:30",
-      "pilot": "-",
+      "pilot": "KB(4)",
       "agent": "H-SHIPP",
       "tonnage": "41,059"
     },
@@ -385,7 +409,7 @@
       "callSign": "-",
       "station": "JANG - YHD1",
       "time": "12-09 16:00",
-      "pilot": "-",
+      "pilot": "CN(5) KN(5)",
       "agent": "H-SHIPP",
       "tonnage": "51,255"
     },
@@ -398,16 +422,6 @@
       "pilot": "-",
       "agent": "WEIDONG",
       "tonnage": "34,360"
-    },
-    {
-      "port": "인천",
-      "vessel": "ORIENTAL PEARL 8",
-      "callSign": "-",
-      "station": "NIPT2 - PAL",
-      "time": "12-09 17:20",
-      "pilot": "-",
-      "agent": "DONGGAN",
-      "tonnage": "24,748"
     },
     {
       "port": "인천",
@@ -441,6 +455,16 @@
     },
     {
       "port": "인천",
+      "vessel": "HARMONY YUN GANG",
+      "callSign": "-",
+      "station": "PAL - NIPT1",
+      "time": "12-09 18:10",
+      "pilot": "-",
+      "agent": "LIAN YU",
+      "tonnage": "35,187"
+    },
+    {
+      "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 5",
       "callSign": "-",
       "station": "NIPT4 - PAL",
@@ -451,13 +475,13 @@
     },
     {
       "port": "인천",
-      "vessel": "HARMONY YUN GANG",
+      "vessel": "ORIENTAL PEARL 8",
       "callSign": "-",
-      "station": "PAL - NIPT1",
+      "station": "NIPT2 - PAL",
       "time": "12-09 19:00",
       "pilot": "-",
-      "agent": "LIAN YU",
-      "tonnage": "35,187"
+      "agent": "DONGGAN",
+      "tonnage": "24,748"
     },
     {
       "port": "인천",
@@ -964,11 +988,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1034,11 +1058,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1071,11 +1095,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1392,11 +1416,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     },
@@ -1425,11 +1449,11 @@
         ],
         [
           "담당자",
-          "류승철"
+          "정하용"
         ],
         [
           "연락처",
-          "010-3999-3187"
+          "010-4860-9211"
         ]
       ]
     }
