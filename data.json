@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 01:09",
+  "updatedAt": "2026-12-10 02:57",
   "schedules": [
     {
       "port": "평택",
@@ -289,7 +289,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-10 10:00",
-      "pilot": "-",
+      "pilot": "GO(1)",
       "agent": "ALLWAYS",
       "tonnage": "5,276"
     },
@@ -299,7 +299,7 @@
       "callSign": "-",
       "station": "JANG - LNG2",
       "time": "12-10 11:30",
-      "pilot": "-",
+      "pilot": "JU(3) HB(3)",
       "agent": "UNIPROS",
       "tonnage": "115,541"
     },
@@ -405,16 +405,6 @@
     },
     {
       "port": "인천",
-      "vessel": "HARRIER",
-      "callSign": "-",
-      "station": "NPPS - SNCT1",
-      "time": "12-10 20:00",
-      "pilot": "-",
-      "agent": "ALLWAYS",
-      "tonnage": "9,971"
-    },
-    {
-      "port": "인천",
       "vessel": "SKY RAINBOW",
       "callSign": "-",
       "station": "NPPS - HJIT3",
@@ -442,6 +432,16 @@
       "pilot": "-",
       "agent": "A-PLUS",
       "tonnage": "8,385"
+    },
+    {
+      "port": "인천",
+      "vessel": "HARRIER",
+      "callSign": "-",
+      "station": "NPPS - SNCT1",
+      "time": "12-10 22:00",
+      "pilot": "-",
+      "agent": "ALLWAYS",
+      "tonnage": "9,971"
     },
     {
       "port": "인천",
