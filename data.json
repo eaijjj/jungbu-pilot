@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 06:38",
+  "updatedAt": "2026-12-10 08:06",
   "schedules": [
     {
       "port": "평택",
@@ -275,23 +275,23 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-10 09:00",
-      "pilot": "HY(1)",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "KAI PING",
       "callSign": "-",
       "station": "NPPS - HJIT1",
-      "time": "12-10 10:00",
-      "pilot": "GO(1)",
+      "time": "12-10 10:30",
+      "pilot": "HY(1)",
       "agent": "ALLWAYS",
       "tonnage": "5,276"
+    },
+    {
+      "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-10 11:10",
+      "pilot": "HB(2)",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
     },
     {
       "port": "인천",
@@ -299,7 +299,7 @@
       "callSign": "-",
       "station": "JANG - LNG2",
       "time": "12-10 11:30",
-      "pilot": "JU(3) HB(3)",
+      "pilot": "JU(3) GO(2)",
       "agent": "UNIPROS",
       "tonnage": "115,541"
     },
@@ -375,16 +375,6 @@
     },
     {
       "port": "인천",
-      "vessel": "XIN XIANG XUE LAN",
-      "callSign": "-",
-      "station": "NIPT5 - PAL",
-      "time": "12-10 18:30",
-      "pilot": "-",
-      "agent": "HAN JOO",
-      "tonnage": "32,729"
-    },
-    {
-      "port": "인천",
       "vessel": "NEW BOUNDARY",
       "callSign": "-",
       "station": "62 - PAL",
@@ -402,6 +392,16 @@
       "pilot": "-",
       "agent": "MIRAE S",
       "tonnage": "32,901"
+    },
+    {
+      "port": "인천",
+      "vessel": "XIN XIANG XUE LAN",
+      "callSign": "-",
+      "station": "NIPT5 - PAL",
+      "time": "12-10 20:30",
+      "pilot": "-",
+      "agent": "HAN JOO",
+      "tonnage": "32,729"
     },
     {
       "port": "인천",
