@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 03:57",
+  "updatedAt": "2026-12-10 05:14",
   "schedules": [
     {
       "port": "평택",
@@ -247,7 +247,7 @@
       "port": "인천",
       "vessel": "YANGTZE KEEPER",
       "callSign": "-",
-      "station": "PAL - N21",
+      "station": "PAL - N22",
       "time": "12-10 03:30",
       "pilot": "SK(1)",
       "agent": "INSCO K",
