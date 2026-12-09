@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 19:41",
+  "updatedAt": "2026-12-09 21:30",
   "schedules": [
     {
       "port": "평택",
@@ -596,7 +596,7 @@
       "vessel": "EVER CERTAIN",
       "callSign": "-",
       "station": "ICT2 - PAL",
-      "time": "12-09 21:30",
+      "time": "12-09 22:00",
       "pilot": "GO(2)",
       "agent": "ALLWAYS",
       "tonnage": "18,658"
