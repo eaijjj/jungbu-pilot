@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-09 13:21",
+  "updatedAt": "2026-12-09 15:07",
   "schedules": [
     {
       "port": "평택",
       "vessel": "SUN BIRDIE",
-      "callSign": "V7A4709",
+      "callSign": "BPCY6",
       "station": "IPA → E10",
       "tonnage": "3,101",
       "time": "12-09 04:00"
@@ -147,27 +147,11 @@
     },
     {
       "port": "평택",
-      "vessel": "RIZHAO ORIENT",
+      "vessel": "풍LS특",
       "callSign": "HOAG",
-      "station": "IPA → E14",
+      "station": "RIZHAO ORIENT → IPA",
       "tonnage": "25,318",
       "time": "12-09 19:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "COSCO SHIPPING CHAN",
-      "callSign": "BPCY6",
-      "station": "E12 → JANG",
-      "tonnage": "40,350",
-      "time": "12-09 20:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "GOLDEN SHINE",
-      "callSign": "3E4137",
-      "station": "IPA → W4",
-      "tonnage": "5,338",
-      "time": "12-09 21:00"
     },
     {
       "port": "평택",
@@ -179,11 +163,11 @@
     },
     {
       "port": "평택",
-      "vessel": "선라이즈 삼부",
-      "callSign": "DSNR6",
-      "station": "W1 → IPA",
-      "tonnage": "2,748",
-      "time": "12-09 22:00"
+      "vessel": "GOLDEN SHINE",
+      "callSign": "3E4137",
+      "station": "IPA → W4",
+      "tonnage": "5,338",
+      "time": "12-10 02:00"
     },
     {
       "port": "평택",
@@ -203,11 +187,19 @@
     },
     {
       "port": "평택",
-      "vessel": "JIN NING 18",
-      "callSign": "3E7768",
-      "station": "HD6 → IPA",
-      "tonnage": "33,481",
-      "time": "12-10 07:00"
+      "vessel": "BOW TRIUMPH",
+      "callSign": "LARW7",
+      "station": "KHO → IPA",
+      "tonnage": "30,521",
+      "time": "12-10 07:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "선라이즈 삼부",
+      "callSign": "DSNR6",
+      "station": "W1 → IPA",
+      "tonnage": "2,748",
+      "time": "12-10 07:30"
     },
     {
       "port": "평택",
@@ -219,11 +211,35 @@
     },
     {
       "port": "평택",
+      "vessel": "TOYO HOPE",
+      "callSign": "3ECA7",
+      "station": "IPA → W6",
+      "tonnage": "7,156",
+      "time": "12-10 10:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "JIN NING 18",
+      "callSign": "3E7768",
+      "station": "HD6 → IPA",
+      "tonnage": "33,481",
+      "time": "12-10 11:00"
+    },
+    {
+      "port": "평택",
       "vessel": "RIZHAO ORIENT",
       "callSign": "HOAG",
       "station": "E14 → IPA",
       "tonnage": "25,318",
       "time": "12-10 11:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "MILLICENT",
+      "callSign": "5LMG4",
+      "station": "JANG → HD4",
+      "tonnage": "94,710",
+      "time": "12-10 14:30"
     },
     {
       "port": "평택",
@@ -243,6 +259,14 @@
     },
     {
       "port": "평택",
+      "vessel": "SHINE SAPPHIRE",
+      "callSign": "5LSN6",
+      "station": "HD4 → HD6",
+      "tonnage": "44,575",
+      "time": "12-10 16:00"
+    },
+    {
+      "port": "평택",
       "vessel": "GRAND MARK",
       "callSign": "V7B3188",
       "station": "E5 → IPA",
@@ -259,6 +283,14 @@
     },
     {
       "port": "평택",
+      "vessel": "CHUNRONG 803",
+      "callSign": "3E5137",
+      "station": "IPA → E11",
+      "tonnage": "6,061",
+      "time": "12-10 20:00"
+    },
+    {
+      "port": "평택",
       "vessel": "OCEAN7 ALGORA",
       "callSign": "5LKD8",
       "station": "E11 → IPA",
@@ -267,11 +299,11 @@
     },
     {
       "port": "평택",
-      "vessel": "COMMON LUCK",
-      "callSign": "V7A4709",
-      "station": "GD5 → IPA",
-      "tonnage": "33,180",
-      "time": "12-10 22:30"
+      "vessel": "COSCO SHIPPING CHAN",
+      "callSign": "BPCY6",
+      "station": "E12 → JANG",
+      "tonnage": "40,350",
+      "time": "12-10 20:30"
     },
     {
       "port": "인천",
@@ -439,7 +471,7 @@
       "callSign": "-",
       "station": "JANG - YHD1",
       "time": "12-09 16:00",
-      "pilot": "KN(5) CN(5)",
+      "pilot": "KN(4) CN(4)",
       "agent": "H-SHIPP",
       "tonnage": "51,255"
     },
@@ -459,7 +491,7 @@
       "callSign": "-",
       "station": "HJIT2 - NPPS",
       "time": "12-09 18:00",
-      "pilot": "-",
+      "pilot": "OS(2)",
       "agent": "Duk San",
       "tonnage": "18,725"
     },
@@ -469,7 +501,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-09 18:00",
-      "pilot": "-",
+      "pilot": "SK(2)",
       "agent": "ALLWAYS",
       "tonnage": "28,007"
     },
@@ -479,7 +511,7 @@
       "callSign": "-",
       "station": "PAL - N53",
       "time": "12-09 18:00",
-      "pilot": "-",
+      "pilot": "CR(2)",
       "agent": "MARINER",
       "tonnage": "2,017"
     },
@@ -489,7 +521,7 @@
       "callSign": "-",
       "station": "N41 - DONG",
       "time": "12-09 18:00",
-      "pilot": "-",
+      "pilot": "DS(3)",
       "agent": "SEA &I",
       "tonnage": "24,472"
     },
@@ -499,7 +531,7 @@
       "callSign": "-",
       "station": "PAL - NIPT1",
       "time": "12-09 18:10",
-      "pilot": "-",
+      "pilot": "JU(3)",
       "agent": "LIAN YU",
       "tonnage": "35,187"
     },
@@ -509,7 +541,7 @@
       "callSign": "-",
       "station": "NIPT4 - PAL",
       "time": "12-09 18:30",
-      "pilot": "-",
+      "pilot": "GD(2)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
     },
@@ -562,16 +594,6 @@
       "pilot": "-",
       "agent": "MIRAE S",
       "tonnage": "32,901"
-    },
-    {
-      "port": "인천",
-      "vessel": "NEW GOLDEN BRIDGE 9",
-      "callSign": "-",
-      "station": "NIPT3 - PAL",
-      "time": "12-09 23:00",
-      "pilot": "-",
-      "agent": "WEIDONG",
-      "tonnage": "34,360"
     },
     {
       "port": "대산",
@@ -841,7 +863,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
@@ -948,7 +970,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
@@ -981,7 +1003,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
@@ -1162,7 +1184,7 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
@@ -1269,48 +1291,11 @@
         ],
         [
           "담당자",
-          "김준한"
+          "김영수"
         ],
         [
           "연락처",
           "041-667-2033"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "BOCHEM CALLAO",
-      "callSign": "CQ2883",
-      "station": "WAA-05 → MDS-37",
-      "time": "12-09 15:30",
-      "pilot": "OC",
-      "agent": "스타",
-      "tonnage": "17,023",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.00 m"
-        ],
-        [
-          "전장",
-          "158 m"
-        ],
-        [
-          "접안",
-          "좌현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
         ]
       ]
     },
@@ -1382,43 +1367,6 @@
     },
     {
       "port": "대산",
-      "vessel": "HESTIANA",
-      "callSign": "3EAW4",
-      "station": "PS3 → MDK-11",
-      "time": "12-09 17:30",
-      "pilot": "ST",
-      "agent": "해양",
-      "tonnage": "2,849",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.00 m"
-        ],
-        [
-          "전장",
-          "90 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "박근홍"
-        ],
-        [
-          "연락처",
-          "041-681-7500"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "HAFNIA EXPERIENCE",
       "callSign": "9V7889",
       "station": "WAA-09 → PS2",
@@ -1447,6 +1395,224 @@
         [
           "연락처",
           "010-3999-3187"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "MARAN ATALANTA",
+      "callSign": "SVCS8",
+      "station": "SPM-01 → WAA-12 MDK",
+      "time": "12-10 07:30",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "161,287",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "18.00 m"
+        ],
+        [
+          "전장",
+          "336 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "박근홍"
+        ],
+        [
+          "연락처",
+          "041-681-7500"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "STELLATA",
+      "callSign": "9HA3892",
+      "station": "PS2 → MDS-36",
+      "time": "12-10 08:00",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "57,997",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "11.00 m"
+        ],
+        [
+          "전장",
+          "238 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "박근홍"
+        ],
+        [
+          "연락처",
+          "041-681-7500"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "LOTUS SAMBU",
+      "callSign": "DSQI2",
+      "station": "MDS-33 → PS3",
+      "time": "12-10 09:30",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "5,598",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.00 m"
+        ],
+        [
+          "전장",
+          "112 m"
+        ],
+        [
+          "접안",
+          "좌현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "박근홍"
+        ],
+        [
+          "연락처",
+          "041-681-7500"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "HESTIANA",
+      "callSign": "3EAW4",
+      "station": "MDK-11 → PS3",
+      "time": "12-10 14:30",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "2,849",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.00 m"
+        ],
+        [
+          "전장",
+          "90 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "박근홍"
+        ],
+        [
+          "연락처",
+          "041-681-7500"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "CX VANTAGE",
+      "callSign": "J5BN9",
+      "station": "PS3 → MB2-01",
+      "time": "12-10 15:30",
+      "pilot": "-",
+      "agent": "스타",
+      "tonnage": "7,321",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.00 m"
+        ],
+        [
+          "전장",
+          "134 m"
+        ],
+        [
+          "접안",
+          "우현"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "ODYSSEAS L",
+      "callSign": "D5ES4",
+      "station": "MDA-01 → PS1",
+      "time": "12-10 15:00",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "44,180",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "7.00 m"
+        ],
+        [
+          "전장",
+          "229 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "박근홍"
+        ],
+        [
+          "연락처",
+          "041-681-7500"
         ]
       ]
     }
