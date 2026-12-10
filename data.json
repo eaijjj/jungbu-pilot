@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 06:48",
+  "updatedAt": "2026-12-11 08:10",
   "schedules": [
     {
       "port": "평택",
@@ -539,23 +539,23 @@
     },
     {
       "port": "인천",
-      "vessel": "HUADONG PEARL 8",
-      "callSign": "-",
-      "station": "PAL - NIPT5",
-      "time": "12-11 09:00",
-      "pilot": "CR(2)",
-      "agent": "HUADONG",
-      "tonnage": "35,092"
-    },
-    {
-      "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 5",
       "callSign": "-",
       "station": "PAL - NIPT4",
-      "time": "12-11 09:10",
-      "pilot": "DS(2)",
+      "time": "12-11 09:00",
+      "pilot": "CR(2)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
+    },
+    {
+      "port": "인천",
+      "vessel": "HUADONG PEARL 8",
+      "callSign": "-",
+      "station": "PAL - NIPT5",
+      "time": "12-11 09:10",
+      "pilot": "DS(2)",
+      "agent": "HUADONG",
+      "tonnage": "35,092"
     },
     {
       "port": "인천",
@@ -573,7 +573,7 @@
       "callSign": "-",
       "station": "SNCT1 - NPPS",
       "time": "12-11 10:00",
-      "pilot": "-",
+      "pilot": "SK(3)",
       "agent": "ALLWAYS",
       "tonnage": "9,971"
     },
@@ -583,7 +583,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT1",
       "time": "12-11 10:00",
-      "pilot": "-",
+      "pilot": "GO(2)",
       "agent": "ALLWAYS",
       "tonnage": "9,742"
     },
@@ -972,39 +972,6 @@
     },
     {
       "port": "대산",
-      "vessel": "NARRATOR",
-      "callSign": "5LVE3",
-      "station": "WAA-8 MDK → MDK-19",
-      "time": "12-11 09:30",
-      "pilot": "PK",
-      "agent": "대동",
-      "tonnage": "29,877",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.70 m"
-        ],
-        [
-          "전장",
-          "182 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "김만수"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "PACIFIC RAWAN",
       "callSign": "V7WP7",
       "station": "WAA-10 → MDN-11",
@@ -1136,6 +1103,39 @@
         [
           "연락처",
           "010-4002-8751"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "NARRATOR",
+      "callSign": "5LVE3",
+      "station": "WAA-8 MDK → MDK-19",
+      "time": "12-11 09:45",
+      "pilot": "PK",
+      "agent": "대동",
+      "tonnage": "29,877",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "7.70 m"
+        ],
+        [
+          "전장",
+          "182 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "김만수"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
         ]
       ]
     },
@@ -1523,43 +1523,6 @@
         [
           "연락처",
           "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "YANGZE 26",
-      "callSign": "9V9872",
-      "station": "MDB-43 → PS1",
-      "time": "12-11 12:30",
-      "pilot": "TW / GM",
-      "agent": "신성",
-      "tonnage": "44,479",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.00 m"
-        ],
-        [
-          "전장",
-          "226 m"
-        ],
-        [
-          "접안",
-          "우현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "서우주"
-        ],
-        [
-          "연락처",
-          "010-5057-6856"
         ]
       ]
     },
