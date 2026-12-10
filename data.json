@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 02:05",
+  "updatedAt": "2026-12-11 03:51",
   "schedules": [
     {
       "port": "평택",
@@ -442,7 +442,7 @@
       "vessel": "GLOVIS COMPANION",
       "callSign": "-",
       "station": "PAL - 53",
-      "time": "12-11 03:30",
+      "time": "12-11 04:00",
       "pilot": "CN(3) GN(1)",
       "agent": "PHOENIX",
       "tonnage": "60,307"
@@ -472,7 +472,7 @@
       "vessel": "XIN LIN HAI 16",
       "callSign": "-",
       "station": "PAL - 40",
-      "time": "12-11 05:30",
+      "time": "12-11 06:00",
       "pilot": "GH(2)",
       "agent": "A-PLUS",
       "tonnage": "7,880"
@@ -522,8 +522,8 @@
       "vessel": "GOLDEN CREATION",
       "callSign": "-",
       "station": "PAL - 52",
-      "time": "12-11 07:30",
-      "pilot": "SK(2)",
+      "time": "12-11 08:00",
+      "pilot": "HY(2)",
       "agent": "SEA &I",
       "tonnage": "9,430"
     },
