@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 20:09",
+  "updatedAt": "2026-12-10 22:05",
   "schedules": [
     {
       "port": "평택",
@@ -1727,7 +1727,7 @@
       "callSign": "5LVE3",
       "station": "WAA-8 MDK → MDK-19",
       "time": "12-11 09:30",
-      "pilot": "LH",
+      "pilot": "-",
       "agent": "대동",
       "tonnage": "29,877",
       "transit": false,
@@ -1962,44 +1962,11 @@
     },
     {
       "port": "대산",
-      "vessel": "JN SIRIUS",
-      "callSign": "S6TO4",
-      "station": "MDS-37 → PS2",
-      "time": "12-11 10:45",
-      "pilot": "JK",
-      "agent": "대산",
-      "tonnage": "9,290",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.50 m"
-        ],
-        [
-          "전장",
-          "125 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "채수일"
-        ],
-        [
-          "연락처",
-          "041-681-9300"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "STELLATA",
       "callSign": "9HA3892",
       "station": "MDS-36 → WAA-09",
       "time": "12-11 11:15",
-      "pilot": "MY / PK",
+      "pilot": "MY / JK",
       "agent": "해양",
       "tonnage": "57,997",
       "transit": false,
