@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-10 08:06",
+  "updatedAt": "2026-12-10 09:36",
   "schedules": [
     {
       "port": "평택",
       "vessel": "OCEAN BLUE WHALE",
-      "callSign": "D5MO4",
+      "callSign": "V7A4709",
       "station": "E15 → IPA",
       "tonnage": "19,480",
       "time": "12-10 07:00"
@@ -19,9 +19,9 @@
     },
     {
       "port": "평택",
-      "vessel": "GLOVIS LEGEND",
+      "vessel": "풍협2P",
       "callSign": "3E9658",
-      "station": "E1 → IPA",
+      "station": "GLOVIS LEGEND → E1",
       "tonnage": "102,588",
       "time": "12-10 07:30"
     },
@@ -87,7 +87,7 @@
       "callSign": "HOAG",
       "station": "E14 → IPA",
       "tonnage": "25,318",
-      "time": "12-10 11:00"
+      "time": "12-10 11:30"
     },
     {
       "port": "평택",
@@ -195,11 +195,11 @@
     },
     {
       "port": "평택",
-      "vessel": "COMMON LUCK",
-      "callSign": "V7A4709",
-      "station": "GD5 → IPA",
-      "tonnage": "33,180",
-      "time": "12-11 12:00"
+      "vessel": "SHAO YUN",
+      "callSign": "BPOB2",
+      "station": "IPA → E8",
+      "tonnage": "5,272",
+      "time": "12-11 13:00"
     },
     {
       "port": "평택",
@@ -232,6 +232,14 @@
       "station": "IPA → E15",
       "tonnage": "19,480",
       "time": "12-11 19:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "COMMON LUCK",
+      "callSign": "V7A4709",
+      "station": "GD5 → IPA",
+      "tonnage": "33,180",
+      "time": "12-11 22:30"
     },
     {
       "port": "인천",
@@ -305,21 +313,11 @@
     },
     {
       "port": "인천",
-      "vessel": "FORTUNE KAREN",
-      "callSign": "-",
-      "station": "N-HOB - PAL",
-      "time": "12-10 12:00",
-      "pilot": "-",
-      "agent": "Joa Shi",
-      "tonnage": "7,699"
-    },
-    {
-      "port": "인천",
       "vessel": "NEW GOLDEN BRIDGE 9",
       "callSign": "-",
       "station": "PAL - NIPT3",
       "time": "12-10 13:00",
-      "pilot": "-",
+      "pilot": "OS(2)",
       "agent": "WEIDONG",
       "tonnage": "34,360"
     },
@@ -329,29 +327,19 @@
       "callSign": "-",
       "station": "PAL - N42",
       "time": "12-10 14:00",
-      "pilot": "-",
+      "pilot": "SK(2)",
       "agent": "TAE DON",
       "tonnage": "5,496"
     },
     {
       "port": "인천",
-      "vessel": "EN TAI",
+      "vessel": "FORTUNE KAREN",
       "callSign": "-",
-      "station": "PAL - N11",
-      "time": "12-10 16:00",
+      "station": "N-HOB - PAL",
+      "time": "12-10 14:30",
       "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "9,283"
-    },
-    {
-      "port": "인천",
-      "vessel": "JIN ZHAO 25",
-      "callSign": "-",
-      "station": "N11 - PAL",
-      "time": "12-10 16:00",
-      "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "9,956"
+      "agent": "Joa Shi",
+      "tonnage": "7,699"
     },
     {
       "port": "인천",
@@ -415,16 +403,6 @@
     },
     {
       "port": "인천",
-      "vessel": "PES ALIOTH",
-      "callSign": "-",
-      "station": "PAL - NIPT4",
-      "time": "12-10 21:00",
-      "pilot": "-",
-      "agent": "WEIDONG",
-      "tonnage": "17,137"
-    },
-    {
-      "port": "인천",
       "vessel": "CHANG LIAN HAI",
       "callSign": "-",
       "station": "70 - PAL",
@@ -445,13 +423,13 @@
     },
     {
       "port": "인천",
-      "vessel": "SCORPIO 67",
+      "vessel": "PES ALIOTH",
       "callSign": "-",
-      "station": "N13 - PAL",
-      "time": "12-10 23:00",
+      "station": "PAL - NIPT4",
+      "time": "12-10 22:00",
       "pilot": "-",
-      "agent": "ONE INT",
-      "tonnage": "9,115"
+      "agent": "WEIDONG",
+      "tonnage": "17,137"
     },
     {
       "port": "인천",
@@ -832,7 +810,7 @@
       "vessel": "LOTUS SAMBU",
       "callSign": "DSQI2",
       "station": "MDS-33 → PS3",
-      "time": "12-10 09:45",
+      "time": "12-10 10:00",
       "pilot": "JK",
       "agent": "해양",
       "tonnage": "5,598",
