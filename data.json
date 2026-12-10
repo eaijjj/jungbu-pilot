@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 11:50",
+  "updatedAt": "2026-12-10 13:42",
   "schedules": [
     {
       "port": "평택",
@@ -99,14 +99,6 @@
     },
     {
       "port": "평택",
-      "vessel": "HYPERION RAY",
-      "callSign": "C6BO8",
-      "station": "IPA → E1",
-      "tonnage": "71,177",
-      "time": "12-10 15:00"
-    },
-    {
-      "port": "평택",
       "vessel": "MILLICENT",
       "callSign": "5LMG4",
       "station": "JANG → HD4",
@@ -119,6 +111,14 @@
       "callSign": "5LSN6",
       "station": "HD4 → HD6",
       "tonnage": "44,575",
+      "time": "12-10 16:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "HYPERION RAY",
+      "callSign": "C6BO8",
+      "station": "IPA → E1",
+      "tonnage": "71,177",
       "time": "12-10 16:00"
     },
     {
@@ -139,11 +139,11 @@
     },
     {
       "port": "평택",
-      "vessel": "CHUNRONG 803",
-      "callSign": "3E5137",
-      "station": "IPA → E11",
-      "tonnage": "6,061",
-      "time": "12-10 20:00"
+      "vessel": "COSCO SHIPPING CHAN",
+      "callSign": "BPCY6",
+      "station": "E12 → JANG",
+      "tonnage": "40,350",
+      "time": "12-10 20:30"
     },
     {
       "port": "평택",
@@ -151,15 +151,31 @@
       "callSign": "5LKD8",
       "station": "E11 → IPA",
       "tonnage": "9,611",
-      "time": "12-10 20:00"
+      "time": "12-11 01:00"
     },
     {
       "port": "평택",
-      "vessel": "COSCO SHIPPING CHAN",
-      "callSign": "BPCY6",
-      "station": "E12 → JANG",
-      "tonnage": "40,350",
-      "time": "12-10 20:30"
+      "vessel": "CHUNRONG 803",
+      "callSign": "3E5137",
+      "station": "IPA → E11",
+      "tonnage": "6,061",
+      "time": "12-11 05:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "JINHUA 15",
+      "callSign": "J5AW2",
+      "station": "IPA → E11",
+      "tonnage": "1,758",
+      "time": "12-11 05:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "KS ADONIS",
+      "callSign": "3E2508",
+      "station": "IPA → E10",
+      "tonnage": "8,263",
+      "time": "12-11 06:00"
     },
     {
       "port": "평택",
@@ -176,6 +192,22 @@
       "station": "E6 → IPA",
       "tonnage": "9,940",
       "time": "12-11 06:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TY JOY",
+      "callSign": "D7TY",
+      "station": "IPA → E11",
+      "tonnage": "2,615",
+      "time": "12-11 10:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "JINHUA 15",
+      "callSign": "J5AW2",
+      "station": "E11 → IPA",
+      "tonnage": "1,758",
+      "time": "12-11 11:30"
     },
     {
       "port": "평택",
@@ -248,6 +280,14 @@
       "station": "W8 → JANG",
       "tonnage": "43,543",
       "time": "12-11 17:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ELONA",
+      "callSign": "5BRR5",
+      "station": "W9 → W8",
+      "tonnage": "43,987",
+      "time": "12-11 17:30"
     },
     {
       "port": "평택",
@@ -394,8 +434,8 @@
       "vessel": "DK IWAY",
       "callSign": "-",
       "station": "N53 - PAL",
-      "time": "12-10 16:00",
-      "pilot": "-",
+      "time": "12-10 16:30",
+      "pilot": "SK(3)",
       "agent": "MARINER",
       "tonnage": "2,017"
     },
@@ -404,8 +444,8 @@
       "vessel": "HAE SHIN",
       "callSign": "-",
       "station": "40 - PAL",
-      "time": "12-10 17:00",
-      "pilot": "-",
+      "time": "12-10 18:00",
+      "pilot": "DS(2) GH(2)",
       "agent": "A-PLUS",
       "tonnage": "41,931"
     },
@@ -788,11 +828,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -825,11 +865,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -936,11 +976,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -1006,11 +1046,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -1113,11 +1153,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -1146,11 +1186,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
@@ -1356,11 +1396,11 @@
         ],
         [
           "담당자",
-          "정하용"
+          "이형우"
         ],
         [
           "연락처",
-          "010-4860-9211"
+          "010-4002-8751"
         ]
       ]
     },
