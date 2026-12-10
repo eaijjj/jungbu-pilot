@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 03:51",
+  "updatedAt": "2026-12-11 05:23",
   "schedules": [
     {
       "port": "평택",
@@ -379,16 +379,6 @@
     },
     {
       "port": "인천",
-      "vessel": "GLOVIS COMPANION",
-      "callSign": "-",
-      "station": "JANG - PAL",
-      "time": "12-11 02:00",
-      "pilot": "CN(2)",
-      "agent": "PHOENIX",
-      "tonnage": "60,307"
-    },
-    {
-      "port": "인천",
       "vessel": "KMTC XIAMEN",
       "callSign": "-",
       "station": "HJIT2 - NPPS",
@@ -426,6 +416,16 @@
       "pilot": "DS(1)",
       "agent": "ALLWAYS",
       "tonnage": "9,870"
+    },
+    {
+      "port": "인천",
+      "vessel": "GLOVIS COMPANION",
+      "callSign": "-",
+      "station": "JANG - PAL",
+      "time": "12-11 02:30",
+      "pilot": "CN(2)",
+      "agent": "PHOENIX",
+      "tonnage": "60,307"
     },
     {
       "port": "인천",
@@ -533,7 +533,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT3",
       "time": "12-11 08:30",
-      "pilot": "-",
+      "pilot": "SK(2)",
       "agent": "NEW INC",
       "tonnage": "9,990"
     },
@@ -543,7 +543,7 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-11 09:00",
-      "pilot": "-",
+      "pilot": "CR(2)",
       "agent": "HUADONG",
       "tonnage": "35,092"
     },
@@ -553,7 +553,7 @@
       "callSign": "-",
       "station": "PAL - NIPT4",
       "time": "12-11 09:10",
-      "pilot": "-",
+      "pilot": "DS(2)",
       "agent": "WEIDONG",
       "tonnage": "29,554"
     },
@@ -563,7 +563,7 @@
       "callSign": "-",
       "station": "PAL - NIPT2",
       "time": "12-11 09:20",
-      "pilot": "-",
+      "pilot": "GD(2)",
       "agent": "DONGGAN",
       "tonnage": "24,748"
     },
