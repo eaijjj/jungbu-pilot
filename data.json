@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 18:07",
+  "updatedAt": "2026-12-10 20:09",
   "schedules": [
     {
       "port": "평택",
@@ -27,26 +27,10 @@
     },
     {
       "port": "평택",
-      "vessel": "선라이즈 삼부",
-      "callSign": "DSNR6",
-      "station": "W1 → IPA",
-      "tonnage": "2,748",
-      "time": "12-10 07:30"
-    },
-    {
-      "port": "평택",
       "vessel": "NOCC OCEANIC",
       "callSign": "LANK8",
       "station": "IPA → E3",
       "tonnage": "58,250",
-      "time": "12-10 09:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "GOLDEN SHINE",
-      "callSign": "3E4137",
-      "station": "IPA → W4",
-      "tonnage": "5,338",
       "time": "12-10 09:00"
     },
     {
@@ -59,26 +43,10 @@
     },
     {
       "port": "평택",
-      "vessel": "TOYO HOPE",
-      "callSign": "3ECA7",
-      "station": "IPA → W6",
-      "tonnage": "7,156",
-      "time": "12-10 10:00"
-    },
-    {
-      "port": "평택",
       "vessel": "JIN NING 18",
       "callSign": "3E7768",
       "station": "HD6 → IPA",
       "tonnage": "33,481",
-      "time": "12-10 11:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "SUN BIRDIE",
-      "callSign": "3E8881",
-      "station": "E10 → IPA",
-      "tonnage": "3,101",
       "time": "12-10 11:00"
     },
     {
@@ -139,59 +107,11 @@
     },
     {
       "port": "평택",
-      "vessel": "OCEAN7 ALGORA",
-      "callSign": "5LKD8",
-      "station": "E11 → IPA",
-      "tonnage": "9,611",
-      "time": "12-10 22:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "CHUNRONG 803",
-      "callSign": "3E5137",
-      "station": "IPA → E11",
-      "tonnage": "6,061",
-      "time": "12-11 00:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "JINHUA 15",
-      "callSign": "J5AW2",
-      "station": "IPA → E11",
-      "tonnage": "1,758",
-      "time": "12-11 05:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "TONG CHENG",
-      "callSign": "BSTO",
-      "station": "SGM → SGM",
-      "tonnage": "19,432",
-      "time": "12-11 05:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "LAKE QARAOUN",
-      "callSign": "5LEK9",
-      "station": "IPA → E5",
-      "tonnage": "71,706",
-      "time": "12-11 05:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "KS ADONIS",
-      "callSign": "3E2508",
-      "station": "IPA → E10",
-      "tonnage": "8,263",
-      "time": "12-11 06:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ATLANTIC PIONEER",
-      "callSign": "9V7919",
-      "station": "IPA → E16",
-      "tonnage": "7,532",
-      "time": "12-11 06:00"
+      "vessel": "NOCC OCEANIC",
+      "callSign": "LANK8",
+      "station": "E3 → E5",
+      "tonnage": "58,250",
+      "time": "12-11 07:00"
     },
     {
       "port": "평택",
@@ -199,7 +119,71 @@
       "callSign": "9V8012",
       "station": "E6 → IPA",
       "tonnage": "9,940",
-      "time": "12-11 06:00"
+      "time": "12-11 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SUN BIRDIE",
+      "callSign": "3E8881",
+      "station": "E10 → IPA",
+      "tonnage": "3,101",
+      "time": "12-11 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "OCEAN7 ALGORA",
+      "callSign": "5LKD8",
+      "station": "E11 → IPA",
+      "tonnage": "9,611",
+      "time": "12-11 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "선라이즈 삼부",
+      "callSign": "DSNR6",
+      "station": "W1 → IPA",
+      "tonnage": "2,748",
+      "time": "12-11 07:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "CHUNRONG 803",
+      "callSign": "3E5137",
+      "station": "IPA → E11",
+      "tonnage": "6,061",
+      "time": "12-11 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "JINHUA 15",
+      "callSign": "J5AW2",
+      "station": "IPA → E11",
+      "tonnage": "1,758",
+      "time": "12-11 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "GOLDEN SHINE",
+      "callSign": "3E4137",
+      "station": "IPA → W4",
+      "tonnage": "5,338",
+      "time": "12-11 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "TOYO HOPE",
+      "callSign": "3ECA7",
+      "station": "IPA → W6",
+      "tonnage": "7,156",
+      "time": "12-11 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "ATLANTIC PIONEER",
+      "callSign": "9V7919",
+      "station": "IPA → E16",
+      "tonnage": "7,532",
+      "time": "12-11 09:00"
     },
     {
       "port": "평택",
@@ -211,18 +195,26 @@
     },
     {
       "port": "평택",
-      "vessel": "TY JOY",
-      "callSign": "D7TY",
-      "station": "IPA → E11",
-      "tonnage": "2,615",
+      "vessel": "LAKE QARAOUN",
+      "callSign": "5LEK9",
+      "station": "IPA → E5",
+      "tonnage": "71,706",
       "time": "12-11 10:30"
     },
     {
       "port": "평택",
-      "vessel": "JINHUA 15",
-      "callSign": "J5AW2",
-      "station": "E11 → IPA",
-      "tonnage": "1,758",
+      "vessel": "NOCC OCEANIC",
+      "callSign": "LANK8",
+      "station": "E5 → E3",
+      "tonnage": "58,250",
+      "time": "12-11 11:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "KS ADONIS",
+      "callSign": "3E2508",
+      "station": "IPA → E10",
+      "tonnage": "8,263",
       "time": "12-11 11:30"
     },
     {
@@ -259,6 +251,14 @@
     },
     {
       "port": "평택",
+      "vessel": "TY JOY",
+      "callSign": "D7TY",
+      "station": "IPA → E11",
+      "tonnage": "2,615",
+      "time": "12-11 15:00"
+    },
+    {
+      "port": "평택",
       "vessel": "TEN JUPITER",
       "callSign": "3E8470",
       "station": "IPA → E15",
@@ -283,11 +283,27 @@
     },
     {
       "port": "평택",
+      "vessel": "JINHUA 15",
+      "callSign": "J5AW2",
+      "station": "E11 → IPA",
+      "tonnage": "1,758",
+      "time": "12-11 16:00"
+    },
+    {
+      "port": "평택",
       "vessel": "MARAN GAS LETO",
       "callSign": "SVCC3",
       "station": "LNG2 → JANG",
       "tonnage": "113,502",
       "time": "12-11 16:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TONG CHENG",
+      "callSign": "BSTO",
+      "station": "SGM → SGM",
+      "tonnage": "19,432",
+      "time": "12-11 16:30"
     },
     {
       "port": "평택",
@@ -1909,43 +1925,6 @@
     },
     {
       "port": "대산",
-      "vessel": "STELLATA",
-      "callSign": "9HA3892",
-      "station": "MDS-36 → WAA-09",
-      "time": "12-11 10:45",
-      "pilot": "MY / PK",
-      "agent": "해양",
-      "tonnage": "57,997",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "8.30 m"
-        ],
-        [
-          "전장",
-          "238 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "박준일"
-        ],
-        [
-          "연락처",
-          "041-674-0474"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "PROTEUS JESSICA",
       "callSign": "9V6434",
       "station": "PS2 → MDS-36",
@@ -1986,7 +1965,7 @@
       "vessel": "JN SIRIUS",
       "callSign": "S6TO4",
       "station": "MDS-37 → PS2",
-      "time": "12-11 11:15",
+      "time": "12-11 10:45",
       "pilot": "JK",
       "agent": "대산",
       "tonnage": "9,290",
@@ -2011,6 +1990,43 @@
         [
           "연락처",
           "041-681-9300"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "STELLATA",
+      "callSign": "9HA3892",
+      "station": "MDS-36 → WAA-09",
+      "time": "12-11 11:15",
+      "pilot": "MY / PK",
+      "agent": "해양",
+      "tonnage": "57,997",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "8.30 m"
+        ],
+        [
+          "전장",
+          "238 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "박준일"
+        ],
+        [
+          "연락처",
+          "041-674-0474"
         ]
       ]
     },
