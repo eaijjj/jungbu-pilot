@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 11:46",
+  "updatedAt": "2026-12-11 13:35",
   "schedules": [
     {
       "port": "평택",
@@ -251,14 +251,6 @@
     },
     {
       "port": "평택",
-      "vessel": "TEN JUPITER",
-      "callSign": "3E8470",
-      "station": "E15 → IPA",
-      "tonnage": "9,858",
-      "time": "12-11 22:00"
-    },
-    {
-      "port": "평택",
       "vessel": "COMMON LUCK",
       "callSign": "V7A4709",
       "station": "GD5 → IPA",
@@ -272,6 +264,14 @@
       "station": "W6 → IPA",
       "tonnage": "4,562",
       "time": "12-11 23:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "TEN JUPITER",
+      "callSign": "3E8470",
+      "station": "E15 → IPA",
+      "tonnage": "9,858",
+      "time": "12-12 02:00"
     },
     {
       "port": "평택",
@@ -344,6 +344,14 @@
       "station": "E16 → IPA",
       "tonnage": "7,532",
       "time": "12-12 12:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "SITC MOJI",
+      "callSign": "VRKS5",
+      "station": "IPA → E6",
+      "tonnage": "9,734",
+      "time": "12-12 13:00"
     },
     {
       "port": "평택",
@@ -711,7 +719,7 @@
       "callSign": "-",
       "station": "E1CT - PAL",
       "time": "12-11 16:00",
-      "pilot": "-",
+      "pilot": "CR(3)",
       "agent": "CK LINE",
       "tonnage": "7,532"
     },
@@ -724,16 +732,6 @@
       "pilot": "-",
       "agent": "SUN YAN",
       "tonnage": "2,509"
-    },
-    {
-      "port": "인천",
-      "vessel": "JINHUA 9",
-      "callSign": "-",
-      "station": "34 - PAL",
-      "time": "12-11 17:00",
-      "pilot": "-",
-      "agent": "MASTER",
-      "tonnage": "2,994"
     },
     {
       "port": "인천",
@@ -787,6 +785,16 @@
     },
     {
       "port": "인천",
+      "vessel": "YANGTZE KEEPER",
+      "callSign": "-",
+      "station": "N22 - DONG",
+      "time": "12-11 18:00",
+      "pilot": "-",
+      "agent": "INSCO K",
+      "tonnage": "24,605"
+    },
+    {
+      "port": "인천",
       "vessel": "HE YUAN 1",
       "callSign": "-",
       "station": "PAL - E1CT",
@@ -807,13 +815,13 @@
     },
     {
       "port": "인천",
-      "vessel": "YANGTZE KEEPER",
+      "vessel": "SHANGHAI HIGHWAY",
       "callSign": "-",
-      "station": "N22 - DONG",
-      "time": "12-11 21:00",
+      "station": "JANG - PAL",
+      "time": "12-11 20:00",
       "pilot": "-",
-      "agent": "INSCO K",
-      "tonnage": "24,605"
+      "agent": "HAN IL",
+      "tonnage": "48,927"
     },
     {
       "port": "인천",
@@ -827,6 +835,16 @@
     },
     {
       "port": "인천",
+      "vessel": "SHANGHAI HIGHWAY",
+      "callSign": "-",
+      "station": "PAL - 53",
+      "time": "12-11 21:30",
+      "pilot": "-",
+      "agent": "HAN IL",
+      "tonnage": "48,927"
+    },
+    {
+      "port": "인천",
       "vessel": "HUADONG PEARL 8",
       "callSign": "-",
       "station": "NIPT5 - PAL",
@@ -834,6 +852,26 @@
       "pilot": "-",
       "agent": "HUADONG",
       "tonnage": "35,092"
+    },
+    {
+      "port": "인천",
+      "vessel": "HONOR PROSPER",
+      "callSign": "-",
+      "station": "SNCT3 - NPPS",
+      "time": "12-11 23:00",
+      "pilot": "-",
+      "agent": "NEW INC",
+      "tonnage": "9,990"
+    },
+    {
+      "port": "인천",
+      "vessel": "JINHUA 9",
+      "callSign": "-",
+      "station": "34 - PAL",
+      "time": "12-11 23:00",
+      "pilot": "-",
+      "agent": "MASTER",
+      "tonnage": "2,994"
     },
     {
       "port": "인천",
@@ -1399,43 +1437,6 @@
     },
     {
       "port": "대산",
-      "vessel": "BOCHEM CALLAO",
-      "callSign": "CQ2883",
-      "station": "WAA-05 → MDS-37",
-      "time": "12-11 16:00",
-      "pilot": "-",
-      "agent": "스타",
-      "tonnage": "17,023",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.00 m"
-        ],
-        [
-          "전장",
-          "158 m"
-        ],
-        [
-          "접안",
-          "좌현"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "JN SIRIUS",
       "callSign": "S6TO4",
       "station": "MDS-37 → PS2",
@@ -1473,6 +1474,43 @@
     },
     {
       "port": "대산",
+      "vessel": "BOCHEM CALLAO",
+      "callSign": "CQ2883",
+      "station": "WAA-05 → MDS-37",
+      "time": "12-11 16:30",
+      "pilot": "LK",
+      "agent": "스타",
+      "tonnage": "17,023",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.00 m"
+        ],
+        [
+          "전장",
+          "158 m"
+        ],
+        [
+          "접안",
+          "좌현"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "장재영"
+        ],
+        [
+          "연락처",
+          "041-429-2920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "SC LIAONING",
       "callSign": "VREU8",
       "station": "PS2-2 → MDK-14",
@@ -1501,39 +1539,6 @@
         [
           "연락처",
           "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "DRACO",
-      "callSign": "9VET6",
-      "station": "WAA-08 → PS2",
-      "time": "12-11 17:00",
-      "pilot": "-",
-      "agent": "스타",
-      "tonnage": "29,260",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "7.40 m"
-        ],
-        [
-          "전장",
-          "183 m"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "장재영"
-        ],
-        [
-          "연락처",
-          "041-429-2920"
         ]
       ]
     },
@@ -1752,7 +1757,7 @@
       "vessel": "YANGZE 26",
       "callSign": "9V9872",
       "station": "MDB-43 → PS1",
-      "time": "12-12 11:30",
+      "time": "12-12 12:30",
       "pilot": "TW / GM",
       "agent": "신성",
       "tonnage": "44,479",
