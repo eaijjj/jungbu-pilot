@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12 03:47",
+  "updatedAt": "2026-12-12 05:22",
   "schedules": [
     {
       "port": "평택",
       "vessel": "GOLDEN SHINE",
-      "callSign": "9VMY6",
+      "callSign": "D7WK",
       "station": "W4 → IPA",
       "tonnage": "5,338",
       "time": "12-12 00:30"
@@ -27,34 +27,10 @@
     },
     {
       "port": "평택",
-      "vessel": "JN RUBY",
-      "callSign": "D7IY",
-      "station": "IPA → KHO",
-      "tonnage": "4,111",
-      "time": "12-12 05:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "GRAND PIONEER",
-      "callSign": "V7B3514",
-      "station": "IPA → E1",
-      "tonnage": "58,947",
-      "time": "12-12 06:30"
-    },
-    {
-      "port": "평택",
       "vessel": "RIZHAO ORIENT",
       "callSign": "HOAG",
       "station": "IPA → E14",
       "tonnage": "25,318",
-      "time": "12-12 08:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "XUAN JING",
-      "callSign": "BPPV2",
-      "station": "IPA → W4",
-      "tonnage": "1,956",
       "time": "12-12 08:00"
     },
     {
@@ -75,10 +51,34 @@
     },
     {
       "port": "평택",
+      "vessel": "GRAND PIONEER",
+      "callSign": "V7B3514",
+      "station": "IPA → E1",
+      "tonnage": "58,947",
+      "time": "12-12 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "JN RUBY",
+      "callSign": "D7IY",
+      "station": "IPA → KHO",
+      "tonnage": "4,111",
+      "time": "12-12 09:30"
+    },
+    {
+      "port": "평택",
       "vessel": "NEW GRAND PEACE",
       "callSign": "H3OX",
       "station": "IPA → IFT2",
       "tonnage": "33,165",
+      "time": "12-12 09:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "XUAN JING",
+      "callSign": "BPPV2",
+      "station": "IPA → W4",
+      "tonnage": "1,956",
       "time": "12-12 09:30"
     },
     {
@@ -383,7 +383,7 @@
       "callSign": "D7WK",
       "station": "KHO → A",
       "tonnage": "2,696",
-      "time": "12-13 21:00"
+      "time": "12-13 19:30"
     },
     {
       "port": "평택",
@@ -392,6 +392,14 @@
       "station": "E7 → IPA",
       "tonnage": "25,404",
       "time": "12-13 22:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ULSAN PIONEER",
+      "callSign": "D7WK",
+      "station": "A → IPA",
+      "tonnage": "2,696",
+      "time": "12-13 23:00"
     },
     {
       "port": "인천",
@@ -505,21 +513,11 @@
     },
     {
       "port": "인천",
-      "vessel": "SKY HOPE",
-      "callSign": "-",
-      "station": "SNCT1 - NPPS",
-      "time": "12-12 07:00",
-      "pilot": "GD(1)",
-      "agent": "ALLWAYS",
-      "tonnage": "9,742"
-    },
-    {
-      "port": "인천",
       "vessel": "YA LU JIANG",
       "callSign": "-",
       "station": "SNCT3 - NPPS",
       "time": "12-12 07:00",
-      "pilot": "GO(1)",
+      "pilot": "GD(1)",
       "agent": "COSCO K",
       "tonnage": "5,250"
     },
@@ -529,19 +527,9 @@
       "callSign": "-",
       "station": "PAL - 22",
       "time": "12-12 07:00",
-      "pilot": "HB(1)",
+      "pilot": "GO(1)",
       "agent": "SEA &I",
       "tonnage": "2,615"
-    },
-    {
-      "port": "인천",
-      "vessel": "AN DONG 68",
-      "callSign": "-",
-      "station": "NPPS - SNCT3",
-      "time": "12-12 07:30",
-      "pilot": "SC(1)",
-      "agent": "Doowoo",
-      "tonnage": "3,988"
     },
     {
       "port": "인천",
@@ -549,7 +537,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-12 08:00",
-      "pilot": "HY(3) CN(3)",
+      "pilot": "HY(3) HB(2)",
       "agent": "UNIPROS",
       "tonnage": "109,769"
     },
@@ -575,11 +563,21 @@
     },
     {
       "port": "인천",
+      "vessel": "AN DONG 68",
+      "callSign": "-",
+      "station": "NPPS - SNCT3",
+      "time": "12-12 08:00",
+      "pilot": "SC(1)",
+      "agent": "Doowoo",
+      "tonnage": "3,988"
+    },
+    {
+      "port": "인천",
       "vessel": "BR FAIRY",
       "callSign": "-",
       "station": "W3 - PAL",
       "time": "12-12 08:00",
-      "pilot": "GO(2)",
+      "pilot": "CN(2)",
       "agent": "SUN YAN",
       "tonnage": "2,509"
     },
@@ -589,9 +587,19 @@
       "callSign": "-",
       "station": "PAL - NIPT5",
       "time": "12-12 09:30",
-      "pilot": "-",
+      "pilot": "CN(3)",
       "agent": "HAN JOO",
       "tonnage": "32,729"
+    },
+    {
+      "port": "인천",
+      "vessel": "SKY HOPE",
+      "callSign": "-",
+      "station": "SNCT1 - NPPS",
+      "time": "12-12 10:00",
+      "pilot": "SC(2)",
+      "agent": "ALLWAYS",
+      "tonnage": "9,742"
     },
     {
       "port": "인천",
@@ -599,7 +607,7 @@
       "callSign": "-",
       "station": "JANG - SNCT1",
       "time": "12-12 11:00",
-      "pilot": "-",
+      "pilot": "HY(4) HB(3)",
       "agent": "ALLWAYS",
       "tonnage": "152,003"
     },
