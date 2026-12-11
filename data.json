@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 21:20",
+  "updatedAt": "2026-12-11 23:14",
   "schedules": [
     {
       "port": "평택",
@@ -181,7 +181,7 @@
       "port": "평택",
       "vessel": "TONG CHENG",
       "callSign": "BSTO",
-      "station": "SGM → SGM",
+      "station": "SGM → E16",
       "tonnage": "19,432",
       "time": "12-11 16:30"
     },
@@ -200,6 +200,14 @@
       "station": "E4 → IPA",
       "tonnage": "68,534",
       "time": "12-11 16:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "TONG CHENG",
+      "callSign": "BSTO",
+      "station": "E16 → E16",
+      "tonnage": "19,432",
+      "time": "12-11 17:30"
     },
     {
       "port": "평택",
@@ -251,11 +259,19 @@
     },
     {
       "port": "평택",
+      "vessel": "TONG CHENG",
+      "callSign": "BSTO",
+      "station": "E16 → SGM",
+      "tonnage": "19,432",
+      "time": "12-11 21:30"
+    },
+    {
+      "port": "평택",
       "vessel": "GOLDEN SHINE",
       "callSign": "3E4137",
       "station": "W4 → IPA",
       "tonnage": "5,338",
-      "time": "12-12 01:00"
+      "time": "12-12 00:30"
     },
     {
       "port": "평택",
@@ -263,7 +279,7 @@
       "callSign": "9V6537",
       "station": "W6 → IPA",
       "tonnage": "4,562",
-      "time": "12-12 01:00"
+      "time": "12-12 00:30"
     },
     {
       "port": "평택",
@@ -271,7 +287,7 @@
       "callSign": "3E8470",
       "station": "E15 → IPA",
       "tonnage": "9,858",
-      "time": "12-12 02:00"
+      "time": "12-12 03:00"
     },
     {
       "port": "평택",
@@ -288,14 +304,6 @@
       "station": "IPA → E1",
       "tonnage": "58,947",
       "time": "12-12 06:30"
-    },
-    {
-      "port": "평택",
-      "vessel": "MILLICENT",
-      "callSign": "5LMG4",
-      "station": "HD4 → JANG",
-      "tonnage": "94,710",
-      "time": "12-12 07:30"
     },
     {
       "port": "평택",
@@ -379,6 +387,14 @@
     },
     {
       "port": "평택",
+      "vessel": "MILLICENT",
+      "callSign": "5LMG4",
+      "station": "HD4 → JANG",
+      "tonnage": "94,710",
+      "time": "12-12 12:30"
+    },
+    {
+      "port": "평택",
       "vessel": "SITC MOJI",
       "callSign": "VRKS5",
       "station": "IPA → E6",
@@ -443,14 +459,6 @@
     },
     {
       "port": "평택",
-      "vessel": "CHUNRONG 803",
-      "callSign": "3E5137",
-      "station": "E11 → IPA",
-      "tonnage": "6,061",
-      "time": "12-12 16:00"
-    },
-    {
-      "port": "평택",
       "vessel": "GRAND PIONEER",
       "callSign": "V7B3514",
       "station": "E1 → IPA",
@@ -488,6 +496,14 @@
       "station": "W7 → IPA",
       "tonnage": "8,426",
       "time": "12-12 17:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "CHUNRONG 803",
+      "callSign": "3E5137",
+      "station": "E11 → IPA",
+      "tonnage": "6,061",
+      "time": "12-12 17:30"
     },
     {
       "port": "평택",
