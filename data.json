@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 19:37",
+  "updatedAt": "2026-12-11 21:20",
   "schedules": [
     {
       "port": "평택",
@@ -283,14 +283,6 @@
     },
     {
       "port": "평택",
-      "vessel": "XUAN JING",
-      "callSign": "BPPV2",
-      "station": "IPA → W4",
-      "tonnage": "1,956",
-      "time": "12-12 06:00"
-    },
-    {
-      "port": "평택",
       "vessel": "GRAND PIONEER",
       "callSign": "V7B3514",
       "station": "IPA → E1",
@@ -311,6 +303,14 @@
       "callSign": "HOAG",
       "station": "IPA → E14",
       "tonnage": "25,318",
+      "time": "12-12 08:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "XUAN JING",
+      "callSign": "BPPV2",
+      "station": "IPA → W4",
+      "tonnage": "1,956",
       "time": "12-12 08:00"
     },
     {
@@ -495,7 +495,7 @@
       "callSign": "BPPV2",
       "station": "W4 → E12",
       "tonnage": "1,956",
-      "time": "12-12 18:00"
+      "time": "12-12 19:00"
     },
     {
       "port": "평택",
@@ -998,7 +998,7 @@
       "vessel": "HE YUAN 1",
       "callSign": "-",
       "station": "E1CT - PAL",
-      "time": "12-11 23:30",
+      "time": "12-11 23:20",
       "pilot": "KB(4)",
       "agent": "QININ F",
       "tonnage": "9,030"
