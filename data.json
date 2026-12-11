@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 02:28",
+  "updatedAt": "2026-12-12 03:47",
   "schedules": [
     {
       "port": "평택",
@@ -478,7 +478,7 @@
       "vessel": "A ROKKO",
       "callSign": "-",
       "station": "HJIT3 - NPPS",
-      "time": "12-12 05:00",
+      "time": "12-12 05:30",
       "pilot": "KN(3)",
       "agent": "COSCO K",
       "tonnage": "9,562"
@@ -549,7 +549,7 @@
       "callSign": "-",
       "station": "LNG1 - DONG",
       "time": "12-12 08:00",
-      "pilot": "-",
+      "pilot": "HY(3) CN(3)",
       "agent": "UNIPROS",
       "tonnage": "109,769"
     },
@@ -559,7 +559,7 @@
       "callSign": "-",
       "station": "HJIT1 - NPPS",
       "time": "12-12 08:00",
-      "pilot": "-",
+      "pilot": "JK(2)",
       "agent": "ALLWAYS",
       "tonnage": "5,275"
     },
@@ -569,7 +569,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT1",
       "time": "12-12 08:00",
-      "pilot": "-",
+      "pilot": "GD(2)",
       "agent": "WORLD S",
       "tonnage": "18,848"
     },
@@ -579,7 +579,7 @@
       "callSign": "-",
       "station": "W3 - PAL",
       "time": "12-12 08:00",
-      "pilot": "-",
+      "pilot": "GO(2)",
       "agent": "SUN YAN",
       "tonnage": "2,509"
     },
