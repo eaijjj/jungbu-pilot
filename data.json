@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 05:22",
+  "updatedAt": "2026-12-12 06:36",
   "schedules": [
     {
       "port": "평택",
@@ -23,14 +23,6 @@
       "callSign": "3E8470",
       "station": "E15 → IPA",
       "tonnage": "9,858",
-      "time": "12-12 03:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "RIZHAO ORIENT",
-      "callSign": "HOAG",
-      "station": "IPA → E14",
-      "tonnage": "25,318",
       "time": "12-12 08:00"
     },
     {
@@ -55,6 +47,14 @@
       "callSign": "V7B3514",
       "station": "IPA → E1",
       "tonnage": "58,947",
+      "time": "12-12 08:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "RIZHAO ORIENT",
+      "callSign": "HOAG",
+      "station": "IPA → E14",
+      "tonnage": "25,318",
       "time": "12-12 08:30"
     },
     {
@@ -115,14 +115,6 @@
     },
     {
       "port": "평택",
-      "vessel": "ATLANTIC PIONEER",
-      "callSign": "9V7919",
-      "station": "E16 → IPA",
-      "tonnage": "7,532",
-      "time": "12-12 12:00"
-    },
-    {
-      "port": "평택",
       "vessel": "MILLICENT",
       "callSign": "5LMG4",
       "station": "HD4 → JANG",
@@ -135,6 +127,14 @@
       "callSign": "VRKS5",
       "station": "IPA → E6",
       "tonnage": "9,734",
+      "time": "12-12 13:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ATLANTIC PIONEER",
+      "callSign": "9V7919",
+      "station": "E16 → IPA",
+      "tonnage": "7,532",
       "time": "12-12 13:00"
     },
     {
