@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 19:15",
+  "updatedAt": "2026-12-12 20:36",
   "schedules": [
     {
       "port": "평택",
@@ -283,18 +283,18 @@
     },
     {
       "port": "평택",
-      "vessel": "JI ZHE 7",
-      "callSign": "3E2374",
-      "station": "IPA → E12",
-      "tonnage": "2,996",
-      "time": "12-13 03:00"
-    },
-    {
-      "port": "평택",
       "vessel": "SEASPAN CALICANTO",
       "callSign": "9VMY6",
       "station": "IPA → E7",
       "tonnage": "25,404",
+      "time": "12-13 04:30"
+    },
+    {
+      "port": "평택",
+      "vessel": "JI ZHE 7",
+      "callSign": "3E2374",
+      "station": "IPA → E12",
+      "tonnage": "2,996",
       "time": "12-13 04:30"
     },
     {
@@ -925,7 +925,7 @@
       "callSign": "-",
       "station": "LEN - 73",
       "time": "12-12 19:00",
-      "pilot": "KB(5) GN(4)",
+      "pilot": "KB(4) GN(4)",
       "agent": "A-PLUS",
       "tonnage": "42,917"
     },
@@ -2098,7 +2098,7 @@
       "callSign": "C6VK9",
       "station": "PS1 → B.WAA-04",
       "time": "12-12 15:30",
-      "pilot": "GM / TW",
+      "pilot": "TW / GM",
       "agent": "신성",
       "tonnage": "84,448",
       "transit": false,
