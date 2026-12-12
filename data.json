@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 17:43",
+  "updatedAt": "2026-12-12 19:15",
   "schedules": [
     {
       "port": "평택",
@@ -331,6 +331,14 @@
     },
     {
       "port": "평택",
+      "vessel": "ULSAN PIONEER",
+      "callSign": "D7WK",
+      "station": "IPA → KHO",
+      "tonnage": "2,696",
+      "time": "12-13 06:00"
+    },
+    {
+      "port": "평택",
       "vessel": "GOLDEN RESOLUTION",
       "callSign": "VRNS8",
       "station": "IPA → E10",
@@ -347,19 +355,19 @@
     },
     {
       "port": "평택",
+      "vessel": "JN RUBY",
+      "callSign": "D7IY",
+      "station": "KHO → IPA",
+      "tonnage": "4,111",
+      "time": "12-13 07:00"
+    },
+    {
+      "port": "평택",
       "vessel": "MAREX NINA",
       "callSign": "9V8855",
       "station": "IPA → W2",
       "tonnage": "7,465",
-      "time": "12-13 08:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "ULSAN PIONEER",
-      "callSign": "D7WK",
-      "station": "IPA → KHO",
-      "tonnage": "2,696",
-      "time": "12-13 10:00"
+      "time": "12-13 08:30"
     },
     {
       "port": "평택",
@@ -367,14 +375,6 @@
       "callSign": "J5AU1",
       "station": "GD1 → IPA",
       "tonnage": "2,995",
-      "time": "12-13 10:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "JN RUBY",
-      "callSign": "D7IY",
-      "station": "KHO → IPA",
-      "tonnage": "4,111",
       "time": "12-13 10:00"
     },
     {
@@ -496,6 +496,14 @@
       "station": "IPA → KHO",
       "tonnage": "8,562",
       "time": "12-13 20:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "ULSAN PIONEER",
+      "callSign": "D7WK",
+      "station": "KHO → A",
+      "tonnage": "2,696",
+      "time": "12-13 21:00"
     },
     {
       "port": "평택",
@@ -947,7 +955,7 @@
       "callSign": "-",
       "station": "SNCT3 - NPPS",
       "time": "12-12 21:00",
-      "pilot": "-",
+      "pilot": "CR(4)",
       "agent": "Doowoo",
       "tonnage": "3,988"
     },
@@ -957,7 +965,7 @@
       "callSign": "-",
       "station": "72 - PAL",
       "time": "12-12 21:00",
-      "pilot": "-",
+      "pilot": "DS(4) HY(5)",
       "agent": "NEW INC",
       "tonnage": "44,232"
     },
@@ -967,7 +975,7 @@
       "callSign": "-",
       "station": "PAL - 65",
       "time": "12-12 21:30",
-      "pilot": "-",
+      "pilot": "GD(4)",
       "agent": "NEW INC",
       "tonnage": "8,263"
     },
@@ -977,7 +985,7 @@
       "callSign": "-",
       "station": "NPPS - SNCT3",
       "time": "12-12 22:00",
-      "pilot": "-",
+      "pilot": "CR(5)",
       "agent": "PHOENIX",
       "tonnage": "18,652"
     },
@@ -987,7 +995,7 @@
       "callSign": "-",
       "station": "HJIT3 - NPPS",
       "time": "12-12 23:00",
-      "pilot": "-",
+      "pilot": "CR(6)",
       "agent": "MAERSK",
       "tonnage": "25,406"
     },
@@ -997,7 +1005,7 @@
       "callSign": "-",
       "station": "NPPS - HJIT3",
       "time": "12-12 23:00",
-      "pilot": "-",
+      "pilot": "GO(4)",
       "agent": "PHOENIX",
       "tonnage": "23,989"
     },
@@ -2127,7 +2135,7 @@
       "callSign": "D7SQ",
       "station": "WAA-1 MDK → PS3",
       "time": "12-13 05:30",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "동양",
       "tonnage": "3,496",
       "transit": false,
@@ -2160,7 +2168,7 @@
       "callSign": "V7WP7",
       "station": "WAA-10 → PS2",
       "time": "12-13 06:00",
-      "pilot": "-",
+      "pilot": "GB / LK",
       "agent": "대동",
       "tonnage": "62,397",
       "transit": false,
@@ -2189,44 +2197,11 @@
     },
     {
       "port": "대산",
-      "vessel": "SC SHANGHAI",
-      "callSign": "VRJF5",
-      "station": "MDK-16 → PS2",
-      "time": "12-13 06:00",
-      "pilot": "-",
-      "agent": "대동",
-      "tonnage": "8,562",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "6.50 m"
-        ],
-        [
-          "전장",
-          "129 m"
-        ],
-        [
-          "화물",
-          "적재"
-        ],
-        [
-          "담당자",
-          "김만수"
-        ],
-        [
-          "연락처",
-          "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "PROTEUS JESSICA",
       "callSign": "9V6434",
       "station": "WAA-09 → PS2",
       "time": "12-13 06:00",
-      "pilot": "-",
+      "pilot": "ST / KG",
       "agent": "스타",
       "tonnage": "66,834",
       "transit": false,
@@ -2263,7 +2238,7 @@
       "callSign": "SVCS8",
       "station": "WAA-12 → MDN-11",
       "time": "12-13 06:00",
-      "pilot": "-",
+      "pilot": "JK / MY",
       "agent": "해양",
       "tonnage": "161,287",
       "transit": false,
@@ -2300,7 +2275,7 @@
       "callSign": "BPFC2",
       "station": "PS3 → MDH-23",
       "time": "12-13 06:15",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "수정",
       "tonnage": "4,498",
       "transit": false,
@@ -2337,7 +2312,7 @@
       "callSign": "D5VU5",
       "station": "PS2 → WAA-8 MDK",
       "time": "12-13 06:30",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "대동",
       "tonnage": "29,462",
       "transit": false,
@@ -2370,7 +2345,7 @@
       "callSign": "5LWT4",
       "station": "MDK-15 → PS2",
       "time": "12-13 07:00",
-      "pilot": "-",
+      "pilot": "LH",
       "agent": "대동",
       "tonnage": "30,019",
       "transit": false,
@@ -2394,6 +2369,43 @@
         [
           "연락처",
           "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "KHOS STELLAR",
+      "callSign": "HOA2334",
+      "station": "PS3 → PS4",
+      "time": "12-13 07:00",
+      "pilot": "KY",
+      "agent": "-",
+      "tonnage": "958",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "59 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이서원"
+        ],
+        [
+          "연락처",
+          "010-3466-9117"
         ]
       ]
     },
@@ -2436,48 +2448,11 @@
     },
     {
       "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS3 → PS4",
-      "time": "12-13 07:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
       "vessel": "NORDIC VEGA",
       "callSign": "C6XZ5",
       "station": "SPM-01 → PS2",
       "time": "12-13 07:30",
-      "pilot": "-",
+      "pilot": "PG / OC",
       "agent": "대동",
       "tonnage": "86,266",
       "transit": false,
@@ -2501,43 +2476,6 @@
         [
           "연락처",
           "041-664-8644"
-        ]
-      ]
-    },
-    {
-      "port": "대산",
-      "vessel": "KHOS STELLAR",
-      "callSign": "HOA2334",
-      "station": "PS4 → MDT-63",
-      "time": "12-13 08:00",
-      "pilot": "-",
-      "agent": "-",
-      "tonnage": "958",
-      "transit": false,
-      "detail": [
-        [
-          "흘수",
-          "4.50 m"
-        ],
-        [
-          "전장",
-          "59 m"
-        ],
-        [
-          "접안",
-          "무관"
-        ],
-        [
-          "화물",
-          "공선"
-        ],
-        [
-          "담당자",
-          "이서원"
-        ],
-        [
-          "연락처",
-          "010-3466-9117"
         ]
       ]
     },
@@ -2582,9 +2520,46 @@
       "port": "대산",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
+      "station": "PS4 → MDT-63",
+      "time": "12-13 08:00",
+      "pilot": "KY",
+      "agent": "-",
+      "tonnage": "958",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "4.50 m"
+        ],
+        [
+          "전장",
+          "59 m"
+        ],
+        [
+          "접안",
+          "무관"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "이서원"
+        ],
+        [
+          "연락처",
+          "010-3466-9117"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "KHOS STELLAR",
+      "callSign": "HOA2334",
       "station": "MDT-63 → PS4",
       "time": "12-13 09:00",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -2621,7 +2596,7 @@
       "callSign": "D7YP",
       "station": "WAA-11 MDK → SPM-01",
       "time": "12-13 09:00",
-      "pilot": "-",
+      "pilot": "MY / JK",
       "agent": "대동",
       "tonnage": "160,061",
       "transit": false,
@@ -2687,7 +2662,7 @@
       "callSign": "V7B3104",
       "station": "PS3 → WAA-1 MDK",
       "time": "12-13 10:00",
-      "pilot": "-",
+      "pilot": "KG",
       "agent": "대동",
       "tonnage": "3,430",
       "transit": false,
@@ -2720,7 +2695,7 @@
       "callSign": "V7AB3",
       "station": "PS3 → WAA-1 MDK",
       "time": "12-13 10:00",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "동양",
       "tonnage": "3,093",
       "transit": false,
@@ -2790,7 +2765,7 @@
       "callSign": "HOA2334",
       "station": "PS4 → MDT-63",
       "time": "12-13 10:30",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -2827,7 +2802,7 @@
       "callSign": "5LVE3",
       "station": "MDK-19 → PS2",
       "time": "12-13 11:00",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "대동",
       "tonnage": "29,877",
       "transit": false,
@@ -2860,7 +2835,7 @@
       "callSign": "HOA2334",
       "station": "MDT-63 → PS4",
       "time": "12-13 11:30",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -2897,7 +2872,7 @@
       "callSign": "D7BX",
       "station": "WAA-5 MDK → MDK-18",
       "time": "12-13 12:00",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "대산",
       "tonnage": "8,242",
       "transit": false,
@@ -2934,7 +2909,7 @@
       "callSign": "HOA2334",
       "station": "PS4 → PS3",
       "time": "12-13 12:30",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -2967,11 +2942,44 @@
     },
     {
       "port": "대산",
+      "vessel": "SC SHANGHAI",
+      "callSign": "VRJF5",
+      "station": "MDK-16 → PS2",
+      "time": "12-13 13:00",
+      "pilot": "PG",
+      "agent": "대동",
+      "tonnage": "8,562",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "6.50 m"
+        ],
+        [
+          "전장",
+          "129 m"
+        ],
+        [
+          "화물",
+          "적재"
+        ],
+        [
+          "담당자",
+          "김만수"
+        ],
+        [
+          "연락처",
+          "041-664-8644"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
       "vessel": "KHOS STELLAR",
       "callSign": "HOA2334",
       "station": "PS3 → PS4",
       "time": "12-13 13:30",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -3008,7 +3016,7 @@
       "callSign": "HOA2334",
       "station": "PS4 → MDT-63",
       "time": "12-13 14:30",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -3045,7 +3053,7 @@
       "callSign": "HOA2334",
       "station": "MDT-63 → PS4",
       "time": "12-13 15:30",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -3082,7 +3090,7 @@
       "callSign": "HOA2334",
       "station": "PS4 → PS3",
       "time": "12-13 16:30",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "-",
       "tonnage": "958",
       "transit": false,
@@ -3119,7 +3127,7 @@
       "callSign": "V7A4535",
       "station": "PS3 → MB4-01",
       "time": "12-13 17:00",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "에이스",
       "tonnage": "9,972",
       "transit": false,
@@ -3193,7 +3201,7 @@
       "callSign": "9V8279",
       "station": "MDS-31 → WAA-08",
       "time": "12-13 18:00",
-      "pilot": "-",
+      "pilot": "PG",
       "agent": "스타",
       "tonnage": "29,538",
       "transit": false,
@@ -3230,7 +3238,7 @@
       "callSign": "D8HX",
       "station": "MDS-32 → MDS-31",
       "time": "12-13 18:15",
-      "pilot": "-",
+      "pilot": "KW",
       "agent": "해양",
       "tonnage": "8,593",
       "transit": false,
@@ -3267,7 +3275,7 @@
       "callSign": "BPFC2",
       "station": "MDH-23 → WAA-04",
       "time": "12-13 18:30",
-      "pilot": "-",
+      "pilot": "KY",
       "agent": "수정",
       "tonnage": "4,498",
       "transit": false,
@@ -3304,7 +3312,7 @@
       "callSign": "OXXJ2",
       "station": "MDS-36 → PS2",
       "time": "12-13 19:00",
-      "pilot": "-",
+      "pilot": "ST",
       "agent": "스타",
       "tonnage": "28,877",
       "transit": false,
@@ -3378,7 +3386,7 @@
       "callSign": "V7A4535",
       "station": "MB4-01 → PS3",
       "time": "12-13 23:00",
-      "pilot": "-",
+      "pilot": "MY",
       "agent": "에이스",
       "tonnage": "9,972",
       "transit": false,
