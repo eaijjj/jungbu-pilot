@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 11:14",
+  "updatedAt": "2026-12-12 12:59",
   "schedules": [
     {
       "port": "평택",
@@ -309,7 +309,7 @@
       "port": "평택",
       "vessel": "JI ZHE 7",
       "callSign": "3E2374",
-      "station": "IPA → E11",
+      "station": "IPA → E12",
       "tonnage": "2,996",
       "time": "12-13 01:00"
     },
@@ -387,6 +387,14 @@
     },
     {
       "port": "평택",
+      "vessel": "MAREX NINA",
+      "callSign": "9V8855",
+      "station": "IPA → W2",
+      "tonnage": "7,465",
+      "time": "12-13 08:00"
+    },
+    {
+      "port": "평택",
       "vessel": "V GLOBAL",
       "callSign": "9LS2364",
       "station": "IPA → HD12",
@@ -427,18 +435,18 @@
     },
     {
       "port": "평택",
+      "vessel": "SHINE SAPPHIRE",
+      "callSign": "5LSN6",
+      "station": "HD6 → JANG",
+      "tonnage": "44,575",
+      "time": "12-13 13:30"
+    },
+    {
+      "port": "평택",
       "vessel": "MORNING NINNI",
       "callSign": "D7JC",
       "station": "IPA → E5",
       "tonnage": "51,917",
-      "time": "12-13 15:00"
-    },
-    {
-      "port": "평택",
-      "vessel": "JI ZHE 7",
-      "callSign": "3E2374",
-      "station": "E11 → IPA",
-      "tonnage": "2,996",
       "time": "12-13 15:00"
     },
     {
@@ -455,6 +463,14 @@
       "callSign": "V3PZ2",
       "station": "IPA → E12",
       "tonnage": "2,905",
+      "time": "12-13 17:00"
+    },
+    {
+      "port": "평택",
+      "vessel": "JI ZHE 7",
+      "callSign": "3E2374",
+      "station": "E12 → IPA",
+      "tonnage": "2,996",
       "time": "12-13 17:00"
     },
     {
@@ -745,21 +761,11 @@
     },
     {
       "port": "인천",
-      "vessel": "CMA CGM PERTH",
-      "callSign": "-",
-      "station": "PAL - E1",
-      "time": "12-12 14:00",
-      "pilot": "GH(2)",
-      "agent": "PHOENIX",
-      "tonnage": "40,542"
-    },
-    {
-      "port": "인천",
       "vessel": "HARMONY YUN GANG",
       "callSign": "-",
       "station": "PAL - NIPT1",
       "time": "12-12 14:00",
-      "pilot": "KB(2)",
+      "pilot": "GH(2)",
       "agent": "LIAN YU",
       "tonnage": "35,187"
     },
@@ -772,6 +778,16 @@
       "pilot": "GO(2)",
       "agent": "Joa Shi",
       "tonnage": "7,699"
+    },
+    {
+      "port": "인천",
+      "vessel": "CMA CGM PERTH",
+      "callSign": "-",
+      "station": "PAL - E1",
+      "time": "12-12 14:40",
+      "pilot": "KB(2)",
+      "agent": "PHOENIX",
+      "tonnage": "40,542"
     },
     {
       "port": "인천",
@@ -789,7 +805,7 @@
       "callSign": "-",
       "station": "41 - PAL",
       "time": "12-12 15:00",
-      "pilot": "-",
+      "pilot": "GN(3)",
       "agent": "MASTER",
       "tonnage": "5,211"
     },
@@ -799,7 +815,7 @@
       "callSign": "-",
       "station": "N13 - PAL",
       "time": "12-12 16:00",
-      "pilot": "-",
+      "pilot": "GO(3)",
       "agent": "ONE INT",
       "tonnage": "9,115"
     },
@@ -809,7 +825,7 @@
       "callSign": "-",
       "station": "JANG - LEN",
       "time": "12-12 16:30",
-      "pilot": "-",
+      "pilot": "KB(4)",
       "agent": "A-PLUS",
       "tonnage": "42,917"
     },
@@ -939,7 +955,7 @@
       "callSign": "-",
       "station": "LEN - 73",
       "time": "12-12 19:00",
-      "pilot": "-",
+      "pilot": "KB(5)",
       "agent": "A-PLUS",
       "tonnage": "42,917"
     },
@@ -2152,11 +2168,11 @@
         ],
         [
           "담당자",
-          "신지혁"
+          "황인용"
         ],
         [
           "연락처",
-          "041-681-7500"
+          "041-932-5005"
         ]
       ]
     },
@@ -2190,6 +2206,39 @@
         [
           "연락처",
           "010-4855-4920"
+        ]
+      ]
+    },
+    {
+      "port": "대산",
+      "vessel": "HL KOMIPO",
+      "callSign": "3ENI8",
+      "station": "PS1 → B.WAA-03",
+      "time": "12-13 16:30",
+      "pilot": "-",
+      "agent": "해양",
+      "tonnage": "79,560",
+      "transit": false,
+      "detail": [
+        [
+          "흘수",
+          "15.10 m"
+        ],
+        [
+          "전장",
+          "273 m"
+        ],
+        [
+          "화물",
+          "공선"
+        ],
+        [
+          "담당자",
+          "황인용"
+        ],
+        [
+          "연락처",
+          "041-932-5005"
         ]
       ]
     }
